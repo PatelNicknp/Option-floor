@@ -115,7 +115,7 @@
       "halfClosed": false,
       "remainingContracts": 1,
       "status": "open",
-      "lastMark": 0.665,
+      "lastMark": 0.82,
       "realizedPnl": 0,
       "agentVotes": {
         "news": "yes",
@@ -264,10 +264,15 @@
           "at": "2026-11-30T10:25:14.601553-05:00",
           "mark": 0.665,
           "stock": 9.2
+        },
+        {
+          "at": "2026-11-30T18:40:14.382830-05:00",
+          "mark": 0.82,
+          "stock": 9.55
         }
       ],
-      "lastStock": 9.2,
-      "lastStockAt": "2026-11-30T10:25:14.601553-05:00"
+      "lastStock": 9.55,
+      "lastStockAt": "2026-11-30T18:40:14.382830-05:00"
     },
     {
       "id": "ATEC-put-7.5-2026-11-20",
@@ -624,9 +629,9 @@
       "entry": 0.115,
       "contracts": 5,
       "halfClosed": false,
-      "remainingContracts": 5,
-      "status": "open",
-      "lastMark": 0.065,
+      "remainingContracts": 0,
+      "status": "closed",
+      "lastMark": 0.035,
       "stockAtEntry": 14.97,
       "markHistory": [
         {
@@ -703,9 +708,14 @@
           "at": "2026-11-30T10:25:14.601553-05:00",
           "mark": 0.065,
           "stock": 15.03
+        },
+        {
+          "at": "2026-11-30T18:40:14.382830-05:00",
+          "mark": 0.035,
+          "stock": 15.03
         }
       ],
-      "realizedPnl": 0,
+      "realizedPnl": -40.0,
       "agentVotes": {
         "news": "pass",
         "policy": "pass",
@@ -729,12 +739,12 @@
       "confidence": "Low",
       "probableNews": true,
       "notes": [],
-      "outcome": "",
-      "closedAt": "",
+      "outcome": "stop",
+      "closedAt": "2026-11-30",
       "checkNote": "",
       "lastChecked": "2026-11-30",
       "lastStock": 15.03,
-      "lastStockAt": "2026-11-30T10:25:14.601553-05:00"
+      "lastStockAt": "2026-11-30T18:40:14.382830-05:00"
     },
     {
       "id": "KLAR-call-17.5-2027-01-15",
@@ -891,7 +901,7 @@
       "halfClosed": false,
       "remainingContracts": 1,
       "status": "open",
-      "lastMark": 0.53,
+      "lastMark": 0.49,
       "stockAtEntry": 12.82,
       "markHistory": [
         {
@@ -953,6 +963,11 @@
           "at": "2026-11-30T10:25:14.601553-05:00",
           "mark": 0.53,
           "stock": 12.625
+        },
+        {
+          "at": "2026-11-30T18:40:14.382830-05:00",
+          "mark": 0.49,
+          "stock": 12.85
         }
       ],
       "realizedPnl": 0,
@@ -979,8 +994,8 @@
       "closedAt": "",
       "checkNote": "",
       "lastChecked": "2026-11-30",
-      "lastStock": 12.625,
-      "lastStockAt": "2026-11-30T10:25:14.601553-05:00"
+      "lastStock": 12.85,
+      "lastStockAt": "2026-11-30T18:40:14.382830-05:00"
     },
     {
       "id": "AG-put-11.5-2026-12-04",
@@ -1068,7 +1083,7 @@
       "halfClosed": false,
       "remainingContracts": 2,
       "status": "open",
-      "lastMark": 0.25,
+      "lastMark": 0.2,
       "stockAtEntry": 6.42,
       "markHistory": [
         {
@@ -1110,6 +1125,11 @@
           "at": "2026-11-30T10:25:14.601553-05:00",
           "mark": 0.25,
           "stock": 6.615
+        },
+        {
+          "at": "2026-11-30T18:40:14.382830-05:00",
+          "mark": 0.2,
+          "stock": 6.73
         }
       ],
       "realizedPnl": 0,
@@ -1136,8 +1156,8 @@
       "closedAt": "",
       "checkNote": "",
       "lastChecked": "2026-11-30",
-      "lastStock": 6.615,
-      "lastStockAt": "2026-11-30T10:25:14.601553-05:00"
+      "lastStock": 6.73,
+      "lastStockAt": "2026-11-30T18:40:14.382830-05:00"
     },
     {
       "id": "HPQ-call-32-2026-12-04",
@@ -1222,13 +1242,18 @@
       "halfClosed": false,
       "remainingContracts": 1,
       "status": "open",
-      "lastMark": 0.46,
+      "lastMark": 0.39,
       "stockAtEntry": 28.4,
       "markHistory": [
         {
           "at": "2026-11-30T10:25:14.601553-05:00",
           "mark": 0.46,
           "stock": 28.4
+        },
+        {
+          "at": "2026-11-30T18:40:14.382830-05:00",
+          "mark": 0.39,
+          "stock": 28.59
         }
       ],
       "realizedPnl": 0,
@@ -1256,7 +1281,9 @@
       "outcome": "",
       "closedAt": "",
       "checkNote": "",
-      "lastChecked": "2026-11-30"
+      "lastChecked": "2026-11-30",
+      "lastStock": 28.59,
+      "lastStockAt": "2026-11-30T18:40:14.382830-05:00"
     }
   ],
   "agentStats": {
@@ -1272,23 +1299,23 @@
     },
     "sentiment": {
       "wins": 4,
-      "losses": 4,
-      "weight": 1.0
+      "losses": 5,
+      "weight": 0.972
     },
     "chart": {
       "wins": 2,
-      "losses": 2,
-      "weight": 1.0
+      "losses": 3,
+      "weight": 0.95
     },
     "options": {
       "wins": 4,
-      "losses": 4,
-      "weight": 1.0
+      "losses": 5,
+      "weight": 0.972
     },
     "risk": {
       "wins": 3,
-      "losses": 4,
-      "weight": 0.964
+      "losses": 5,
+      "weight": 0.938
     },
     "devil": {
       "wins": 2,
@@ -1297,18 +1324,18 @@
     },
     "head": {
       "wins": 4,
-      "losses": 4,
-      "weight": 1.0
+      "losses": 5,
+      "weight": 0.972
     }
   },
   "setupStats": {
     "cheap": {
       "wins": 4,
-      "losses": 4
+      "losses": 5
     },
     "underpriced": {
       "wins": 3,
-      "losses": 2
+      "losses": 3
     },
     "policy": {
       "wins": 0,
@@ -1316,9 +1343,17 @@
     },
     "probable-news": {
       "wins": 0,
-      "losses": 1
+      "losses": 2
     },
     "squeeze": {
+      "wins": 0,
+      "losses": 1
+    },
+    "leap": {
+      "wins": 0,
+      "losses": 1
+    },
+    "filing": {
       "wins": 0,
       "losses": 1
     }
