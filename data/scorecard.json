@@ -115,7 +115,7 @@
       "halfClosed": false,
       "remainingContracts": 1,
       "status": "open",
-      "lastMark": 0.46,
+      "lastMark": 0.665,
       "realizedPnl": 0,
       "agentVotes": {
         "news": "yes",
@@ -138,7 +138,7 @@
       "outcome": "",
       "closedAt": "",
       "checkNote": "",
-      "lastChecked": "2026-11-27",
+      "lastChecked": "2026-11-30",
       "markHistory": [
         {
           "at": "2026-11-05T16:28:59.059584-05:00",
@@ -259,10 +259,15 @@
           "at": "2026-11-27T10:25:15.716268-05:00",
           "mark": 0.46,
           "stock": 8.738
+        },
+        {
+          "at": "2026-11-30T10:25:14.601553-05:00",
+          "mark": 0.665,
+          "stock": 9.2
         }
       ],
-      "lastStock": 8.738,
-      "lastStockAt": "2026-11-27T10:25:15.716268-05:00"
+      "lastStock": 9.2,
+      "lastStockAt": "2026-11-30T10:25:14.601553-05:00"
     },
     {
       "id": "ATEC-put-7.5-2026-11-20",
@@ -621,7 +626,7 @@
       "halfClosed": false,
       "remainingContracts": 5,
       "status": "open",
-      "lastMark": 0.07,
+      "lastMark": 0.065,
       "stockAtEntry": 14.97,
       "markHistory": [
         {
@@ -693,6 +698,11 @@
           "at": "2026-11-27T10:25:15.716268-05:00",
           "mark": 0.07,
           "stock": 15.035
+        },
+        {
+          "at": "2026-11-30T10:25:14.601553-05:00",
+          "mark": 0.065,
+          "stock": 15.03
         }
       ],
       "realizedPnl": 0,
@@ -722,9 +732,9 @@
       "outcome": "",
       "closedAt": "",
       "checkNote": "",
-      "lastChecked": "2026-11-27",
-      "lastStock": 15.035,
-      "lastStockAt": "2026-11-27T10:25:15.716268-05:00"
+      "lastChecked": "2026-11-30",
+      "lastStock": 15.03,
+      "lastStockAt": "2026-11-30T10:25:14.601553-05:00"
     },
     {
       "id": "KLAR-call-17.5-2027-01-15",
@@ -881,7 +891,7 @@
       "halfClosed": false,
       "remainingContracts": 1,
       "status": "open",
-      "lastMark": 0.63,
+      "lastMark": 0.53,
       "stockAtEntry": 12.82,
       "markHistory": [
         {
@@ -938,6 +948,11 @@
           "at": "2026-11-27T10:25:15.716268-05:00",
           "mark": 0.63,
           "stock": 12.615
+        },
+        {
+          "at": "2026-11-30T10:25:14.601553-05:00",
+          "mark": 0.53,
+          "stock": 12.625
         }
       ],
       "realizedPnl": 0,
@@ -963,9 +978,9 @@
       "outcome": "",
       "closedAt": "",
       "checkNote": "",
-      "lastChecked": "2026-11-27",
-      "lastStock": 12.615,
-      "lastStockAt": "2026-11-27T10:25:15.716268-05:00"
+      "lastChecked": "2026-11-30",
+      "lastStock": 12.625,
+      "lastStockAt": "2026-11-30T10:25:14.601553-05:00"
     },
     {
       "id": "AG-put-11.5-2026-12-04",
@@ -1090,6 +1105,11 @@
           "at": "2026-11-27T10:25:15.716268-05:00",
           "mark": 0.25,
           "stock": 6.67
+        },
+        {
+          "at": "2026-11-30T10:25:14.601553-05:00",
+          "mark": 0.25,
+          "stock": 6.615
         }
       ],
       "realizedPnl": 0,
@@ -1115,9 +1135,9 @@
       "outcome": "",
       "closedAt": "",
       "checkNote": "",
-      "lastChecked": "2026-11-27",
-      "lastStock": 6.67,
-      "lastStockAt": "2026-11-27T10:25:15.716268-05:00"
+      "lastChecked": "2026-11-30",
+      "lastStock": 6.615,
+      "lastStockAt": "2026-11-30T10:25:14.601553-05:00"
     },
     {
       "id": "HPQ-call-32-2026-12-04",
@@ -1132,9 +1152,9 @@
       "entry": 0.665,
       "contracts": 1,
       "halfClosed": false,
-      "remainingContracts": 1,
-      "status": "open",
-      "lastMark": 0.655,
+      "remainingContracts": 0,
+      "status": "closed",
+      "lastMark": 0.32,
       "stockAtEntry": 30.92,
       "markHistory": [
         {
@@ -1151,9 +1171,14 @@
           "at": "2026-11-27T10:25:15.716268-05:00",
           "mark": 0.655,
           "stock": 31.585
+        },
+        {
+          "at": "2026-11-30T10:25:14.601553-05:00",
+          "mark": 0.32,
+          "stock": 30.46
         }
       ],
-      "realizedPnl": 0,
+      "realizedPnl": -34.5,
       "agentVotes": {
         "news": "yes",
         "policy": "pass",
@@ -1175,19 +1200,70 @@
       "confidence": "Medium",
       "probableNews": false,
       "notes": [],
+      "outcome": "stop",
+      "closedAt": "2026-11-30",
+      "checkNote": "",
+      "lastChecked": "2026-11-30",
+      "lastStock": 30.46,
+      "lastStockAt": "2026-11-30T10:25:14.601553-05:00"
+    },
+    {
+      "id": "PFE-call-37-2027-09-17",
+      "openedAt": "2026-11-30T10:25:14.601553-05:00",
+      "ticker": "PFE",
+      "company": "Pfizer",
+      "action": "BUY CALL",
+      "contractSymbol": "PFE270917C00037000",
+      "expiry": "2027-09-17",
+      "strike": 37.0,
+      "side": "call",
+      "entry": 0.46,
+      "contracts": 1,
+      "halfClosed": false,
+      "remainingContracts": 1,
+      "status": "open",
+      "lastMark": 0.46,
+      "stockAtEntry": 28.4,
+      "markHistory": [
+        {
+          "at": "2026-11-30T10:25:14.601553-05:00",
+          "mark": 0.46,
+          "stock": 28.4
+        }
+      ],
+      "realizedPnl": 0,
+      "agentVotes": {
+        "news": "yes",
+        "policy": "yes",
+        "sentiment": "yes",
+        "chart": "no",
+        "options": "yes",
+        "risk": "yes",
+        "devil": "pass",
+        "head": "yes"
+      },
+      "tags": [
+        "cheap",
+        "leap",
+        "policy"
+      ],
+      "lastExitDate": "2027-03-30",
+      "reason": "Pfizer is about $28.40. FDA Approval for HYMPAVZI issued to PFIZER INC - Quantisnow. The daily trend leans down. The September 17, 2027 $37 call is about $0.46.",
+      "newsUrl": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNR3o2aTFFT1g3M3k4amh6UWt2bjRPQWxzdExBMEFYdWdrRjI5UmRSN0VsQlg2bGlaNDAtdmNFb2hZS1hYUXB0MHQ4NVptYmNGQmJjaGxsZUN4ZG84a0tQNEJZajBuLWlUT0g4SzF5NHkyZlhNOGQ1T0o0LW5aa3ZmTmJOcnotQktyaXRCSURn?oc=5",
+      "confidence": "Medium",
+      "probableNews": false,
+      "notes": [],
       "outcome": "",
       "closedAt": "",
       "checkNote": "",
-      "lastChecked": "2026-11-27",
-      "lastStock": 31.585,
-      "lastStockAt": "2026-11-27T10:25:15.716268-05:00"
+      "lastChecked": "2026-11-30"
     }
   ],
   "agentStats": {
     "news": {
       "wins": 4,
-      "losses": 2,
-      "weight": 1.083
+      "losses": 3,
+      "weight": 1.036
     },
     "policy": {
       "wins": 0,
@@ -1196,8 +1272,8 @@
     },
     "sentiment": {
       "wins": 4,
-      "losses": 3,
-      "weight": 1.036
+      "losses": 4,
+      "weight": 1.0
     },
     "chart": {
       "wins": 2,
@@ -1206,13 +1282,13 @@
     },
     "options": {
       "wins": 4,
-      "losses": 3,
-      "weight": 1.036
+      "losses": 4,
+      "weight": 1.0
     },
     "risk": {
       "wins": 3,
-      "losses": 3,
-      "weight": 1.0
+      "losses": 4,
+      "weight": 0.964
     },
     "devil": {
       "wins": 2,
@@ -1221,24 +1297,28 @@
     },
     "head": {
       "wins": 4,
-      "losses": 3,
-      "weight": 1.036
+      "losses": 4,
+      "weight": 1.0
     }
   },
   "setupStats": {
     "cheap": {
       "wins": 4,
-      "losses": 3
+      "losses": 4
     },
     "underpriced": {
       "wins": 3,
-      "losses": 1
+      "losses": 2
     },
     "policy": {
       "wins": 0,
       "losses": 2
     },
     "probable-news": {
+      "wins": 0,
+      "losses": 1
+    },
+    "squeeze": {
       "wins": 0,
       "losses": 1
     }
