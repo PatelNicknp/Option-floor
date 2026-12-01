@@ -115,7 +115,7 @@
       "halfClosed": false,
       "remainingContracts": 1,
       "status": "open",
-      "lastMark": 0.82,
+      "lastMark": 1.045,
       "realizedPnl": 0,
       "agentVotes": {
         "news": "yes",
@@ -138,7 +138,7 @@
       "outcome": "",
       "closedAt": "",
       "checkNote": "",
-      "lastChecked": "2026-11-30",
+      "lastChecked": "2026-12-01",
       "markHistory": [
         {
           "at": "2026-11-05T16:28:59.059584-05:00",
@@ -269,10 +269,15 @@
           "at": "2026-11-30T18:40:14.382830-05:00",
           "mark": 0.82,
           "stock": 9.55
+        },
+        {
+          "at": "2026-12-01T18:40:16.684779-05:00",
+          "mark": 1.045,
+          "stock": 10.04
         }
       ],
-      "lastStock": 9.55,
-      "lastStockAt": "2026-11-30T18:40:14.382830-05:00"
+      "lastStock": 10.04,
+      "lastStockAt": "2026-12-01T18:40:16.684779-05:00"
     },
     {
       "id": "ATEC-put-7.5-2026-11-20",
@@ -901,7 +906,7 @@
       "halfClosed": false,
       "remainingContracts": 1,
       "status": "open",
-      "lastMark": 0.49,
+      "lastMark": 0.505,
       "stockAtEntry": 12.82,
       "markHistory": [
         {
@@ -968,6 +973,11 @@
           "at": "2026-11-30T18:40:14.382830-05:00",
           "mark": 0.49,
           "stock": 12.85
+        },
+        {
+          "at": "2026-12-01T18:40:16.684779-05:00",
+          "mark": 0.505,
+          "stock": 12.59
         }
       ],
       "realizedPnl": 0,
@@ -993,9 +1003,9 @@
       "outcome": "",
       "closedAt": "",
       "checkNote": "",
-      "lastChecked": "2026-11-30",
-      "lastStock": 12.85,
-      "lastStockAt": "2026-11-30T18:40:14.382830-05:00"
+      "lastChecked": "2026-12-01",
+      "lastStock": 12.59,
+      "lastStockAt": "2026-12-01T18:40:16.684779-05:00"
     },
     {
       "id": "AG-put-11.5-2026-12-04",
@@ -1083,7 +1093,7 @@
       "halfClosed": false,
       "remainingContracts": 2,
       "status": "open",
-      "lastMark": 0.2,
+      "lastMark": 0.325,
       "stockAtEntry": 6.42,
       "markHistory": [
         {
@@ -1130,6 +1140,11 @@
           "at": "2026-11-30T18:40:14.382830-05:00",
           "mark": 0.2,
           "stock": 6.73
+        },
+        {
+          "at": "2026-12-01T18:40:16.684779-05:00",
+          "mark": 0.325,
+          "stock": 6.155
         }
       ],
       "realizedPnl": 0,
@@ -1155,9 +1170,9 @@
       "outcome": "",
       "closedAt": "",
       "checkNote": "",
-      "lastChecked": "2026-11-30",
-      "lastStock": 6.73,
-      "lastStockAt": "2026-11-30T18:40:14.382830-05:00"
+      "lastChecked": "2026-12-01",
+      "lastStock": 6.155,
+      "lastStockAt": "2026-12-01T18:40:16.684779-05:00"
     },
     {
       "id": "HPQ-call-32-2026-12-04",
@@ -1242,7 +1257,7 @@
       "halfClosed": false,
       "remainingContracts": 1,
       "status": "open",
-      "lastMark": 0.39,
+      "lastMark": 0.425,
       "stockAtEntry": 28.4,
       "markHistory": [
         {
@@ -1254,6 +1269,11 @@
           "at": "2026-11-30T18:40:14.382830-05:00",
           "mark": 0.39,
           "stock": 28.59
+        },
+        {
+          "at": "2026-12-01T18:40:16.684779-05:00",
+          "mark": 0.425,
+          "stock": 28.27
         }
       ],
       "realizedPnl": 0,
@@ -1281,9 +1301,60 @@
       "outcome": "",
       "closedAt": "",
       "checkNote": "",
-      "lastChecked": "2026-11-30",
-      "lastStock": 28.59,
-      "lastStockAt": "2026-11-30T18:40:14.382830-05:00"
+      "lastChecked": "2026-12-01",
+      "lastStock": 28.27,
+      "lastStockAt": "2026-12-01T18:40:16.684779-05:00"
+    },
+    {
+      "id": "MDLN-put-37.5-2026-12-18",
+      "openedAt": "2026-12-01T18:40:16.684779-05:00",
+      "ticker": "MDLN",
+      "company": "Medline Inc. - Class A common stock",
+      "action": "BUY PUT",
+      "contractSymbol": "MDLN261218P00037500",
+      "expiry": "2026-12-18",
+      "strike": 37.5,
+      "side": "put",
+      "entry": 0.425,
+      "contracts": 1,
+      "halfClosed": false,
+      "remainingContracts": 1,
+      "status": "open",
+      "lastMark": 0.425,
+      "stockAtEntry": 39.73,
+      "markHistory": [
+        {
+          "at": "2026-12-01T18:40:16.684779-05:00",
+          "mark": 0.425,
+          "stock": 39.73
+        }
+      ],
+      "realizedPnl": 0,
+      "agentVotes": {
+        "news": "yes",
+        "policy": "yes",
+        "sentiment": "yes",
+        "chart": "pass",
+        "options": "yes",
+        "risk": "yes",
+        "devil": "pass",
+        "head": "yes"
+      },
+      "tags": [
+        "cheap",
+        "underpriced",
+        "policy"
+      ],
+      "lastExitDate": "2026-12-16",
+      "reason": "Medline Inc. - Class A common stock is about $39.73. Class 1 Device Recall Medline - U.S. Food and Drug Administration (.gov). The daily chart is mixed. The December 18, 2026 $37.5 put is about $0.42.",
+      "newsUrl": "https://news.google.com/rss/articles/CBMif0FVX3lxTE43MXYxcFllcDVmRmhVVVloVFg0WDlFUE1CbUhOWV9RaHlhajR6OVJodW9EWG9Hd0d6ckdHbHRXTXhqZzFsV3lyVXZMeEtrUlRvaGRpbzF2Z3lXajlXX3lYTTZ6ZmFKdWVJcEIyclVyYXFpZC1xTVVBUTlJcFBXd1U?oc=5",
+      "confidence": "High",
+      "probableNews": false,
+      "notes": [],
+      "outcome": "",
+      "closedAt": "",
+      "checkNote": "",
+      "lastChecked": "2026-12-01"
     }
   ],
   "agentStats": {
