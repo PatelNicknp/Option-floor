@@ -113,10 +113,10 @@
       "entry": 0.57,
       "contracts": 1,
       "halfClosed": false,
-      "remainingContracts": 1,
-      "status": "open",
-      "lastMark": 1.045,
-      "realizedPnl": 0,
+      "remainingContracts": 0,
+      "status": "closed",
+      "lastMark": 1.475,
+      "realizedPnl": 90.5,
       "agentVotes": {
         "news": "yes",
         "policy": "pass",
@@ -135,10 +135,10 @@
       "newsUrl": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOSEVJQVdtaHI3MFlWSnYxT2FTeDBJNXpBN2M2aXQ0QXdpeWxKRkVUQ0Flb0FpTngxN3JGWF9OTlNNeV9OMk9mNDMxUXFtbkpCVmQzQmZMMVdsdVI5bElDUlNuZ2haLVRKZ1dUb0FSWkRWY1JQSk5nSzFHY0lEeUx0dkJ4cVdVYkF1ajlMdQ?oc=5",
       "confidence": "Low",
       "notes": [],
-      "outcome": "",
-      "closedAt": "",
+      "outcome": "target",
+      "closedAt": "2026-12-02",
       "checkNote": "",
-      "lastChecked": "2026-12-01",
+      "lastChecked": "2026-12-02",
       "markHistory": [
         {
           "at": "2026-11-05T16:28:59.059584-05:00",
@@ -274,10 +274,15 @@
           "at": "2026-12-01T18:40:16.684779-05:00",
           "mark": 1.045,
           "stock": 10.04
+        },
+        {
+          "at": "2026-12-02T18:40:17.000894-05:00",
+          "mark": 1.475,
+          "stock": 10.63
         }
       ],
-      "lastStock": 10.04,
-      "lastStockAt": "2026-12-01T18:40:16.684779-05:00"
+      "lastStock": 10.63,
+      "lastStockAt": "2026-12-02T18:40:17.000894-05:00"
     },
     {
       "id": "ATEC-put-7.5-2026-11-20",
@@ -906,7 +911,7 @@
       "halfClosed": false,
       "remainingContracts": 1,
       "status": "open",
-      "lastMark": 0.505,
+      "lastMark": 0.545,
       "stockAtEntry": 12.82,
       "markHistory": [
         {
@@ -978,6 +983,11 @@
           "at": "2026-12-01T18:40:16.684779-05:00",
           "mark": 0.505,
           "stock": 12.59
+        },
+        {
+          "at": "2026-12-02T18:40:17.000894-05:00",
+          "mark": 0.545,
+          "stock": 12.45
         }
       ],
       "realizedPnl": 0,
@@ -1003,9 +1013,9 @@
       "outcome": "",
       "closedAt": "",
       "checkNote": "",
-      "lastChecked": "2026-12-01",
-      "lastStock": 12.59,
-      "lastStockAt": "2026-12-01T18:40:16.684779-05:00"
+      "lastChecked": "2026-12-02",
+      "lastStock": 12.45,
+      "lastStockAt": "2026-12-02T18:40:17.000894-05:00"
     },
     {
       "id": "AG-put-11.5-2026-12-04",
@@ -1093,7 +1103,7 @@
       "halfClosed": false,
       "remainingContracts": 2,
       "status": "open",
-      "lastMark": 0.325,
+      "lastMark": 0.25,
       "stockAtEntry": 6.42,
       "markHistory": [
         {
@@ -1145,6 +1155,11 @@
           "at": "2026-12-01T18:40:16.684779-05:00",
           "mark": 0.325,
           "stock": 6.155
+        },
+        {
+          "at": "2026-12-02T18:40:17.000894-05:00",
+          "mark": 0.25,
+          "stock": 6.36
         }
       ],
       "realizedPnl": 0,
@@ -1170,9 +1185,9 @@
       "outcome": "",
       "closedAt": "",
       "checkNote": "",
-      "lastChecked": "2026-12-01",
-      "lastStock": 6.155,
-      "lastStockAt": "2026-12-01T18:40:16.684779-05:00"
+      "lastChecked": "2026-12-02",
+      "lastStock": 6.36,
+      "lastStockAt": "2026-12-02T18:40:17.000894-05:00"
     },
     {
       "id": "HPQ-call-32-2026-12-04",
@@ -1257,7 +1272,7 @@
       "halfClosed": false,
       "remainingContracts": 1,
       "status": "open",
-      "lastMark": 0.425,
+      "lastMark": 0.445,
       "stockAtEntry": 28.4,
       "markHistory": [
         {
@@ -1274,6 +1289,11 @@
           "at": "2026-12-01T18:40:16.684779-05:00",
           "mark": 0.425,
           "stock": 28.27
+        },
+        {
+          "at": "2026-12-02T18:40:17.000894-05:00",
+          "mark": 0.445,
+          "stock": 28.61
         }
       ],
       "realizedPnl": 0,
@@ -1301,9 +1321,9 @@
       "outcome": "",
       "closedAt": "",
       "checkNote": "",
-      "lastChecked": "2026-12-01",
-      "lastStock": 28.27,
-      "lastStockAt": "2026-12-01T18:40:16.684779-05:00"
+      "lastChecked": "2026-12-02",
+      "lastStock": 28.61,
+      "lastStockAt": "2026-12-02T18:40:17.000894-05:00"
     },
     {
       "id": "MDLN-put-37.5-2026-12-18",
@@ -1318,18 +1338,23 @@
       "entry": 0.425,
       "contracts": 1,
       "halfClosed": false,
-      "remainingContracts": 1,
-      "status": "open",
-      "lastMark": 0.425,
+      "remainingContracts": 0,
+      "status": "closed",
+      "lastMark": 0.85,
       "stockAtEntry": 39.73,
       "markHistory": [
         {
           "at": "2026-12-01T18:40:16.684779-05:00",
           "mark": 0.425,
           "stock": 39.73
+        },
+        {
+          "at": "2026-12-02T18:40:17.000894-05:00",
+          "mark": 0.85,
+          "stock": 38.03
         }
       ],
-      "realizedPnl": 0,
+      "realizedPnl": 42.5,
       "agentVotes": {
         "news": "yes",
         "policy": "yes",
@@ -1351,27 +1376,130 @@
       "confidence": "High",
       "probableNews": false,
       "notes": [],
+      "outcome": "target",
+      "closedAt": "2026-12-02",
+      "checkNote": "",
+      "lastChecked": "2026-12-02",
+      "lastStock": 38.03,
+      "lastStockAt": "2026-12-02T18:40:17.000894-05:00"
+    },
+    {
+      "id": "FRVO-call-14-2026-12-18",
+      "openedAt": "2026-12-02T18:40:17.000894-05:00",
+      "ticker": "FRVO",
+      "company": "Fervo Energy Company - Class A common stock",
+      "action": "BUY CALL",
+      "contractSymbol": "FRVO261218C00014000",
+      "expiry": "2026-12-18",
+      "strike": 14.0,
+      "side": "call",
+      "entry": 0.5,
+      "contracts": 1,
+      "halfClosed": false,
+      "remainingContracts": 1,
+      "status": "open",
+      "lastMark": 0.5,
+      "stockAtEntry": 12.33,
+      "markHistory": [
+        {
+          "at": "2026-12-02T18:40:17.000894-05:00",
+          "mark": 0.5,
+          "stock": 12.33
+        }
+      ],
+      "realizedPnl": 0,
+      "agentVotes": {
+        "news": "yes",
+        "policy": "pass",
+        "sentiment": "yes",
+        "chart": "yes",
+        "options": "yes",
+        "risk": "yes",
+        "devil": "pass",
+        "head": "yes"
+      },
+      "tags": [
+        "cheap",
+        "squeeze",
+        "underpriced"
+      ],
+      "lastExitDate": "2026-12-16",
+      "reason": "Fervo Energy Company - Class A common stock is about $12.33. Fervo Energy (FRVO) Powers Up With Massive 17% Gain. What\u2019s Going On?. The daily trend points up. The December 18, 2026 $14 call is about $0.50.",
+      "newsUrl": "https://finance.yahoo.com/markets/stocks/articles/fervo-energy-frvo-powers-massive-021536171.html?.tsrc=rss",
+      "confidence": "High",
+      "probableNews": false,
+      "notes": [],
       "outcome": "",
       "closedAt": "",
       "checkNote": "",
-      "lastChecked": "2026-12-01"
+      "lastChecked": "2026-12-02"
+    },
+    {
+      "id": "IVR-call-5-2026-12-18",
+      "openedAt": "2026-12-02T18:40:17.000894-05:00",
+      "ticker": "IVR",
+      "company": "INVESCO MORTGAGE CAPITAL INC",
+      "action": "BUY CALL",
+      "contractSymbol": "IVR261218C00005000",
+      "expiry": "2026-12-18",
+      "strike": 5.0,
+      "side": "call",
+      "entry": 0.575,
+      "contracts": 1,
+      "halfClosed": false,
+      "remainingContracts": 1,
+      "status": "open",
+      "lastMark": 0.575,
+      "stockAtEntry": 5.52,
+      "markHistory": [
+        {
+          "at": "2026-12-02T18:40:17.000894-05:00",
+          "mark": 0.575,
+          "stock": 5.52
+        }
+      ],
+      "realizedPnl": 0,
+      "agentVotes": {
+        "news": "yes",
+        "policy": "pass",
+        "sentiment": "pass",
+        "chart": "yes",
+        "options": "yes",
+        "risk": "yes",
+        "devil": "pass",
+        "head": "yes"
+      },
+      "tags": [
+        "cheap",
+        "squeeze"
+      ],
+      "lastExitDate": "2026-12-16",
+      "reason": "INVESCO MORTGAGE CAPITAL INC is about $5.52. Invesco Mortgage Capital Inc. Announces Share Repurchase Program. The daily trend points up. The December 18, 2026 $5 call is about $0.57.",
+      "newsUrl": "https://www.prnewswire.com/news-releases/invesco-mortgage-capital-inc-announces-share-repurchase-program-302955911.html",
+      "confidence": "High",
+      "probableNews": false,
+      "notes": [],
+      "outcome": "",
+      "closedAt": "",
+      "checkNote": "",
+      "lastChecked": "2026-12-02"
     }
   ],
   "agentStats": {
     "news": {
-      "wins": 4,
+      "wins": 6,
       "losses": 3,
-      "weight": 1.036
+      "weight": 1.083
     },
     "policy": {
-      "wins": 0,
+      "wins": 1,
       "losses": 1,
       "weight": 1.0
     },
     "sentiment": {
-      "wins": 4,
+      "wins": 6,
       "losses": 5,
-      "weight": 0.972
+      "weight": 1.023
     },
     "chart": {
       "wins": 2,
@@ -1379,14 +1507,14 @@
       "weight": 0.95
     },
     "options": {
-      "wins": 4,
+      "wins": 6,
       "losses": 5,
-      "weight": 0.972
+      "weight": 1.023
     },
     "risk": {
-      "wins": 3,
+      "wins": 5,
       "losses": 5,
-      "weight": 0.938
+      "weight": 1.0
     },
     "devil": {
       "wins": 2,
@@ -1394,22 +1522,22 @@
       "weight": 1.0
     },
     "head": {
-      "wins": 4,
+      "wins": 6,
       "losses": 5,
-      "weight": 0.972
+      "weight": 1.023
     }
   },
   "setupStats": {
     "cheap": {
-      "wins": 4,
+      "wins": 6,
       "losses": 5
     },
     "underpriced": {
-      "wins": 3,
+      "wins": 4,
       "losses": 3
     },
     "policy": {
-      "wins": 0,
+      "wins": 1,
       "losses": 2
     },
     "probable-news": {
