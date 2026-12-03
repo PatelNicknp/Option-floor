@@ -911,7 +911,7 @@
       "halfClosed": false,
       "remainingContracts": 1,
       "status": "open",
-      "lastMark": 0.545,
+      "lastMark": 0.515,
       "stockAtEntry": 12.82,
       "markHistory": [
         {
@@ -988,6 +988,11 @@
           "at": "2026-12-02T18:40:17.000894-05:00",
           "mark": 0.545,
           "stock": 12.45
+        },
+        {
+          "at": "2026-12-03T10:25:18.251290-05:00",
+          "mark": 0.515,
+          "stock": 12.51
         }
       ],
       "realizedPnl": 0,
@@ -1013,9 +1018,9 @@
       "outcome": "",
       "closedAt": "",
       "checkNote": "",
-      "lastChecked": "2026-12-02",
-      "lastStock": 12.45,
-      "lastStockAt": "2026-12-02T18:40:17.000894-05:00"
+      "lastChecked": "2026-12-03",
+      "lastStock": 12.51,
+      "lastStockAt": "2026-12-03T10:25:18.251290-05:00"
     },
     {
       "id": "AG-put-11.5-2026-12-04",
@@ -1103,7 +1108,7 @@
       "halfClosed": false,
       "remainingContracts": 2,
       "status": "open",
-      "lastMark": 0.25,
+      "lastMark": 0.225,
       "stockAtEntry": 6.42,
       "markHistory": [
         {
@@ -1160,6 +1165,11 @@
           "at": "2026-12-02T18:40:17.000894-05:00",
           "mark": 0.25,
           "stock": 6.36
+        },
+        {
+          "at": "2026-12-03T10:25:18.251290-05:00",
+          "mark": 0.225,
+          "stock": 6.475
         }
       ],
       "realizedPnl": 0,
@@ -1185,9 +1195,9 @@
       "outcome": "",
       "closedAt": "",
       "checkNote": "",
-      "lastChecked": "2026-12-02",
-      "lastStock": 6.36,
-      "lastStockAt": "2026-12-02T18:40:17.000894-05:00"
+      "lastChecked": "2026-12-03",
+      "lastStock": 6.475,
+      "lastStockAt": "2026-12-03T10:25:18.251290-05:00"
     },
     {
       "id": "HPQ-call-32-2026-12-04",
@@ -1272,7 +1282,7 @@
       "halfClosed": false,
       "remainingContracts": 1,
       "status": "open",
-      "lastMark": 0.445,
+      "lastMark": 0.425,
       "stockAtEntry": 28.4,
       "markHistory": [
         {
@@ -1294,6 +1304,11 @@
           "at": "2026-12-02T18:40:17.000894-05:00",
           "mark": 0.445,
           "stock": 28.61
+        },
+        {
+          "at": "2026-12-03T10:25:18.251290-05:00",
+          "mark": 0.425,
+          "stock": 28.328
         }
       ],
       "realizedPnl": 0,
@@ -1321,9 +1336,9 @@
       "outcome": "",
       "closedAt": "",
       "checkNote": "",
-      "lastChecked": "2026-12-02",
-      "lastStock": 28.61,
-      "lastStockAt": "2026-12-02T18:40:17.000894-05:00"
+      "lastChecked": "2026-12-03",
+      "lastStock": 28.328,
+      "lastStockAt": "2026-12-03T10:25:18.251290-05:00"
     },
     {
       "id": "MDLN-put-37.5-2026-12-18",
@@ -1398,13 +1413,18 @@
       "halfClosed": false,
       "remainingContracts": 1,
       "status": "open",
-      "lastMark": 0.5,
+      "lastMark": 0.475,
       "stockAtEntry": 12.33,
       "markHistory": [
         {
           "at": "2026-12-02T18:40:17.000894-05:00",
           "mark": 0.5,
           "stock": 12.33
+        },
+        {
+          "at": "2026-12-03T10:25:18.251290-05:00",
+          "mark": 0.475,
+          "stock": 12.455
         }
       ],
       "realizedPnl": 0,
@@ -1432,7 +1452,9 @@
       "outcome": "",
       "closedAt": "",
       "checkNote": "",
-      "lastChecked": "2026-12-02"
+      "lastChecked": "2026-12-03",
+      "lastStock": 12.455,
+      "lastStockAt": "2026-12-03T10:25:18.251290-05:00"
     },
     {
       "id": "IVR-call-5-2026-12-18",
@@ -1449,13 +1471,18 @@
       "halfClosed": false,
       "remainingContracts": 1,
       "status": "open",
-      "lastMark": 0.575,
+      "lastMark": 0.625,
       "stockAtEntry": 5.52,
       "markHistory": [
         {
           "at": "2026-12-02T18:40:17.000894-05:00",
           "mark": 0.575,
           "stock": 5.52
+        },
+        {
+          "at": "2026-12-03T10:25:18.251290-05:00",
+          "mark": 0.625,
+          "stock": 5.615
         }
       ],
       "realizedPnl": 0,
@@ -1482,7 +1509,9 @@
       "outcome": "",
       "closedAt": "",
       "checkNote": "",
-      "lastChecked": "2026-12-02"
+      "lastChecked": "2026-12-03",
+      "lastStock": 5.615,
+      "lastStockAt": "2026-12-03T10:25:18.251290-05:00"
     }
   ],
   "agentStats": {
