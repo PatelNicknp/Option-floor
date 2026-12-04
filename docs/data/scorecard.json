@@ -911,7 +911,7 @@
       "halfClosed": false,
       "remainingContracts": 1,
       "status": "open",
-      "lastMark": 0.5,
+      "lastMark": 0.58,
       "stockAtEntry": 12.82,
       "markHistory": [
         {
@@ -998,6 +998,11 @@
           "at": "2026-12-04T03:59:38.728393-05:00",
           "mark": 0.5,
           "stock": 12.55
+        },
+        {
+          "at": "2026-12-04T16:56:50.071891-05:00",
+          "mark": 0.58,
+          "stock": 12.26
         }
       ],
       "realizedPnl": 0,
@@ -1024,8 +1029,8 @@
       "closedAt": "",
       "checkNote": "",
       "lastChecked": "2026-12-04",
-      "lastStock": 12.55,
-      "lastStockAt": "2026-12-04T03:59:38.728393-05:00"
+      "lastStock": 12.26,
+      "lastStockAt": "2026-12-04T16:56:50.071891-05:00"
     },
     {
       "id": "AG-put-11.5-2026-12-04",
@@ -1292,7 +1297,7 @@
       "halfClosed": false,
       "remainingContracts": 1,
       "status": "open",
-      "lastMark": 0.37,
+      "lastMark": 0.52,
       "stockAtEntry": 28.4,
       "markHistory": [
         {
@@ -1324,6 +1329,11 @@
           "at": "2026-12-04T03:59:38.728393-05:00",
           "mark": 0.37,
           "stock": 28.32
+        },
+        {
+          "at": "2026-12-04T16:56:50.071891-05:00",
+          "mark": 0.52,
+          "stock": 28.86
         }
       ],
       "realizedPnl": 0,
@@ -1352,8 +1362,8 @@
       "closedAt": "",
       "checkNote": "",
       "lastChecked": "2026-12-04",
-      "lastStock": 28.32,
-      "lastStockAt": "2026-12-04T03:59:38.728393-05:00"
+      "lastStock": 28.86,
+      "lastStockAt": "2026-12-04T16:56:50.071891-05:00"
     },
     {
       "id": "MDLN-put-37.5-2026-12-18",
@@ -1428,7 +1438,7 @@
       "halfClosed": false,
       "remainingContracts": 1,
       "status": "open",
-      "lastMark": 0.75,
+      "lastMark": 0.5,
       "stockAtEntry": 12.33,
       "markHistory": [
         {
@@ -1445,6 +1455,11 @@
           "at": "2026-12-04T03:59:38.728393-05:00",
           "mark": 0.75,
           "stock": 12.92
+        },
+        {
+          "at": "2026-12-04T16:56:50.071891-05:00",
+          "mark": 0.5,
+          "stock": 12.43
         }
       ],
       "realizedPnl": 0,
@@ -1473,8 +1488,8 @@
       "closedAt": "",
       "checkNote": "",
       "lastChecked": "2026-12-04",
-      "lastStock": 12.92,
-      "lastStockAt": "2026-12-04T03:59:38.728393-05:00"
+      "lastStock": 12.43,
+      "lastStockAt": "2026-12-04T16:56:50.071891-05:00"
     },
     {
       "id": "IVR-call-5-2026-12-18",
@@ -1491,7 +1506,7 @@
       "halfClosed": false,
       "remainingContracts": 1,
       "status": "open",
-      "lastMark": 0.7,
+      "lastMark": 0.675,
       "stockAtEntry": 5.52,
       "markHistory": [
         {
@@ -1508,6 +1523,11 @@
           "at": "2026-12-04T03:59:38.728393-05:00",
           "mark": 0.7,
           "stock": 5.67
+        },
+        {
+          "at": "2026-12-04T16:56:50.071891-05:00",
+          "mark": 0.675,
+          "stock": 5.62
         }
       ],
       "realizedPnl": 0,
@@ -1535,8 +1555,58 @@
       "closedAt": "",
       "checkNote": "",
       "lastChecked": "2026-12-04",
-      "lastStock": 5.67,
-      "lastStockAt": "2026-12-04T03:59:38.728393-05:00"
+      "lastStock": 5.62,
+      "lastStockAt": "2026-12-04T16:56:50.071891-05:00"
+    },
+    {
+      "id": "CMPS-call-12-2026-12-18",
+      "openedAt": "2026-12-04T16:56:50.071891-05:00",
+      "ticker": "CMPS",
+      "company": "COMPASS Pathways Plc - American Depository Shares",
+      "action": "BUY CALL",
+      "contractSymbol": "CMPS261218C00012000",
+      "expiry": "2026-12-18",
+      "strike": 12.0,
+      "side": "call",
+      "entry": 0.15,
+      "contracts": 4,
+      "halfClosed": false,
+      "remainingContracts": 4,
+      "status": "open",
+      "lastMark": 0.15,
+      "stockAtEntry": 9.76,
+      "markHistory": [
+        {
+          "at": "2026-12-04T16:56:50.071891-05:00",
+          "mark": 0.15,
+          "stock": 9.76
+        }
+      ],
+      "realizedPnl": 0,
+      "agentVotes": {
+        "news": "yes",
+        "policy": "yes",
+        "sentiment": "yes",
+        "chart": "pass",
+        "options": "yes",
+        "risk": "yes",
+        "devil": "pass",
+        "head": "yes"
+      },
+      "tags": [
+        "cheap",
+        "policy"
+      ],
+      "lastExitDate": "2026-12-16",
+      "reason": "COMPASS Pathways Plc - American Depository Shares is about $9.76. Needham initiates Compass Pathways stock with Buy on FDA approval outlook - Investing.com. The daily chart is mixed. The December 18, 2026 $12 call is about $0.15.",
+      "newsUrl": "https://news.google.com/rss/articles/CBMizgFBVV95cUxObERpQm96dFM3NVpoSFdhNHp0THlwcnBmdm9BQnpOeFktWHg0eWtNc0pzbUF0cG5yZWE4MExjR3dSbUVfc1J3V25hbnhzWmRqS0FoR2J4LWpZUjZFMXdPQVFsUWVUM01UaFcxZ25wdHVCSHFjajh5YlNrWWxxQUtHSUpzVDJlZ1BBY3JPU0VCajZJTEFmaHBWaTRhS3NOb2VORVExaHA1Sms4S2VOMG45a0NoNkU3b3hZcFc1RlVIcGVMbzlQQzI5UHJrVFlFQQ?oc=5",
+      "confidence": "High",
+      "probableNews": false,
+      "notes": [],
+      "outcome": "",
+      "closedAt": "",
+      "checkNote": "",
+      "lastChecked": "2026-12-04"
     }
   ],
   "agentStats": {
