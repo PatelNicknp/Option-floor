@@ -911,7 +911,7 @@
       "halfClosed": false,
       "remainingContracts": 1,
       "status": "open",
-      "lastMark": 0.785,
+      "lastMark": 0.84,
       "stockAtEntry": 12.82,
       "markHistory": [
         {
@@ -1013,6 +1013,11 @@
           "at": "2026-12-07T10:25:17.888697-05:00",
           "mark": 0.785,
           "stock": 11.872
+        },
+        {
+          "at": "2026-12-07T18:40:27.347525-05:00",
+          "mark": 0.84,
+          "stock": 11.72
         }
       ],
       "realizedPnl": 0,
@@ -1039,8 +1044,8 @@
       "closedAt": "",
       "checkNote": "",
       "lastChecked": "2026-12-07",
-      "lastStock": 11.872,
-      "lastStockAt": "2026-12-07T10:25:17.888697-05:00"
+      "lastStock": 11.72,
+      "lastStockAt": "2026-12-07T18:40:27.347525-05:00"
     },
     {
       "id": "AG-put-11.5-2026-12-04",
@@ -1307,7 +1312,7 @@
       "halfClosed": false,
       "remainingContracts": 1,
       "status": "open",
-      "lastMark": 0.495,
+      "lastMark": 0.475,
       "stockAtEntry": 28.4,
       "markHistory": [
         {
@@ -1354,6 +1359,11 @@
           "at": "2026-12-07T10:25:17.888697-05:00",
           "mark": 0.495,
           "stock": 28.855
+        },
+        {
+          "at": "2026-12-07T18:40:27.347525-05:00",
+          "mark": 0.475,
+          "stock": 28.92
         }
       ],
       "realizedPnl": 0,
@@ -1382,8 +1392,8 @@
       "closedAt": "",
       "checkNote": "",
       "lastChecked": "2026-12-07",
-      "lastStock": 28.855,
-      "lastStockAt": "2026-12-07T10:25:17.888697-05:00"
+      "lastStock": 28.92,
+      "lastStockAt": "2026-12-07T18:40:27.347525-05:00"
     },
     {
       "id": "MDLN-put-37.5-2026-12-18",
@@ -1456,9 +1466,9 @@
       "entry": 0.5,
       "contracts": 1,
       "halfClosed": false,
-      "remainingContracts": 1,
-      "status": "open",
-      "lastMark": 0.5,
+      "remainingContracts": 0,
+      "status": "closed",
+      "lastMark": 0.25,
       "stockAtEntry": 12.33,
       "markHistory": [
         {
@@ -1490,9 +1500,14 @@
           "at": "2026-12-07T10:25:17.888697-05:00",
           "mark": 0.5,
           "stock": 12.625
+        },
+        {
+          "at": "2026-12-07T18:40:27.347525-05:00",
+          "mark": 0.25,
+          "stock": 11.83
         }
       ],
-      "realizedPnl": 0,
+      "realizedPnl": -25.0,
       "agentVotes": {
         "news": "yes",
         "policy": "pass",
@@ -1514,12 +1529,12 @@
       "confidence": "High",
       "probableNews": false,
       "notes": [],
-      "outcome": "",
-      "closedAt": "",
+      "outcome": "stop",
+      "closedAt": "2026-12-07",
       "checkNote": "",
       "lastChecked": "2026-12-07",
-      "lastStock": 12.625,
-      "lastStockAt": "2026-12-07T10:25:17.888697-05:00"
+      "lastStock": 11.83,
+      "lastStockAt": "2026-12-07T18:40:27.347525-05:00"
     },
     {
       "id": "IVR-call-5-2026-12-18",
@@ -1536,7 +1551,7 @@
       "halfClosed": false,
       "remainingContracts": 1,
       "status": "open",
-      "lastMark": 0.7,
+      "lastMark": 0.325,
       "stockAtEntry": 5.52,
       "markHistory": [
         {
@@ -1568,6 +1583,11 @@
           "at": "2026-12-07T10:25:17.888697-05:00",
           "mark": 0.7,
           "stock": 5.549
+        },
+        {
+          "at": "2026-12-07T18:40:27.347525-05:00",
+          "mark": 0.325,
+          "stock": 5.39
         }
       ],
       "realizedPnl": 0,
@@ -1595,8 +1615,8 @@
       "closedAt": "",
       "checkNote": "",
       "lastChecked": "2026-12-07",
-      "lastStock": 5.549,
-      "lastStockAt": "2026-12-07T10:25:17.888697-05:00"
+      "lastStock": 5.39,
+      "lastStockAt": "2026-12-07T18:40:27.347525-05:00"
     },
     {
       "id": "CMPS-call-12-2026-12-18",
@@ -1613,7 +1633,7 @@
       "halfClosed": false,
       "remainingContracts": 4,
       "status": "open",
-      "lastMark": 0.125,
+      "lastMark": 0.15,
       "stockAtEntry": 9.76,
       "markHistory": [
         {
@@ -1630,6 +1650,11 @@
           "at": "2026-12-07T10:25:17.888697-05:00",
           "mark": 0.125,
           "stock": 9.58
+        },
+        {
+          "at": "2026-12-07T18:40:27.347525-05:00",
+          "mark": 0.15,
+          "stock": 9.64
         }
       ],
       "realizedPnl": 0,
@@ -1657,15 +1682,64 @@
       "closedAt": "",
       "checkNote": "",
       "lastChecked": "2026-12-07",
-      "lastStock": 9.58,
-      "lastStockAt": "2026-12-07T10:25:17.888697-05:00"
+      "lastStock": 9.64,
+      "lastStockAt": "2026-12-07T18:40:27.347525-05:00"
+    },
+    {
+      "id": "APLD-put-12-2026-12-18",
+      "openedAt": "2026-12-07T18:40:27.347525-05:00",
+      "ticker": "APLD",
+      "company": "Applied Digital Corporation -",
+      "action": "BUY PUT",
+      "contractSymbol": "APLD261218P00012000",
+      "expiry": "2026-12-18",
+      "strike": 12.0,
+      "side": "put",
+      "entry": 0.63,
+      "contracts": 1,
+      "halfClosed": false,
+      "remainingContracts": 1,
+      "status": "open",
+      "lastMark": 0.63,
+      "stockAtEntry": 13.18,
+      "markHistory": [
+        {
+          "at": "2026-12-07T18:40:27.347525-05:00",
+          "mark": 0.63,
+          "stock": 13.18
+        }
+      ],
+      "realizedPnl": 0,
+      "agentVotes": {
+        "news": "yes",
+        "policy": "pass",
+        "sentiment": "yes",
+        "chart": "yes",
+        "options": "yes",
+        "risk": "yes",
+        "devil": "pass",
+        "head": "yes"
+      },
+      "tags": [
+        "cheap"
+      ],
+      "lastExitDate": "2026-12-16",
+      "reason": "Applied Digital Corporation - is about $13.18. Applied Digital Announces Proposed Offering of $1.49 - GlobeNewswire. The daily trend points down. The December 18, 2026 $12 put is about $0.63.",
+      "newsUrl": "https://news.google.com/rss/articles/CBMinwJBVV95cUxNenlYVGNZRjNpUVlKbjhIdGVhRFZqY2pKWFNoSE5ualA3UHdzSUk4amFrdzhlQ1M4NEZjREdRbjF4eDdUOVFXU3Z2VmdqUmNCOHlER2VQZlhaUTNiS3dvaGhOU2RTcVlOcmpBX3NBVUtDY1ByOE5JakpOekJ1TTZNd3dtMS05ck1PWXdVNnJfRDVENVhpR21zVm1SXzVKVmdhTXoxay1uZVJqUzQ4a0ZIbXc3YTJ5SlpkMlhrSk1aVkI2UGRoMmJURDg4TE9jaWRmLUlsWTdIWEFTZmh6d2NtRGdacFdVMlJKOXV2b25sejVVRXgwQlVxNm1fZzdpem5yQzVlUkxBU2drYW93aUhLNjhfNi1YcmxyWVd5TEdsNA?oc=5",
+      "confidence": "High",
+      "probableNews": false,
+      "notes": [],
+      "outcome": "",
+      "closedAt": "",
+      "checkNote": "",
+      "lastChecked": "2026-12-07"
     }
   ],
   "agentStats": {
     "news": {
       "wins": 6,
-      "losses": 4,
-      "weight": 1.05
+      "losses": 5,
+      "weight": 1.023
     },
     "policy": {
       "wins": 1,
@@ -1674,23 +1748,23 @@
     },
     "sentiment": {
       "wins": 6,
-      "losses": 5,
-      "weight": 1.023
-    },
-    "chart": {
-      "wins": 2,
-      "losses": 4,
-      "weight": 0.917
-    },
-    "options": {
-      "wins": 6,
       "losses": 6,
       "weight": 1.0
     },
+    "chart": {
+      "wins": 2,
+      "losses": 5,
+      "weight": 0.893
+    },
+    "options": {
+      "wins": 6,
+      "losses": 7,
+      "weight": 0.981
+    },
     "risk": {
       "wins": 5,
-      "losses": 5,
-      "weight": 1.0
+      "losses": 6,
+      "weight": 0.977
     },
     "devil": {
       "wins": 2,
@@ -1699,18 +1773,18 @@
     },
     "head": {
       "wins": 6,
-      "losses": 6,
-      "weight": 1.0
+      "losses": 7,
+      "weight": 0.981
     }
   },
   "setupStats": {
     "cheap": {
       "wins": 6,
-      "losses": 6
+      "losses": 7
     },
     "underpriced": {
       "wins": 4,
-      "losses": 3
+      "losses": 4
     },
     "policy": {
       "wins": 1,
@@ -1722,7 +1796,7 @@
     },
     "squeeze": {
       "wins": 0,
-      "losses": 1
+      "losses": 2
     },
     "leap": {
       "wins": 0,
