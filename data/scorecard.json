@@ -911,7 +911,7 @@
       "halfClosed": false,
       "remainingContracts": 1,
       "status": "open",
-      "lastMark": 0.975,
+      "lastMark": 0.91,
       "stockAtEntry": 12.82,
       "markHistory": [
         {
@@ -1023,6 +1023,11 @@
           "at": "2026-12-08T10:25:24.363787-05:00",
           "mark": 0.975,
           "stock": 11.455
+        },
+        {
+          "at": "2026-12-08T18:40:14.471443-05:00",
+          "mark": 0.91,
+          "stock": 11.54
         }
       ],
       "realizedPnl": 0,
@@ -1049,8 +1054,8 @@
       "closedAt": "",
       "checkNote": "",
       "lastChecked": "2026-12-08",
-      "lastStock": 11.455,
-      "lastStockAt": "2026-12-08T10:25:24.363787-05:00"
+      "lastStock": 11.54,
+      "lastStockAt": "2026-12-08T18:40:14.471443-05:00"
     },
     {
       "id": "AG-put-11.5-2026-12-04",
@@ -1317,7 +1322,7 @@
       "halfClosed": false,
       "remainingContracts": 1,
       "status": "open",
-      "lastMark": 0.54,
+      "lastMark": 0.505,
       "stockAtEntry": 28.4,
       "markHistory": [
         {
@@ -1374,6 +1379,11 @@
           "at": "2026-12-08T10:25:24.363787-05:00",
           "mark": 0.54,
           "stock": 29.247
+        },
+        {
+          "at": "2026-12-08T18:40:14.471443-05:00",
+          "mark": 0.505,
+          "stock": 28.73
         }
       ],
       "realizedPnl": 0,
@@ -1402,8 +1412,8 @@
       "closedAt": "",
       "checkNote": "",
       "lastChecked": "2026-12-08",
-      "lastStock": 29.247,
-      "lastStockAt": "2026-12-08T10:25:24.363787-05:00"
+      "lastStock": 28.73,
+      "lastStockAt": "2026-12-08T18:40:14.471443-05:00"
     },
     {
       "id": "MDLN-put-37.5-2026-12-18",
@@ -1561,7 +1571,7 @@
       "halfClosed": false,
       "remainingContracts": 1,
       "status": "open",
-      "lastMark": 0.575,
+      "lastMark": 0.5,
       "stockAtEntry": 5.52,
       "markHistory": [
         {
@@ -1603,6 +1613,11 @@
           "at": "2026-12-08T10:25:24.363787-05:00",
           "mark": 0.575,
           "stock": 5.366
+        },
+        {
+          "at": "2026-12-08T18:40:14.471443-05:00",
+          "mark": 0.5,
+          "stock": 5.33
         }
       ],
       "realizedPnl": 0,
@@ -1630,8 +1645,8 @@
       "closedAt": "",
       "checkNote": "",
       "lastChecked": "2026-12-08",
-      "lastStock": 5.366,
-      "lastStockAt": "2026-12-08T10:25:24.363787-05:00"
+      "lastStock": 5.33,
+      "lastStockAt": "2026-12-08T18:40:14.471443-05:00"
     },
     {
       "id": "CMPS-call-12-2026-12-18",
@@ -1646,9 +1661,9 @@
       "entry": 0.15,
       "contracts": 4,
       "halfClosed": false,
-      "remainingContracts": 4,
-      "status": "open",
-      "lastMark": 0.1,
+      "remainingContracts": 0,
+      "status": "closed",
+      "lastMark": 0.05,
       "stockAtEntry": 9.76,
       "markHistory": [
         {
@@ -1675,9 +1690,14 @@
           "at": "2026-12-08T10:25:24.363787-05:00",
           "mark": 0.1,
           "stock": 9.53
+        },
+        {
+          "at": "2026-12-08T18:40:14.471443-05:00",
+          "mark": 0.05,
+          "stock": 8.95
         }
       ],
-      "realizedPnl": 0,
+      "realizedPnl": -40.0,
       "agentVotes": {
         "news": "yes",
         "policy": "yes",
@@ -1698,12 +1718,12 @@
       "confidence": "High",
       "probableNews": false,
       "notes": [],
-      "outcome": "",
-      "closedAt": "",
+      "outcome": "stop",
+      "closedAt": "2026-12-08",
       "checkNote": "",
       "lastChecked": "2026-12-08",
-      "lastStock": 9.53,
-      "lastStockAt": "2026-12-08T10:25:24.363787-05:00"
+      "lastStock": 8.95,
+      "lastStockAt": "2026-12-08T18:40:14.471443-05:00"
     },
     {
       "id": "APLD-put-12-2026-12-18",
@@ -1720,7 +1740,7 @@
       "halfClosed": false,
       "remainingContracts": 1,
       "status": "open",
-      "lastMark": 0.685,
+      "lastMark": 0.635,
       "stockAtEntry": 13.18,
       "markHistory": [
         {
@@ -1732,6 +1752,11 @@
           "at": "2026-12-08T10:25:24.363787-05:00",
           "mark": 0.685,
           "stock": 12.62
+        },
+        {
+          "at": "2026-12-08T18:40:14.471443-05:00",
+          "mark": 0.635,
+          "stock": 12.92
         }
       ],
       "realizedPnl": 0,
@@ -1758,25 +1783,74 @@
       "closedAt": "",
       "checkNote": "",
       "lastChecked": "2026-12-08",
-      "lastStock": 12.62,
-      "lastStockAt": "2026-12-08T10:25:24.363787-05:00"
+      "lastStock": 12.92,
+      "lastStockAt": "2026-12-08T18:40:14.471443-05:00"
+    },
+    {
+      "id": "AGI-put-28-2026-12-18",
+      "openedAt": "2026-12-08T18:40:14.471443-05:00",
+      "ticker": "AGI",
+      "company": "Alamos Gold Inc. Class A Common Shares",
+      "action": "BUY PUT",
+      "contractSymbol": "AGI261218P00028000",
+      "expiry": "2026-12-18",
+      "strike": 28.0,
+      "side": "put",
+      "entry": 0.55,
+      "contracts": 1,
+      "halfClosed": false,
+      "remainingContracts": 1,
+      "status": "open",
+      "lastMark": 0.55,
+      "stockAtEntry": 29.16,
+      "markHistory": [
+        {
+          "at": "2026-12-08T18:40:14.471443-05:00",
+          "mark": 0.55,
+          "stock": 29.16
+        }
+      ],
+      "realizedPnl": 0,
+      "agentVotes": {
+        "news": "yes",
+        "policy": "pass",
+        "sentiment": "yes",
+        "chart": "pass",
+        "options": "yes",
+        "risk": "yes",
+        "devil": "yes",
+        "head": "yes"
+      },
+      "tags": [
+        "cheap"
+      ],
+      "lastExitDate": "2026-12-16",
+      "reason": "Alamos Gold Inc. Class A Common Shares is about $29.16. Trident Closes $33.2 Million Offering with Strategic Investment from Alamos Gold - GlobeNewswire. The daily chart is mixed. The December 18, 2026 $28 put is about $0.55.",
+      "newsUrl": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOdG1yc3FENER5VUdwcjhRX3BLTGpFTndGamZ0d0NZQmoxNW1DY01wVkF0QVVvc2gwQWVnNVphbWVPX09ZY1dudWhXaFNTQmxQUXdCSVh6ZlhvOVB3aTBrakQybk5FaWNfR0k5UU9pekxUU3Y2cHFaTEs0QXB5eWEwMkdFdXcyYmlMNmpZeTBWQ2R6aWd4bGlnUHZMTDRnaXNLNzhNVnFLeXJYYk51Z0UwSEZiNjd0ajZxUXJTT3c2aF96cnpqS191ZVh0M0hWcThHWmFHSXdsTnZzRmhRaUpfNGoybDVUQQ?oc=5",
+      "confidence": "High",
+      "probableNews": false,
+      "notes": [],
+      "outcome": "",
+      "closedAt": "",
+      "checkNote": "",
+      "lastChecked": "2026-12-08"
     }
   ],
   "agentStats": {
     "news": {
       "wins": 6,
-      "losses": 5,
-      "weight": 1.023
+      "losses": 6,
+      "weight": 1.0
     },
     "policy": {
       "wins": 1,
-      "losses": 1,
+      "losses": 2,
       "weight": 1.0
     },
     "sentiment": {
       "wins": 6,
-      "losses": 6,
-      "weight": 1.0
+      "losses": 7,
+      "weight": 0.981
     },
     "chart": {
       "wins": 2,
@@ -1785,13 +1859,13 @@
     },
     "options": {
       "wins": 6,
-      "losses": 7,
-      "weight": 0.981
+      "losses": 8,
+      "weight": 0.964
     },
     "risk": {
       "wins": 5,
-      "losses": 6,
-      "weight": 0.977
+      "losses": 7,
+      "weight": 0.958
     },
     "devil": {
       "wins": 2,
@@ -1800,14 +1874,14 @@
     },
     "head": {
       "wins": 6,
-      "losses": 7,
-      "weight": 0.981
+      "losses": 8,
+      "weight": 0.964
     }
   },
   "setupStats": {
     "cheap": {
       "wins": 6,
-      "losses": 7
+      "losses": 8
     },
     "underpriced": {
       "wins": 4,
@@ -1815,7 +1889,7 @@
     },
     "policy": {
       "wins": 1,
-      "losses": 2
+      "losses": 3
     },
     "probable-news": {
       "wins": 0,
