@@ -911,7 +911,7 @@
       "halfClosed": false,
       "remainingContracts": 1,
       "status": "open",
-      "lastMark": 0.74,
+      "lastMark": 0.39,
       "stockAtEntry": 12.82,
       "markHistory": [
         {
@@ -1048,6 +1048,11 @@
           "at": "2026-12-10T18:40:14.464461-05:00",
           "mark": 0.74,
           "stock": 11.82
+        },
+        {
+          "at": "2026-12-11T18:40:21.733729-05:00",
+          "mark": 0.39,
+          "stock": 12.92
         }
       ],
       "realizedPnl": 0,
@@ -1073,9 +1078,9 @@
       "outcome": "",
       "closedAt": "",
       "checkNote": "",
-      "lastChecked": "2026-12-10",
-      "lastStock": 11.82,
-      "lastStockAt": "2026-12-10T18:40:14.464461-05:00"
+      "lastChecked": "2026-12-11",
+      "lastStock": 12.92,
+      "lastStockAt": "2026-12-11T18:40:21.733729-05:00"
     },
     {
       "id": "AG-put-11.5-2026-12-04",
@@ -1342,7 +1347,7 @@
       "halfClosed": false,
       "remainingContracts": 1,
       "status": "open",
-      "lastMark": 0.42,
+      "lastMark": 0.395,
       "stockAtEntry": 28.4,
       "markHistory": [
         {
@@ -1424,6 +1429,11 @@
           "at": "2026-12-10T18:40:14.464461-05:00",
           "mark": 0.42,
           "stock": 28.05
+        },
+        {
+          "at": "2026-12-11T18:40:21.733729-05:00",
+          "mark": 0.395,
+          "stock": 27.82
         }
       ],
       "realizedPnl": 0,
@@ -1451,9 +1461,9 @@
       "outcome": "",
       "closedAt": "",
       "checkNote": "",
-      "lastChecked": "2026-12-10",
-      "lastStock": 28.05,
-      "lastStockAt": "2026-12-10T18:40:14.464461-05:00"
+      "lastChecked": "2026-12-11",
+      "lastStock": 27.82,
+      "lastStockAt": "2026-12-11T18:40:21.733729-05:00"
     },
     {
       "id": "MDLN-put-37.5-2026-12-18",
@@ -1611,7 +1621,7 @@
       "halfClosed": false,
       "remainingContracts": 1,
       "status": "open",
-      "lastMark": 0.575,
+      "lastMark": 0.475,
       "stockAtEntry": 5.52,
       "markHistory": [
         {
@@ -1678,6 +1688,11 @@
           "at": "2026-12-10T18:40:14.464461-05:00",
           "mark": 0.575,
           "stock": 5.55
+        },
+        {
+          "at": "2026-12-11T18:40:21.733729-05:00",
+          "mark": 0.475,
+          "stock": 5.57
         }
       ],
       "realizedPnl": 0,
@@ -1704,9 +1719,9 @@
       "outcome": "",
       "closedAt": "",
       "checkNote": "",
-      "lastChecked": "2026-12-10",
-      "lastStock": 5.55,
-      "lastStockAt": "2026-12-10T18:40:14.464461-05:00"
+      "lastChecked": "2026-12-11",
+      "lastStock": 5.57,
+      "lastStockAt": "2026-12-11T18:40:21.733729-05:00"
     },
     {
       "id": "CMPS-call-12-2026-12-18",
@@ -1798,9 +1813,9 @@
       "entry": 0.63,
       "contracts": 1,
       "halfClosed": false,
-      "remainingContracts": 1,
-      "status": "open",
-      "lastMark": 1.015,
+      "remainingContracts": 0,
+      "status": "closed",
+      "lastMark": 1.51,
       "stockAtEntry": 13.18,
       "markHistory": [
         {
@@ -1837,9 +1852,14 @@
           "at": "2026-12-10T18:40:14.464461-05:00",
           "mark": 1.015,
           "stock": 11.64
+        },
+        {
+          "at": "2026-12-11T18:40:21.733729-05:00",
+          "mark": 1.51,
+          "stock": 10.665
         }
       ],
-      "realizedPnl": 0,
+      "realizedPnl": 88.0,
       "agentVotes": {
         "news": "yes",
         "policy": "pass",
@@ -1859,12 +1879,12 @@
       "confidence": "High",
       "probableNews": false,
       "notes": [],
-      "outcome": "",
-      "closedAt": "",
+      "outcome": "target",
+      "closedAt": "2026-12-11",
       "checkNote": "",
-      "lastChecked": "2026-12-10",
-      "lastStock": 11.64,
-      "lastStockAt": "2026-12-10T18:40:14.464461-05:00"
+      "lastChecked": "2026-12-11",
+      "lastStock": 10.665,
+      "lastStockAt": "2026-12-11T18:40:21.733729-05:00"
     },
     {
       "id": "AGI-put-28-2026-12-18",
@@ -1881,7 +1901,7 @@
       "halfClosed": false,
       "remainingContracts": 1,
       "status": "open",
-      "lastMark": 0.825,
+      "lastMark": 0.7,
       "stockAtEntry": 29.16,
       "markHistory": [
         {
@@ -1908,6 +1928,11 @@
           "at": "2026-12-10T18:40:14.464461-05:00",
           "mark": 0.825,
           "stock": 28.17
+        },
+        {
+          "at": "2026-12-11T18:40:21.733729-05:00",
+          "mark": 0.7,
+          "stock": 28.28
         }
       ],
       "realizedPnl": 0,
@@ -1933,16 +1958,66 @@
       "outcome": "",
       "closedAt": "",
       "checkNote": "",
-      "lastChecked": "2026-12-10",
-      "lastStock": 28.17,
-      "lastStockAt": "2026-12-10T18:40:14.464461-05:00"
+      "lastChecked": "2026-12-11",
+      "lastStock": 28.28,
+      "lastStockAt": "2026-12-11T18:40:21.733729-05:00"
+    },
+    {
+      "id": "GME-put-17-2027-03-19",
+      "openedAt": "2026-12-11T18:40:21.733729-05:00",
+      "ticker": "GME",
+      "company": "GameStop",
+      "action": "BUY PUT",
+      "contractSymbol": "GME270319P00017000",
+      "expiry": "2027-03-19",
+      "strike": 17.0,
+      "side": "put",
+      "entry": 0.475,
+      "contracts": 1,
+      "halfClosed": false,
+      "remainingContracts": 1,
+      "status": "open",
+      "lastMark": 0.475,
+      "stockAtEntry": 20.8,
+      "markHistory": [
+        {
+          "at": "2026-12-11T18:40:21.733729-05:00",
+          "mark": 0.475,
+          "stock": 20.8
+        }
+      ],
+      "realizedPnl": 0,
+      "agentVotes": {
+        "news": "yes",
+        "policy": "pass",
+        "sentiment": "yes",
+        "chart": "yes",
+        "options": "yes",
+        "risk": "yes",
+        "devil": "pass",
+        "head": "yes"
+      },
+      "tags": [
+        "cheap",
+        "underpriced"
+      ],
+      "lastExitDate": "2027-03-05",
+      "reason": "GameStop is about $20.80. GameStop Sinks on Planned Stock Offering. EBay Is the Prize It Wants. - Barron's. The daily trend points down. The March 19, 2027 $17 put is about $0.47.",
+      "newsUrl": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9LdkdGNDFLdjFqSlVfdllYcjRveDIwbE0wZEVvWllfUDlTR0JheWZ5eldnRThNSXdpeUd3RmxjQlhJODZiUWFMWVhGaWZmbjg1dmQ1X2E0T3RIbndWUEMzNmtKM01KMlgwTWh6NlV0UzQwVkFJVVdQVTRUVQ?oc=5",
+      "confidence": "High",
+      "probableNews": false,
+      "notes": [],
+      "outcome": "",
+      "closedAt": "",
+      "checkNote": "",
+      "lastChecked": "2026-12-11"
     }
   ],
   "agentStats": {
     "news": {
-      "wins": 6,
+      "wins": 7,
       "losses": 6,
-      "weight": 1.0
+      "weight": 1.019
     },
     "policy": {
       "wins": 1,
@@ -1950,24 +2025,24 @@
       "weight": 1.0
     },
     "sentiment": {
+      "wins": 7,
+      "losses": 7,
+      "weight": 1.0
+    },
+    "chart": {
+      "wins": 3,
+      "losses": 5,
+      "weight": 0.938
+    },
+    "options": {
+      "wins": 7,
+      "losses": 8,
+      "weight": 0.983
+    },
+    "risk": {
       "wins": 6,
       "losses": 7,
       "weight": 0.981
-    },
-    "chart": {
-      "wins": 2,
-      "losses": 5,
-      "weight": 0.893
-    },
-    "options": {
-      "wins": 6,
-      "losses": 8,
-      "weight": 0.964
-    },
-    "risk": {
-      "wins": 5,
-      "losses": 7,
-      "weight": 0.958
     },
     "devil": {
       "wins": 2,
@@ -1975,14 +2050,14 @@
       "weight": 1.0
     },
     "head": {
-      "wins": 6,
+      "wins": 7,
       "losses": 8,
-      "weight": 0.964
+      "weight": 0.983
     }
   },
   "setupStats": {
     "cheap": {
-      "wins": 6,
+      "wins": 7,
       "losses": 8
     },
     "underpriced": {
@@ -2039,6 +2114,11 @@
     {
       "weekOf": "2026-12-04",
       "note": "In the last seven days the desk opened 4 paper idea(s) and finished 5. 2 finished ahead and 3 did not. Finished ideas are up $4. News Scout has the best paper record so far, right on 6 of 10 finished ideas it liked. Market mood: Market mood is unclear. The market is not a clear calm uptrend or a clear fearful tape. The desk would rather wait than force a side. Next week, keep each idea inside the small-bet band and skip headlines that are not clearly good or bad news.",
+      "paused": false
+    },
+    {
+      "weekOf": "2026-12-11",
+      "note": "In the last seven days the desk opened 4 paper idea(s) and finished 4. 1 finished ahead and 3 did not. Finished ideas are down $32. News Scout has the best paper record so far, right on 7 of 13 finished ideas it liked. Market mood: Fearful market. The VIX is elevated or the S&P 500 is under its longer averages. The desk prefers puts. Next week, keep each idea inside the small-bet band and skip headlines that are not clearly good or bad news.",
       "paused": false
     }
   ]
