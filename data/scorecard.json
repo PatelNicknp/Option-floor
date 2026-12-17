@@ -911,7 +911,7 @@
       "halfClosed": false,
       "remainingContracts": 1,
       "status": "open",
-      "lastMark": 0.64,
+      "lastMark": 0.59,
       "stockAtEntry": 12.82,
       "markHistory": [
         {
@@ -1078,6 +1078,11 @@
           "at": "2026-12-17T10:25:17.783712-05:00",
           "mark": 0.64,
           "stock": 11.885
+        },
+        {
+          "at": "2026-12-17T18:46:47.605216-05:00",
+          "mark": 0.59,
+          "stock": 12.01
         }
       ],
       "realizedPnl": 0,
@@ -1104,8 +1109,8 @@
       "closedAt": "",
       "checkNote": "",
       "lastChecked": "2026-12-17",
-      "lastStock": 11.885,
-      "lastStockAt": "2026-12-17T10:25:17.783712-05:00"
+      "lastStock": 12.01,
+      "lastStockAt": "2026-12-17T18:46:47.605216-05:00"
     },
     {
       "id": "AG-put-11.5-2026-12-04",
@@ -2062,7 +2067,7 @@
       "halfClosed": false,
       "remainingContracts": 1,
       "status": "open",
-      "lastMark": 0.41,
+      "lastMark": 0.385,
       "stockAtEntry": 20.8,
       "markHistory": [
         {
@@ -2094,6 +2099,11 @@
           "at": "2026-12-17T10:25:17.783712-05:00",
           "mark": 0.41,
           "stock": 21.32
+        },
+        {
+          "at": "2026-12-17T18:46:47.605216-05:00",
+          "mark": 0.385,
+          "stock": 21.23
         }
       ],
       "realizedPnl": 0,
@@ -2121,8 +2131,59 @@
       "closedAt": "",
       "checkNote": "",
       "lastChecked": "2026-12-17",
-      "lastStock": 21.32,
-      "lastStockAt": "2026-12-17T10:25:17.783712-05:00"
+      "lastStock": 21.23,
+      "lastStockAt": "2026-12-17T18:46:47.605216-05:00"
+    },
+    {
+      "id": "JBS-call-14-2027-01-15",
+      "openedAt": "2026-12-17T18:46:47.605216-05:00",
+      "ticker": "JBS",
+      "company": "JBS N.V. Class A Common Shares",
+      "action": "BUY CALL",
+      "contractSymbol": "JBS270115C00014000",
+      "expiry": "2027-01-15",
+      "strike": 14.0,
+      "side": "call",
+      "entry": 0.25,
+      "contracts": 2,
+      "halfClosed": false,
+      "remainingContracts": 2,
+      "status": "open",
+      "lastMark": 0.25,
+      "stockAtEntry": 13.06,
+      "markHistory": [
+        {
+          "at": "2026-12-17T18:46:47.605216-05:00",
+          "mark": 0.25,
+          "stock": 13.06
+        }
+      ],
+      "realizedPnl": 0,
+      "agentVotes": {
+        "news": "pass",
+        "policy": "pass",
+        "sentiment": "yes",
+        "chart": "yes",
+        "options": "yes",
+        "risk": "yes",
+        "devil": "pass",
+        "head": "yes"
+      },
+      "tags": [
+        "cheap",
+        "filing",
+        "probable-news"
+      ],
+      "lastExitDate": "2027-01-13",
+      "reason": "JBS N.V. Class A Common Shares is about $13.06. Australian Regulator Approves JBS Partnership with Indonesia\u2019s Sovereign Fund. The daily trend points up. The January 15, 2027 $14 call is about $0.25.",
+      "newsUrl": "https://finance.yahoo.com/markets/stocks/articles/australian-regulator-approves-jbs-partnership-215300097.html?.tsrc=rss",
+      "confidence": "Low",
+      "probableNews": true,
+      "notes": [],
+      "outcome": "",
+      "closedAt": "",
+      "checkNote": "",
+      "lastChecked": "2026-12-17"
     }
   ],
   "agentStats": {
