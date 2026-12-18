@@ -911,7 +911,7 @@
       "halfClosed": false,
       "remainingContracts": 1,
       "status": "open",
-      "lastMark": 0.59,
+      "lastMark": 0.505,
       "stockAtEntry": 12.82,
       "markHistory": [
         {
@@ -1083,6 +1083,11 @@
           "at": "2026-12-17T18:46:47.605216-05:00",
           "mark": 0.59,
           "stock": 12.01
+        },
+        {
+          "at": "2026-12-18T10:25:31.582361-05:00",
+          "mark": 0.505,
+          "stock": 12.155
         }
       ],
       "realizedPnl": 0,
@@ -1108,9 +1113,9 @@
       "outcome": "",
       "closedAt": "",
       "checkNote": "",
-      "lastChecked": "2026-12-17",
-      "lastStock": 12.01,
-      "lastStockAt": "2026-12-17T18:46:47.605216-05:00"
+      "lastChecked": "2026-12-18",
+      "lastStock": 12.155,
+      "lastStockAt": "2026-12-18T10:25:31.582361-05:00"
     },
     {
       "id": "AG-put-11.5-2026-12-04",
@@ -2067,7 +2072,7 @@
       "halfClosed": false,
       "remainingContracts": 1,
       "status": "open",
-      "lastMark": 0.385,
+      "lastMark": 0.37,
       "stockAtEntry": 20.8,
       "markHistory": [
         {
@@ -2104,6 +2109,11 @@
           "at": "2026-12-17T18:46:47.605216-05:00",
           "mark": 0.385,
           "stock": 21.23
+        },
+        {
+          "at": "2026-12-18T10:25:31.582361-05:00",
+          "mark": 0.37,
+          "stock": 21.15
         }
       ],
       "realizedPnl": 0,
@@ -2130,9 +2140,9 @@
       "outcome": "",
       "closedAt": "",
       "checkNote": "",
-      "lastChecked": "2026-12-17",
-      "lastStock": 21.23,
-      "lastStockAt": "2026-12-17T18:46:47.605216-05:00"
+      "lastChecked": "2026-12-18",
+      "lastStock": 21.15,
+      "lastStockAt": "2026-12-18T10:25:31.582361-05:00"
     },
     {
       "id": "JBS-call-14-2027-01-15",
@@ -2156,6 +2166,11 @@
           "at": "2026-12-17T18:46:47.605216-05:00",
           "mark": 0.25,
           "stock": 13.06
+        },
+        {
+          "at": "2026-12-18T10:25:31.582361-05:00",
+          "mark": 0.25,
+          "stock": 13.15
         }
       ],
       "realizedPnl": 0,
@@ -2183,7 +2198,109 @@
       "outcome": "",
       "closedAt": "",
       "checkNote": "",
-      "lastChecked": "2026-12-17"
+      "lastChecked": "2026-12-18",
+      "lastStock": 13.15,
+      "lastStockAt": "2026-12-18T10:25:31.582361-05:00"
+    },
+    {
+      "id": "CMPS-call-12-2027-01-15",
+      "openedAt": "2026-12-18T10:25:31.582361-05:00",
+      "ticker": "CMPS",
+      "company": "COMPASS Pathways Plc - American Depository Shares",
+      "action": "BUY CALL",
+      "contractSymbol": "CMPS270115C00012000",
+      "expiry": "2027-01-15",
+      "strike": 12.0,
+      "side": "call",
+      "entry": 0.7,
+      "contracts": 1,
+      "halfClosed": false,
+      "remainingContracts": 1,
+      "status": "open",
+      "lastMark": 0.7,
+      "stockAtEntry": 10.87,
+      "markHistory": [
+        {
+          "at": "2026-12-18T10:25:31.582361-05:00",
+          "mark": 0.7,
+          "stock": 10.87
+        }
+      ],
+      "realizedPnl": 0,
+      "agentVotes": {
+        "news": "yes",
+        "policy": "yes",
+        "sentiment": "yes",
+        "chart": "yes",
+        "options": "yes",
+        "risk": "yes",
+        "devil": "yes",
+        "head": "yes"
+      },
+      "tags": [
+        "cheap",
+        "squeeze",
+        "policy"
+      ],
+      "lastExitDate": "2027-01-13",
+      "reason": "COMPASS Pathways Plc - American Depository Shares is about $10.87. Compass Pathways Plans To Donate Yet-To-Be-Approved Depression Treatment To Veterans \u2013 Retail Says Move Set.... The daily trend points up. The January 15, 2027 $12 call is about $0.70.",
+      "newsUrl": "https://news.google.com/rss/articles/CBMiowJBVV95cUxQYll0cXFBRmJmQ1dZTWd5QlNyQzVNMzhiT2ZjVmlHZU5oWUhGZ1RBNlotUXZCc1YtWUxsWGVwakpKd2Z1d0lsS3p1WFNTcjlWTDQ5Y2NCNUNSSHlOdkoybmFiNUliLW90UmhPR0NmNXhGT0R2TWprSlp5TnBSdi1nQTByOGI0M2hJdGdNLXREdXJtVWl2NkNhUExoUnFHM0VySk90bFFEd2xYekpoYVFfZTJvaTM5aDhrNHNQVWNkeG1CZV9jZ0k0emRfOVZXRmpydGxiN3hZRzlZTl8zM3V2cm43d0o2YnBRUWVXYmg3dnE3TUYzZDN1SzBnejdDaUFOMURVaVZDRHZPbnpUbzJocERtWUEzZlRvb0xtdkxkajV1RXM?oc=5",
+      "confidence": "High",
+      "probableNews": false,
+      "notes": [],
+      "outcome": "",
+      "closedAt": "",
+      "checkNote": "",
+      "lastChecked": "2026-12-18"
+    },
+    {
+      "id": "EVLV-call-5.5-2027-01-15",
+      "openedAt": "2026-12-18T10:25:31.582361-05:00",
+      "ticker": "EVLV",
+      "company": "Evolv Technologies Holdings, Inc. -",
+      "action": "BUY CALL",
+      "contractSymbol": "EVLV270115C00005500",
+      "expiry": "2027-01-15",
+      "strike": 5.5,
+      "side": "call",
+      "entry": 0.625,
+      "contracts": 1,
+      "halfClosed": false,
+      "remainingContracts": 1,
+      "status": "open",
+      "lastMark": 0.625,
+      "stockAtEntry": 6.09,
+      "markHistory": [
+        {
+          "at": "2026-12-18T10:25:31.582361-05:00",
+          "mark": 0.625,
+          "stock": 6.09
+        }
+      ],
+      "realizedPnl": 0,
+      "agentVotes": {
+        "news": "yes",
+        "policy": "pass",
+        "sentiment": "yes",
+        "chart": "yes",
+        "options": "yes",
+        "risk": "pass",
+        "devil": "pass",
+        "head": "yes"
+      },
+      "tags": [
+        "cheap"
+      ],
+      "lastExitDate": "2027-01-13",
+      "reason": "Evolv Technologies Holdings, Inc. - is about $6.09. Why Evolv Technology Stock Is In Focus After AI Screening Upgrade - Yahoo Finance. The daily trend points up. The January 15, 2027 $5.5 call is about $0.62.",
+      "newsUrl": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOM3RoUVRUZUVQQXJzM0RFY3dTbjgwVlUxUEl0cGpfTlBHLUVXWlpPZVRtbVdXVTM0VDBFakZlemZiMWlIWEdvMm9nZWJLMVRKMm8ybUFpNUdOeS1HR3oyS3pjT0ZsTXBobFFtZ0swLU1CMVF2aHdpM2JyUkpkWW9oS3ZqZWs5UXFfMXlJWEpGVEVINkYzTGpLVUZFQzA?oc=5",
+      "confidence": "Medium",
+      "probableNews": false,
+      "notes": [],
+      "outcome": "",
+      "closedAt": "",
+      "checkNote": "",
+      "lastChecked": "2026-12-18"
     }
   ],
   "agentStats": {
@@ -2292,6 +2409,11 @@
     {
       "weekOf": "2026-12-11",
       "note": "In the last seven days the desk opened 4 paper idea(s) and finished 4. 1 finished ahead and 3 did not. Finished ideas are down $32. News Scout has the best paper record so far, right on 7 of 13 finished ideas it liked. Market mood: Fearful market. The VIX is elevated or the S&P 500 is under its longer averages. The desk prefers puts. Next week, keep each idea inside the small-bet band and skip headlines that are not clearly good or bad news.",
+      "paused": false
+    },
+    {
+      "weekOf": "2026-12-18",
+      "note": "In the last seven days the desk opened 4 paper idea(s) and finished 4. 3 finished ahead and 1 did not. Finished ideas are up $170. Devil's Advocate has the best paper record so far, right on 3 of 4 finished ideas it liked. Market mood: Market mood is unclear. The market is not a clear calm uptrend or a clear fearful tape. The desk would rather wait than force a side. Next week, keep each idea inside the small-bet band and skip headlines that are not clearly good or bad news.",
       "paused": false
     }
   ]
