@@ -911,7 +911,7 @@
       "halfClosed": false,
       "remainingContracts": 1,
       "status": "open",
-      "lastMark": 0.415,
+      "lastMark": 0.435,
       "stockAtEntry": 12.82,
       "markHistory": [
         {
@@ -1093,6 +1093,11 @@
           "at": "2026-12-21T10:25:19.739015-05:00",
           "mark": 0.415,
           "stock": 12.25
+        },
+        {
+          "at": "2026-12-21T22:15:08.473377-05:00",
+          "mark": 0.435,
+          "stock": 12.15
         }
       ],
       "realizedPnl": 0,
@@ -1119,8 +1124,8 @@
       "closedAt": "",
       "checkNote": "",
       "lastChecked": "2026-12-21",
-      "lastStock": 12.25,
-      "lastStockAt": "2026-12-21T10:25:19.739015-05:00"
+      "lastStock": 12.15,
+      "lastStockAt": "2026-12-21T22:15:08.473377-05:00"
     },
     {
       "id": "AG-put-11.5-2026-12-04",
@@ -2077,7 +2082,7 @@
       "halfClosed": false,
       "remainingContracts": 1,
       "status": "open",
-      "lastMark": 0.31,
+      "lastMark": 0.44,
       "stockAtEntry": 20.8,
       "markHistory": [
         {
@@ -2124,6 +2129,11 @@
           "at": "2026-12-21T10:25:19.739015-05:00",
           "mark": 0.31,
           "stock": 20.81
+        },
+        {
+          "at": "2026-12-21T22:15:08.473377-05:00",
+          "mark": 0.44,
+          "stock": 20.32
         }
       ],
       "realizedPnl": 0,
@@ -2151,8 +2161,8 @@
       "closedAt": "",
       "checkNote": "",
       "lastChecked": "2026-12-21",
-      "lastStock": 20.81,
-      "lastStockAt": "2026-12-21T10:25:19.739015-05:00"
+      "lastStock": 20.32,
+      "lastStockAt": "2026-12-21T22:15:08.473377-05:00"
     },
     {
       "id": "JBS-call-14-2027-01-15",
@@ -2186,6 +2196,11 @@
           "at": "2026-12-21T10:25:19.739015-05:00",
           "mark": 0.25,
           "stock": 13.27
+        },
+        {
+          "at": "2026-12-21T22:15:08.473377-05:00",
+          "mark": 0.25,
+          "stock": 13.3
         }
       ],
       "realizedPnl": 0,
@@ -2214,8 +2229,8 @@
       "closedAt": "",
       "checkNote": "",
       "lastChecked": "2026-12-21",
-      "lastStock": 13.27,
-      "lastStockAt": "2026-12-21T10:25:19.739015-05:00"
+      "lastStock": 13.3,
+      "lastStockAt": "2026-12-21T22:15:08.473377-05:00"
     },
     {
       "id": "CMPS-call-12-2027-01-15",
@@ -2232,7 +2247,7 @@
       "halfClosed": false,
       "remainingContracts": 1,
       "status": "open",
-      "lastMark": 0.9,
+      "lastMark": 0.8,
       "stockAtEntry": 10.87,
       "markHistory": [
         {
@@ -2244,6 +2259,11 @@
           "at": "2026-12-21T10:25:19.739015-05:00",
           "mark": 0.9,
           "stock": 11.33
+        },
+        {
+          "at": "2026-12-21T22:15:08.473377-05:00",
+          "mark": 0.8,
+          "stock": 11.14
         }
       ],
       "realizedPnl": 0,
@@ -2272,8 +2292,8 @@
       "closedAt": "",
       "checkNote": "",
       "lastChecked": "2026-12-21",
-      "lastStock": 11.33,
-      "lastStockAt": "2026-12-21T10:25:19.739015-05:00"
+      "lastStock": 11.14,
+      "lastStockAt": "2026-12-21T22:15:08.473377-05:00"
     },
     {
       "id": "EVLV-call-5.5-2027-01-15",
@@ -2290,7 +2310,7 @@
       "halfClosed": false,
       "remainingContracts": 1,
       "status": "open",
-      "lastMark": 0.65,
+      "lastMark": 0.625,
       "stockAtEntry": 6.09,
       "markHistory": [
         {
@@ -2302,6 +2322,11 @@
           "at": "2026-12-21T10:25:19.739015-05:00",
           "mark": 0.65,
           "stock": 5.915
+        },
+        {
+          "at": "2026-12-21T22:15:08.473377-05:00",
+          "mark": 0.625,
+          "stock": 5.93
         }
       ],
       "realizedPnl": 0,
@@ -2328,8 +2353,8 @@
       "closedAt": "",
       "checkNote": "",
       "lastChecked": "2026-12-21",
-      "lastStock": 5.915,
-      "lastStockAt": "2026-12-21T10:25:19.739015-05:00"
+      "lastStock": 5.93,
+      "lastStockAt": "2026-12-21T22:15:08.473377-05:00"
     }
   ],
   "agentStats": {

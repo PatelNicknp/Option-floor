@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-21T10:25:19.739015-05:00",
-  "runLabel": "Morning check",
+  "generatedAt": "2026-12-21T22:15:08.473377-05:00",
+  "runLabel": "Manual check",
   "disclaimer": "Options Floor is not a broker and not advice. It never places trades, never connects to a brokerage, and does not send alerts. Options can expire worthless. You can lose the whole premium.",
   "banner": "Some data sources did not answer, and nothing passed the rules. Nasdaq earnings calendar.",
   "stale": false,
@@ -10,7 +10,7 @@
       "id": "nasdaq_listed",
       "label": "Nasdaq symbol list",
       "ok": true,
-      "detail": "3310 stocks"
+      "detail": "3306 stocks"
     },
     {
       "id": "other_listed",
@@ -22,7 +22,7 @@
       "id": "sec_tickers",
       "label": "SEC company list",
       "ok": true,
-      "detail": "Added 3910 names that were not already listed"
+      "detail": "Added 3898 names that were not already listed"
     },
     {
       "id": "google_news",
@@ -76,19 +76,19 @@
       "id": "prnewswire",
       "label": "PR Newswire",
       "ok": true,
-      "detail": "52 releases"
+      "detail": "49 releases"
     },
     {
       "id": "globenewswire",
       "label": "GlobeNewswire",
       "ok": true,
-      "detail": "59 releases through Google News (the wire's own feed did not answer)"
+      "detail": "60 releases through Google News (the wire's own feed did not answer)"
     },
     {
       "id": "businesswire",
       "label": "Business Wire",
       "ok": true,
-      "detail": "55 releases through Google News (the wire's own feed did not answer)"
+      "detail": "53 releases through Google News (the wire's own feed did not answer)"
     },
     {
       "id": "federal_register",
@@ -106,13 +106,13 @@
       "id": "yahoo_quick_prices",
       "label": "Quick price check",
       "ok": true,
-      "detail": "Priced 164 of 165 news names before pulling charts."
+      "detail": "Priced 159 of 164 news names before pulling charts."
     },
     {
       "id": "yahoo_headlines",
       "label": "Yahoo Finance headlines",
       "ok": true,
-      "detail": "57 headlines"
+      "detail": "60 headlines"
     },
     {
       "id": "nasdaq_earnings",
@@ -124,7 +124,7 @@
       "id": "finra_short",
       "label": "FINRA short volume",
       "ok": true,
-      "detail": "12372 rows"
+      "detail": "12374 rows"
     },
     {
       "id": "spy",
@@ -148,13 +148,13 @@
       "id": "earnings_backup",
       "label": "Earnings dates (Yahoo backup)",
       "ok": true,
-      "detail": "Checked 20 of 20 in-range names. 18 have an upcoming date."
+      "detail": "Checked 20 of 20 in-range names. 20 have an upcoming date."
     },
     {
       "id": "yahoo_options",
       "label": "Yahoo option chains",
       "ok": true,
-      "detail": "Loaded option chains for 13 of 18 tickers. Skipped AKA, JAGX, CMCT, IPB, RMIX."
+      "detail": "Loaded option chains for 16 of 18 tickers. Skipped OCC, ADV."
     },
     {
       "id": "paper_marks",
@@ -164,8 +164,8 @@
     }
   ],
   "regime": {
-    "vix": 17.37,
-    "spyPrice": 731.14,
+    "vix": 17.0,
+    "spyPrice": 731.48,
     "spyAbove50": false,
     "spyAbove200": false,
     "mood": "unclear",
@@ -208,77 +208,88 @@
     }
   },
   "universe": {
-    "candidates": 188,
+    "candidates": 218,
     "priced": 36,
-    "chains": 13,
-    "priceChecked": 129,
+    "chains": 16,
+    "priceChecked": 123,
     "inRange": 36
   },
   "ideas": [],
   "watch": [],
   "skipped": [
     {
-      "ticker": "CSBR",
+      "ticker": "MLYS",
       "reason": "No cheap, tradable contract matched the rules."
     },
     {
-      "ticker": "TU",
+      "ticker": "AAP",
+      "reason": "No cheap, tradable contract matched the rules."
+    },
+    {
+      "ticker": "CVE",
+      "reason": "The news does not clearly point to a call or a put."
+    },
+    {
+      "ticker": "OCC",
+      "reason": "The option chain did not load."
+    },
+    {
+      "ticker": "BFST",
       "reason": "No cheap, tradable contract matched the rules."
     },
     {
       "ticker": "MASS",
-      "reason": "The news does not clearly point to a call or a put."
-    },
-    {
-      "ticker": "EBF",
-      "reason": "The news does not clearly point to a call or a put."
-    },
-    {
-      "ticker": "AKA",
-      "reason": "The option chain did not load."
-    },
-    {
-      "ticker": "CBAN",
       "reason": "No cheap, tradable contract matched the rules."
-    },
-    {
-      "ticker": "IMMR",
-      "reason": "The news does not clearly point to a call or a put."
-    },
-    {
-      "ticker": "JAGX",
-      "reason": "The news does not clearly point to a call or a put."
-    },
-    {
-      "ticker": "RDY",
-      "reason": "No cheap, tradable contract matched the rules."
-    },
-    {
-      "ticker": "BFST",
-      "reason": "The news does not clearly point to a call or a put."
-    },
-    {
-      "ticker": "CMCT",
-      "reason": "The option chain did not load."
-    },
-    {
-      "ticker": "OPI",
-      "reason": "No cheap, tradable contract matched the rules."
-    },
-    {
-      "ticker": "IPB",
-      "reason": "The news does not clearly point to a call or a put."
-    },
-    {
-      "ticker": "RMIX",
-      "reason": "The news does not clearly point to a call or a put."
     },
     {
       "ticker": "WTTR",
       "reason": "No cheap, tradable contract matched the rules."
+    },
+    {
+      "ticker": "ADV",
+      "reason": "The option chain did not load."
+    },
+    {
+      "ticker": "III",
+      "reason": "No cheap, tradable contract matched the rules."
+    },
+    {
+      "ticker": "OPCH",
+      "reason": "No cheap, tradable contract matched the rules."
+    },
+    {
+      "ticker": "RNA",
+      "reason": "No cheap, tradable contract matched the rules."
+    },
+    {
+      "ticker": "DSP",
+      "reason": "The news does not clearly point to a call or a put."
+    },
+    {
+      "ticker": "GDOT",
+      "reason": "The news does not clearly point to a call or a put."
+    },
+    {
+      "ticker": "MYE",
+      "reason": "No cheap, tradable contract matched the rules."
+    },
+    {
+      "ticker": "QUAD",
+      "reason": "The news does not clearly point to a call or a put."
     }
   ],
   "catalysts": [
+    {
+      "date": "2026-12-16",
+      "kind": "court",
+      "title": "Advance Auto Parts vs. Coupang: Which Retail Stock Is a Better Buy for 2027?",
+      "url": "https://www.fool.com/coverage/better-buy/2026/12/16/advance-auto-parts-vs-coupang-which-retail-stock-is-a-better-buy-for-2027/?.tsrc=rss",
+      "tickers": [
+        "AAP",
+        "CPNG"
+      ],
+      "plain": "Coupang's WOW membership and Farfetch expansion contrast with Advance Auto Parts' installer-driven turnaround, and the verdict on which deserves a portfolio spot comes down to risk tolerance."
+    },
     {
       "date": "2026-12-16",
       "kind": "fda",
@@ -370,6 +381,14 @@
     {
       "date": "2026-12-17",
       "kind": "fda",
+      "title": "FDA Expedited Investigational New Drug (IND) Pilot Program - U.S. Food and Drug Administration (.gov)",
+      "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxNS0l2bmtPNGNXbmJsMkhfQlpNMDJWTkxXNHNJSDg0V3FxZmhqSHJYaTJYNXhwQk14TllCS1RvUWtGSUNxTUJ6TjB3RkcwWUZGa3BOa01xRUlWM2xMUHRTdXVZT0NLbEh4a1JFOFoyX2d5QU9NbGFCcU1KaFFHOTN0MC1NS0lHSS1Rdm5kYW5hZ1RQTHQ0cDBoNkZndWx6OURGekMtNy1KV1ZWOVpoNTNQbzdqYlR4SW45WjRpRUFfcG15WEs2VkpEdFlKdWpnXzNabWpfVm1MRVFUNDM2QUJfck5VVzlZZDdoZjBUbURYVnNkRms0WGlz?oc=5",
+      "tickers": [],
+      "plain": "FDA Expedited Investigational New Drug (IND) Pilot Program U.S. Food and Drug Administration (.gov)"
+    },
+    {
+      "date": "2026-12-17",
+      "kind": "fda",
       "title": "FDA\u2019s Concerns with Unapproved GLP-1 Drugs Used for Weight Loss - U.S. Food and Drug Administration (.gov)",
       "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNVFZfYVhwV3diMmVwdkFNeVBpNWY5d0hxR1FtTEJyWWh3WkY0WUF1azBaOHJSY19yeFJhcWwxMjlSd2JkdHhUQi11Qmp2VS1FV25ETWk0M3F2RkZKYjI2Z3NFeTcxenpPTS1aWi1ELVdFRWVwcVVzalRVNXVWaEtMbTRkb1FHeVVldGhWQTFGVjhxa1Bhb2Y3Qko5ZFdGbGdIRmFuS3dkUnlJUQ?oc=5",
       "tickers": [
@@ -404,6 +423,18 @@
         "STT"
       ],
       "plain": "Federal Reserve Board issues enforcement action with former employee of Heritage State Bank"
+    },
+    {
+      "date": "2026-12-17",
+      "kind": "fda",
+      "title": "Flowers Foods Issues Recall of Select Products Due to Possible Foreign Matter Contamination - U.S. Food and Drug Administration (.gov)",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9CRTVoaGhzQlhPTWJya3R4UEtaNzZxMVVidExVMWVMeEEyYk82QWNRd2lwbkIwWFIzMjd3Q0VOYWc3V256bGJDT2JBbnFCdUNYdC1n?oc=5",
+      "tickers": [
+        "FLO",
+        "BGS",
+        "WTTR"
+      ],
+      "plain": "Flowers Foods Issues Recall of Select Products Due to Possible Foreign Matter Contamination U.S. Food and Drug Administration (.gov)"
     },
     {
       "date": "2026-12-17",
@@ -489,34 +520,10 @@
     {
       "date": "2026-12-18",
       "kind": "fda",
-      "title": "FDA Approval for OZEMPIC issued to NOVO - Quantisnow",
-      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQT0oxNExURkZ3STRsRDJxalJfcUE5bzBtaFdab2V1WDM3SmgtUlRkT3h0MWMtNVhVWXBhbnNmSi1tMlJPWVBnZkY5eE9GQk1naDZJXzI3YlhtcGdkZllmTU5sNVBLb1RXWm5tSVdQVGRJWUNpVlVkdXhXek1oQXpLMGpGaGo3NHk3cVE?oc=5",
-      "tickers": [],
-      "plain": "FDA Approval for OZEMPIC issued to NOVO Quantisnow"
-    },
-    {
-      "date": "2026-12-18",
-      "kind": "fda",
-      "title": "FDA Approval for XULTOPHY 100/3.6 issued to NOVO - Quantisnow",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQMVZwTkRJQ0dWQjY4ZmYzNXdEV042R05EbDM3SGZTOVI0N2JVQ2czRUxpMFBZckxLVHpjM3RLVzEzbldXVUxUMnBSOGVnMzBWeFd4MHVOZGtjZmYyb0FSb1hBZy1BNkFWZXMxMlE3U0dENFBTOEtRRDgtY2F2UmFGM2dsbVR5NjVMMUg5elh1dk14cGs?oc=5",
-      "tickers": [],
-      "plain": "FDA Approval for XULTOPHY 100/3.6 issued to NOVO Quantisnow"
-    },
-    {
-      "date": "2026-12-18",
-      "kind": "fda",
       "title": "FDA Finalizes Guidances Aimed at Reducing Risk of Tuberculosis Transmission and Sepsis Risk Through Donated Human Cells and Tissues - U.S. Food and Drug Administration (.gov)",
       "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPQzBVTXpBVEdUUk1ETEtMNzhGT2VKOXE2YWktTVVvRHNibzN5eGlWODUzODcwSUZnLWpONzRvdWltSnlLNG1VOVdwanQ1UlZTRTd4aHFQVlhiZ3BSd0MtUW1qNlBzd3hnUXZVNmxqR1NQZVBLRGlhN2VOWUZ2WUItbnZCZTNEUDdBS0V3LTlWVmx4WUxXcE0xN2xFTzRYQU03ZzJObkhvRlJ0UjNzbXA4b0RVNWtRLTV6aUxNekRjYmF1Qy1MLVVsdFZxMnZLR0oyXzhaeUpJLUNfdEtxS3c?oc=5",
       "tickers": [],
       "plain": "FDA Finalizes Guidances Aimed at Reducing Risk of Tuberculosis Transmission and Sepsis Risk Through Donated Human Cells and Tissues U.S. Food and Drug Administration (.gov)"
-    },
-    {
-      "date": "2026-12-18",
-      "kind": "fda",
-      "title": "FDA Grants Accelerated Approval to Dostarlimab for dMMR Rectal Cancer - The American Journal of Managed Care",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOcncyaHpmWGZxa1NoQjVOTk9pWmFkUUE0UExUbzFRcGFyM2xCaV90NkNGSEtxWnZhdDBYWnA1eHpIN3EzRVc3a2hTNmplMFhsYkh1d1JiQUJBN0tFc0xkVFdiVHFVX1drQjlHRWV6UzFlaEFWdTFYQ2ZHUGFaTm9UQm81aEo0Qk1tV3lMYzZGeHBHbWtuazRfTlFHNA?oc=5",
-      "tickers": [],
-      "plain": "FDA Grants Accelerated Approval to Dostarlimab for dMMR Rectal Cancer The American Journal of Managed Care"
     },
     {
       "date": "2026-12-18",
@@ -545,16 +552,6 @@
     {
       "date": "2026-12-18",
       "kind": "fda",
-      "title": "GRAIL (GRAL) Wins FDA Approval, Is The Stock Still Cheap? - Simply Wall St",
-      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPX081bmYxNUt6cVNnTkh3ZVBXS0lGeFVWZnpLQUJaRXN2Q29lLXVIRzZvRWp4YTNJMnUxSzhlNFFrQlgwOVRPc3BKbEF5OWgzT3RkWFpiNy1mT3BySmhabnljeWRYU2FDRnZaLUNHT2lRdm9HQ1dER2dyemVTS2ZlRXlMWTgtdDNMMDdwek9ybzVzVHNfVjI1MlQtMkEwYmIybnhvdk5vUVhlNEFOeEZudHkxTzB0ajlvTTNJdlc2SG5uakxuRDB3UU9BRzbSAdIBQVVfeXFMTmd1aGRsSHljcHdiT3dJZVZxX1o3UzIwMEhwQllyQlc5UWR6a3ZmS2pIRVctX2tjMFExQ2Z0V29NcGhqaXg3YW9oaGg4SU1qbDZiVG85RWI3MzdZZEU3dTR2YjI3LXNxdU96dXF6TThzY09QNFl5azFlMXR4VEhSSmFRWTVva000VGdnZXFPVGRWZU1VNm9WaGpkZ2stblhRVnhPUk1EbVVGbzI4MnFzekFoUkN2cUtOQnp0SXUtMUdKTXRQdncwb2VBRmpIODZNV1h3?oc=5",
-      "tickers": [
-        "GRAL"
-      ],
-      "plain": "GRAIL (GRAL) Wins FDA Approval, Is The Stock Still Cheap? Simply Wall St"
-    },
-    {
-      "date": "2026-12-18",
-      "kind": "fda",
       "title": "HIGHLIGHTS OF PRESCRIBING INFORMATION These highlights do not include all the information needed to use GLEMWAY\u00ae safely and eff - U.S. Food and Drug Administration (.gov)",
       "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPeWczdXJ6R2JXY19ZRU05QVdSaE8zUHEyN2VOX0ZxeGFQdG5jLTg0bjRBblZsel9Rb1FzdUs0WURVWERRcXlGU2JWdXYwTHlseDVtajJPa1RHN1YwM2I5OW9wcy1CWm9ZUU15YlIzbml6SFptQTg5bTdyNUpadXdObVhCaFFXR2M?oc=5",
       "tickers": [
@@ -577,32 +574,6 @@
     {
       "date": "2026-12-18",
       "kind": "fda",
-      "title": "Novo Nordisk Stocks Fall 3.95% Despite FDA Approval of Glemway - GuruFocus",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPTldOX2tlVVZyYUJfaE1fbURNdjdJQXZyMnhfdjVnblRibzAyVlZLNnJ1RHczLXQ0a1VSUng0eVJvbmFXanRUY1VBdmc4d2lYMTcyUHJCdU1yVXRVdkhqNnhCa0s2TjM5d2NfNjNiRXVlWHNrdFhzbXpDRER3QjZidnQ1V1VEZW9MYnhyRFktQ2g5QlNjX2czLVRINGVLNlZ4?oc=5",
-      "tickers": [],
-      "plain": "Novo Nordisk Stocks Fall 3.95% Despite FDA Approval of Glemway GuruFocus"
-    },
-    {
-      "date": "2026-12-18",
-      "kind": "fda",
-      "title": "Novo Nordisk\u2019s New Weight-Loss Shot Got FDA Approval. Its Stock is Still Falling. - International Business Times",
-      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1TTGd0cHZaTTFCNF91WlBJeUtfdDNCeENhdV9lZEVwdk1mUmRTUVJIZzBTWUhzbTE4ZXMxVGdzM25ERjl4azlBN1cxV0RHTHV4Vk9jX1lHX01rSGh0WVVTWjB1M3VRaXdPTGxIaU1pQ3l1ZGs?oc=5",
-      "tickers": [],
-      "plain": "Novo Nordisk\u2019s New Weight-Loss Shot Got FDA Approval. Its Stock is Still Falling. International Business Times"
-    },
-    {
-      "date": "2026-12-18",
-      "kind": "fda",
-      "title": "PRAX Stock Set For Worst Day In Six Months As FDA Details Epilepsy Drug Rejection; Analyst Says EMERALD \u2018Was Always The Bigger Prize\u2019 - TradingView",
-      "url": "https://news.google.com/rss/articles/CBMimwJBVV95cUxNc05sMGNwOWJ5c2Z6LUFSNWphRy1aeUl4YVlEeC13djd1SVdtaVJ2OGtGeXo0YkJxOUQyeGNZV09DYUxyUVZfTFlvZm5Cem5SU2hCa2ViVV9jMlRteGQtWHcwaXowZ3VVWFptSDgwTHl1VGl2VVBMR0F4bzY1M2pQSlFfeHJ0X1JCeFQzdHdxWWZjYjIyU1VjWFJLVDE4eE5kX0ZmTDdZa2xhN3dXYjJJeTNic0FvMF9pTE1tTXlmR1o0UGNndHVYcVZTQkZkbFNUT0ZfTURCYk5ORTNhWlZhUnYwamllbDFXR0RVV0J4ZlVoZkNWVWx0WG5DYUlXbVAzdHQ2WW1ZUExTSXI2N2VJbVlSRE5Td25wVFBz?oc=5",
-      "tickers": [
-        "PRAX"
-      ],
-      "plain": "PRAX Stock Set For Worst Day In Six Months As FDA Details Epilepsy Drug Rejection; Analyst Says EMERALD \u2018Was Always The Bigger Prize\u2019 TradingView"
-    },
-    {
-      "date": "2026-12-18",
-      "kind": "fda",
       "title": "Raley\u2019s Voluntarily Recalls Raley\u2019s Fruit Cocktail in Peach and Pear Juice Because of Possible Health Risk - U.S. Food and Drug Administration (.gov)",
       "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxOMWhRQU8wSXUwcjJRWkc4ek8xWk9PWi0zSDAzdGdfc0ppeDFQLVRNR1gwQm9OeURHV1FOcmZZOVZmQ3ZRTFVsVEZBWDExWmNBRDZrd0RiNTIxeVdkbHhUd01kSFdZaFNQdWRBd1ZJUzNjS2tEYTg2Mkh3VDZkY1NwTDdCdjdzeU01MERkN1RDbk5OVDV4Nm9ORXFzd2hmRzg4bmVFUHI4NlphQ2pFeHVDOGdzVFliZGxnRnpPeUp4UGNXYUppcDZLRUtZZTBNWXB3NHZaUjhKclJWY2tuWFIxVnRTRGV0UFR0alpfWGpsMlNaWUpZTDEySjJB?oc=5",
       "tickers": [],
@@ -619,50 +590,744 @@
     {
       "date": "2026-12-19",
       "kind": "fda",
+      "title": "Class 2 Device Recall Presource Packs - U.S. Food and Drug Administration (.gov)",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE43dEpuRmpSOGJqNnBKbUNIemxfU0xFZlpsZS1yWHRnY3pwNko2QUZPTTZfc3VMN3Y5c0puX01kMi1oWjVocl8xczVZTEZubFVFMFNuRW1vYTZtWlhaSzUwOWNZWWl6cUhRWjdMQkZLMUJZV1RSZzNwUVprQ2NsTTQ?oc=5",
+      "tickers": [],
+      "plain": "Class 2 Device Recall Presource Packs U.S. Food and Drug Administration (.gov)"
+    },
+    {
+      "date": "2026-12-19",
+      "kind": "fda",
       "title": "FDA Approval for GLEMWAY issued to NOVO NORDISK INC - Quantisnow",
       "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNcElqNGkzOEhFMGtaTG9OdEdqaGNoY2RWc191WHVOc0hSa3I1aXJfWDdrZVpfd3ltMTAxUkFWaUpVSkxqaEpNRHNCTmJtcndxeUJrVTRCdVVBTEgxSXRWaFkwUS1pNFo4bnprdmR2eWZwcFphU3JvcVdPVlZXYmxyUzFhTW5uLTVQd1U1ejFKVzFBZVJxMzlKQ3Z3?oc=5",
       "tickers": [],
       "plain": "FDA Approval for GLEMWAY issued to NOVO NORDISK INC Quantisnow"
+    },
+    {
+      "date": "2026-12-19",
+      "kind": "fda",
+      "title": "FDA Approval for LITFULO issued to PFIZER - Quantisnow",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOZXBqT1J2MGtYYTZEQ3BBTi1HbWNPSTYxajlKd2JTa1VkTHg0T1JPRGx4cmlwYnJRQ2R4eE1fRHNLS0hCSE41NTEyZFNIclRSR2p5MDYzWVphRjZmU21HZk5GZWZBcGg3ejR6WHFfSnVTeDZVenZPTXVXQVRLRFg1NkJBR0xNM05lNmdtag?oc=5",
+      "tickers": [
+        "PFE"
+      ],
+      "plain": "FDA Approval for LITFULO issued to PFIZER Quantisnow"
+    },
+    {
+      "date": "2026-12-19",
+      "kind": "fda",
+      "title": "FDA Approval for WEGOVY FLEXTOUCH issued to NOVO - Quantisnow",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQbHBIRnN1RWwzNEdpT05NSTZmLTcxUmpqYURjWjVsZlg5QUFuTTlDR1YzM043QWliTjMxcVhEeVVHZFFuS0VpTjBPdmhpZExCajlrOXZZQnJ5Q0Q3QWE3S0c4MV9FbGREbUJORG9CMEJ2QjdubHdqOHI5U05NZzhqZWlzS2hRZlFSQ0tiQTdXaFdleU9iOEE?oc=5",
+      "tickers": [],
+      "plain": "FDA Approval for WEGOVY FLEXTOUCH issued to NOVO Quantisnow"
+    },
+    {
+      "date": "2026-12-19",
+      "kind": "fda",
+      "title": "FDA advisers narrowly vote to add 6 peptides to a drug compounding list. What's next? - ABC News - Breaking News, Latest News and Videos",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQc0JqS2lhR293UDllbDRWTkpwNkdiSjN5MkpCeUtSME5oTUR5WmMzSnpmRmZTUG8wWVVxQlJidEd3ZU5fWUNBbmdYZ3lnbFJyOUUwZnNUUUNtUUhvZXphNGpMV2EwMElSSUEtNVVjRFNjQlpJYXV6bEswSGV6NWpoeTJTbkFYOFRNQ09FOHg4aHJXUm1qTzl30gGcAUFVX3lxTFA0dnZEd3pIbXJlZHVsRWlJVFVjMUk5U2N5NmFIQ1VvVzl3Qk45b0owZkJqUklqalF5cXJ5QUhoRlYwNzQ2bFkxVEc4dTR1VDNGY3YzbXJ6YV9YTmRLZDI5QWNkVld2aUx1QXNFTXBvQTdEMXpYVGJSY1daLW1VQ3JiSGdodkRCUHBBY0s2N2lHUXlJT1RaUE9oblp1Ug?oc=5",
+      "tickers": [],
+      "plain": "FDA advisers narrowly vote to add 6 peptides to a drug compounding list. What's next? ABC News - Breaking News, Latest News and Videos"
     }
   ],
-  "flow": [],
+  "flow": [
+    {
+      "ticker": "PFE",
+      "contract": "PFE270219C00029000",
+      "side": "call",
+      "strike": 29.0,
+      "expiry": "2027-02-19",
+      "volume": 1049,
+      "oi": 21,
+      "ratio": 49.95,
+      "note": "PFE call $29 expiring 2027-02-19 traded 1049 contracts versus 21 open. That is a jump, not a reason by itself to copy the trade."
+    },
+    {
+      "ticker": "PFE",
+      "contract": "PFE261224P00024500",
+      "side": "put",
+      "strike": 24.5,
+      "expiry": "2026-12-24",
+      "volume": 871,
+      "oi": 58,
+      "ratio": 15.02,
+      "note": "PFE put $24.5 expiring 2026-12-24 traded 871 contracts versus 58 open. That is a jump, not a reason by itself to copy the trade."
+    },
+    {
+      "ticker": "PFE",
+      "contract": "PFE261231C00027000",
+      "side": "call",
+      "strike": 27.0,
+      "expiry": "2026-12-31",
+      "volume": 7637,
+      "oi": 816,
+      "ratio": 9.36,
+      "note": "PFE call $27 expiring 2026-12-31 traded 7637 contracts versus 816 open. That is a jump, not a reason by itself to copy the trade."
+    },
+    {
+      "ticker": "PFE",
+      "contract": "PFE270219P00026000",
+      "side": "put",
+      "strike": 26.0,
+      "expiry": "2027-02-19",
+      "volume": 621,
+      "oi": 113,
+      "ratio": 5.5,
+      "note": "PFE put $26 expiring 2027-02-19 traded 621 contracts versus 113 open. That is a jump, not a reason by itself to copy the trade."
+    },
+    {
+      "ticker": "PFE",
+      "contract": "PFE270219C00027000",
+      "side": "call",
+      "strike": 27.0,
+      "expiry": "2027-02-19",
+      "volume": 1401,
+      "oi": 279,
+      "ratio": 5.02,
+      "note": "PFE call $27 expiring 2027-02-19 traded 1401 contracts versus 279 open. That is a jump, not a reason by itself to copy the trade."
+    },
+    {
+      "ticker": "PFE",
+      "contract": "PFE261224C00026500",
+      "side": "call",
+      "strike": 26.5,
+      "expiry": "2026-12-24",
+      "volume": 4027,
+      "oi": 874,
+      "ratio": 4.61,
+      "note": "PFE call $26.5 expiring 2026-12-24 traded 4027 contracts versus 874 open. That is a jump, not a reason by itself to copy the trade."
+    }
+  ],
   "squeezes": [
     {
-      "ticker": "INCY",
-      "shortRatio": 0.796,
-      "headline": "FDA Approval for JAKAFI XR issued to INCYTE CORP - Quantisnow",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOczRLR1F3UTRYc3ozXzViSF82U2JFQUpOVzU2ZmVvV01oOTdobzBGd2dIdVFJLXFBVzdOZVBqRVBrdDZTNWJjbi1fTWpZT3JZQUFNRzd4T0t3WDh4T05IOHlEdTB1bVU2UzZLNkp2YVJ0TXpBakxHNEp0WDhybEl4VXNBRDF5SzVNemJHUV8xNk1BLU9ibHc?oc=5",
-      "note": "About 80% of today's reported volume was short sales, and the news is positive. A squeeze is only a guess. Short volume is not the same as short interest as a percent of the whole company."
-    },
-    {
-      "ticker": "RDY",
-      "shortRatio": 0.761,
-      "headline": "Dr. Reddy's Laboratories wins U.S. FDA approval for rituximab biosimilar - scanx.trade",
-      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNNDJUU25iemtINlRyOTdSVkFzY1hCZExSMEdBR2thcktXdzBKRGhsSmZIbEhxMTFZR0xjWlkwdWxZalJSWnlSSXRSZGRRb1FpTGQzalcyalZpV1pYQ1hDRHR3SUNMX0pRc29haVNDY2g5NUZNYldlSFF4T0ZpdGFSRkdlUGNKLXhvUldtYW1DRlJITm1wSllCb19GaFhaS3ZhQ2RXLTQyS0RmcXhOX0NOLVFWbjJib0xNM2pDSVluY29RQi14alE?oc=5",
-      "note": "About 76% of today's reported volume was short sales, and the news is positive. A squeeze is only a guess. Short volume is not the same as short interest as a percent of the whole company."
-    },
-    {
-      "ticker": "MWG",
-      "shortRatio": 0.745,
-      "headline": "First FDA Approval for Multi-Cancer Detection Blood Test for Adults Aged 50 and Older - U.S. Food and Drug Administration (.gov)",
-      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQTUE0dldaaGdVZ01mWWljQmxoaFQ5S2xpR2tEQ09VY1NjQlpVWDI0SWlpc292dzBRVThkdHlhenhvcXFqRHFIVDJoQWZEWGRUU3U3RFY5MWFWcE1vQUpia0lvdkVTMVQ1dkJPZUxxT1V1ZFh4aDlBVWduZkt6OHlrVFNrVVpIZnVWYkVhZFd2UmphMHQxSmpVZUg1X180blFVVEpZbG5UMWlsUEJuNDhXS0VwNFdnNVJDaXQySDBGbk5EZ21Nc053cg?oc=5",
-      "note": "About 74% of today's reported volume was short sales, and the news is positive. A squeeze is only a guess. Short volume is not the same as short interest as a percent of the whole company."
-    },
-    {
-      "ticker": "GRAL",
-      "shortRatio": 0.675,
-      "headline": "GRAIL (GRAL) Wins FDA Approval, Is The Stock Still Cheap? - Simply Wall St",
-      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPX081bmYxNUt6cVNnTkh3ZVBXS0lGeFVWZnpLQUJaRXN2Q29lLXVIRzZvRWp4YTNJMnUxSzhlNFFrQlgwOVRPc3BKbEF5OWgzT3RkWFpiNy1mT3BySmhabnljeWRYU2FDRnZaLUNHT2lRdm9HQ1dER2dyemVTS2ZlRXlMWTgtdDNMMDdwek9ybzVzVHNfVjI1MlQtMkEwYmIybnhvdk5vUVhlNEFOeEZudHkxTzB0ajlvTTNJdlc2SG5uakxuRDB3UU9BRzbSAdIBQVVfeXFMTmd1aGRsSHljcHdiT3dJZVZxX1o3UzIwMEhwQllyQlc5UWR6a3ZmS2pIRVctX2tjMFExQ2Z0V29NcGhqaXg3YW9oaGg4SU1qbDZiVG85RWI3MzdZZEU3dTR2YjI3LXNxdU96dXF6TThzY09QNFl5azFlMXR4VEhSSmFRWTVva000VGdnZXFPVGRWZU1VNm9WaGpkZ2stblhRVnhPUk1EbVVGbzI4MnFzekFoUkN2cUtOQnp0SXUtMUdKTXRQdncwb2VBRmpIODZNV1h3?oc=5",
-      "note": "About 67% of today's reported volume was short sales, and the news is positive. A squeeze is only a guess. Short volume is not the same as short interest as a percent of the whole company."
+      "ticker": "ALT",
+      "shortRatio": 0.632,
+      "headline": "Altimmune Receives FDA Breakthrough Therapy Designation for Pemvidutide in Alcohol Use Disorder - GlobeNewswire",
+      "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPbERELUFrNWFUVXRBYmFLRU9obWZpQ0V5OUVLdUNPalJicTFnZVBZaFV5aDVYdmZid2hvd1o2MUhGNkZaazdQTmZYSzF5LWM0MkhvZm5NQi02ajNCTDYtQjNJd3RST0lWekVScFNwVVNqZ19CMjhKeGdQWDFmT0dxSExoaktKMGh5bVhzb0NoV1NJOWEtaE5QNXV2elUyOEthVzRGbXRnMWt0Ylc0eUhsaW5sNU9SY3FPbXVtM2ZULXFLZFhtZjBueDlpMFkycWNpaFZ5WE5DcnZSNmowSUVnZ1JoWnRTNzB2Q2VsanBNRkhFVEpmckpmcUVadw?oc=5",
+      "note": "About 63% of today's reported volume was short sales, and the news is positive. A squeeze is only a guess. Short volume is not the same as short interest as a percent of the whole company."
     }
   ],
   "priceChecks": [
     {
+      "ticker": "AAP",
+      "company": "Advance Auto Parts Inc.",
+      "price": 35.65,
+      "hv20": 0.4717,
+      "hv60": 0.4564,
+      "earningsDate": "2027-02-18",
+      "expirations": [
+        {
+          "expiry": "2026-12-24",
+          "calls": [
+            {
+              "strike": 33.0,
+              "bid": 1.9,
+              "ask": 3.2,
+              "oi": 0,
+              "iv": 1.2266,
+              "ivPercentile": 100
+            },
+            {
+              "strike": 35.0,
+              "bid": 0.65,
+              "ask": 2.2,
+              "oi": 12,
+              "iv": 0.8359,
+              "ivPercentile": 92
+            },
+            {
+              "strike": 36.0,
+              "bid": 0.3,
+              "ask": 0.65,
+              "oi": 1,
+              "iv": 0.627,
+              "ivPercentile": 83
+            },
+            {
+              "strike": 37.0,
+              "bid": 0.05,
+              "ask": 0.25,
+              "oi": 24,
+              "iv": 0.5606,
+              "ivPercentile": 71
+            }
+          ],
+          "puts": [
+            {
+              "strike": 34.0,
+              "bid": 0.05,
+              "ask": 0.45,
+              "oi": 11,
+              "iv": 0.6563,
+              "ivPercentile": 85
+            },
+            {
+              "strike": 36.0,
+              "bid": 0.5,
+              "ask": 1.0,
+              "oi": 36,
+              "iv": 0.627,
+              "ivPercentile": 83
+            },
+            {
+              "strike": 37.0,
+              "bid": 1.2,
+              "ask": 2.15,
+              "oi": 31,
+              "iv": 0.6328,
+              "ivPercentile": 84
+            },
+            {
+              "strike": 38.0,
+              "bid": 2.2,
+              "ask": 2.8,
+              "oi": 30,
+              "iv": 0.6445,
+              "ivPercentile": 84
+            },
+            {
+              "strike": 39.0,
+              "bid": 2.9,
+              "ask": 4.1,
+              "oi": 183,
+              "iv": 0.8164,
+              "ivPercentile": 91
+            },
+            {
+              "strike": 40.0,
+              "bid": 3.9,
+              "ask": 5.4,
+              "oi": 27,
+              "iv": 1.1934,
+              "ivPercentile": 100
+            },
+            {
+              "strike": 41.0,
+              "bid": 4.6,
+              "ask": 6.5,
+              "oi": 6,
+              "iv": 1.207,
+              "ivPercentile": 100
+            },
+            {
+              "strike": 41.5,
+              "bid": 4.8,
+              "ask": 7.2,
+              "oi": 1,
+              "iv": 1.1914,
+              "ivPercentile": 100
+            },
+            {
+              "strike": 42.0,
+              "bid": 6.1,
+              "ask": 7.5,
+              "oi": 9,
+              "iv": 1.7148,
+              "ivPercentile": 100
+            },
+            {
+              "strike": 44.0,
+              "bid": 6.9,
+              "ask": 9.7,
+              "oi": 0,
+              "iv": 3.002,
+              "ivPercentile": 100
+            },
+            {
+              "strike": 45.0,
+              "bid": 8.5,
+              "ask": 10.6,
+              "oi": 0,
+              "iv": 1.75,
+              "ivPercentile": 100
+            },
+            {
+              "strike": 46.0,
+              "bid": 10.0,
+              "ask": 11.3,
+              "oi": 0,
+              "iv": 2.0625,
+              "ivPercentile": 100
+            },
+            {
+              "strike": 47.0,
+              "bid": 10.8,
+              "ask": 12.2,
+              "oi": 2,
+              "iv": 1.8711,
+              "ivPercentile": 100
+            },
+            {
+              "strike": 49.0,
+              "bid": 13.0,
+              "ask": 14.2,
+              "oi": 2,
+              "iv": 2.3203,
+              "ivPercentile": 100
+            }
+          ]
+        },
+        {
+          "expiry": "2026-12-31",
+          "calls": [
+            {
+              "strike": 35.0,
+              "bid": 0.9,
+              "ask": 1.65,
+              "oi": 1,
+              "iv": 0.5571,
+              "ivPercentile": 70
+            },
+            {
+              "strike": 36.0,
+              "bid": 0.55,
+              "ask": 1.05,
+              "oi": 28,
+              "iv": 0.5147,
+              "ivPercentile": 55
+            },
+            {
+              "strike": 37.0,
+              "bid": 0.35,
+              "ask": 0.6,
+              "oi": 0,
+              "iv": 0.4805,
+              "ivPercentile": 39
+            },
+            {
+              "strike": 38.0,
+              "bid": 0.2,
+              "ask": 0.35,
+              "oi": 1,
+              "iv": 0.4805,
+              "ivPercentile": 39
+            },
+            {
+              "strike": 39.0,
+              "bid": 0.05,
+              "ask": 1.2,
+              "oi": 2,
+              "iv": 0.7451,
+              "ivPercentile": 87
+            }
+          ],
+          "puts": [
+            {
+              "strike": 33.0,
+              "bid": 0.05,
+              "ask": 0.3,
+              "oi": 1,
+              "iv": 0.5215,
+              "ivPercentile": 59
+            },
+            {
+              "strike": 34.0,
+              "bid": 0.3,
+              "ask": 0.5,
+              "oi": 1,
+              "iv": 0.4961,
+              "ivPercentile": 45
+            },
+            {
+              "strike": 35.0,
+              "bid": 0.45,
+              "ask": 0.85,
+              "oi": 121,
+              "iv": 0.4912,
+              "ivPercentile": 43
+            },
+            {
+              "strike": 36.0,
+              "bid": 0.95,
+              "ask": 1.75,
+              "oi": 65,
+              "iv": 0.6636,
+              "ivPercentile": 86
+            },
+            {
+              "strike": 37.0,
+              "bid": 1.55,
+              "ask": 2.35,
+              "oi": 34,
+              "iv": 0.6611,
+              "ivPercentile": 85
+            },
+            {
+              "strike": 38.0,
+              "bid": 2.3,
+              "ask": 2.9,
+              "oi": 3,
+              "iv": 0.5879,
+              "ivPercentile": 76
+            },
+            {
+              "strike": 39.0,
+              "bid": 3.0,
+              "ask": 4.3,
+              "oi": 12,
+              "iv": 0.5566,
+              "ivPercentile": 70
+            },
+            {
+              "strike": 40.0,
+              "bid": 4.0,
+              "ask": 5.2,
+              "oi": 10,
+              "iv": 0.6172,
+              "ivPercentile": 81
+            },
+            {
+              "strike": 41.0,
+              "bid": 5.0,
+              "ask": 6.4,
+              "oi": 7,
+              "iv": 0.7803,
+              "ivPercentile": 88
+            },
+            {
+              "strike": 42.0,
+              "bid": 6.0,
+              "ask": 7.0,
+              "oi": 6,
+              "iv": 0.6914,
+              "ivPercentile": 87
+            },
+            {
+              "strike": 42.5,
+              "bid": 6.3,
+              "ask": 8.0,
+              "oi": 11,
+              "iv": 0.8691,
+              "ivPercentile": 92
+            },
+            {
+              "strike": 43.0,
+              "bid": 6.6,
+              "ask": 8.6,
+              "oi": 5,
+              "iv": 0.8652,
+              "ivPercentile": 92
+            },
+            {
+              "strike": 43.5,
+              "bid": 6.8,
+              "ask": 9.2,
+              "oi": 1,
+              "iv": 0.7988,
+              "ivPercentile": 91
+            },
+            {
+              "strike": 45.0,
+              "bid": 8.6,
+              "ask": 10.7,
+              "oi": 0,
+              "iv": 1.0586,
+              "ivPercentile": 94
+            },
+            {
+              "strike": 51.0,
+              "bid": 14.1,
+              "ask": 17.0,
+              "oi": 1,
+              "iv": 1.3242,
+              "ivPercentile": 100
+            }
+          ]
+        },
+        {
+          "expiry": "2027-02-19",
+          "calls": [
+            {
+              "strike": 35.0,
+              "bid": 3.3,
+              "ask": 3.6,
+              "oi": 0,
+              "iv": 0.5461,
+              "ivPercentile": 69
+            },
+            {
+              "strike": 37.5,
+              "bid": 2.35,
+              "ask": 2.75,
+              "oi": 29,
+              "iv": 0.5752,
+              "ivPercentile": 75
+            },
+            {
+              "strike": 40.0,
+              "bid": 1.3,
+              "ask": 1.85,
+              "oi": 0,
+              "iv": 0.5418,
+              "ivPercentile": 67
+            },
+            {
+              "strike": 42.5,
+              "bid": 0.95,
+              "ask": 1.1,
+              "oi": 0,
+              "iv": 0.542,
+              "ivPercentile": 67
+            },
+            {
+              "strike": 45.0,
+              "bid": 0.5,
+              "ask": 0.7,
+              "oi": 0,
+              "iv": 0.5278,
+              "ivPercentile": 63
+            }
+          ],
+          "puts": [
+            {
+              "strike": 25.0,
+              "bid": 0.05,
+              "ask": 0.3,
+              "oi": 0,
+              "iv": 0.5625,
+              "ivPercentile": 72
+            },
+            {
+              "strike": 27.5,
+              "bid": 0.3,
+              "ask": 0.75,
+              "oi": 0,
+              "iv": 0.5894,
+              "ivPercentile": 76
+            },
+            {
+              "strike": 30.0,
+              "bid": 0.7,
+              "ask": 1.05,
+              "oi": 0,
+              "iv": 0.54,
+              "ivPercentile": 66
+            },
+            {
+              "strike": 32.5,
+              "bid": 1.5,
+              "ask": 1.8,
+              "oi": 0,
+              "iv": 0.5391,
+              "ivPercentile": 66
+            },
+            {
+              "strike": 35.0,
+              "bid": 2.7,
+              "ask": 2.9,
+              "oi": 0,
+              "iv": 0.5464,
+              "ivPercentile": 69
+            },
+            {
+              "strike": 37.5,
+              "bid": 4.1,
+              "ask": 4.4,
+              "oi": 0,
+              "iv": 0.5493,
+              "ivPercentile": 69
+            }
+          ]
+        },
+        {
+          "expiry": "2027-09-17",
+          "calls": [
+            {
+              "strike": 20.0,
+              "bid": 15.8,
+              "ask": 17.0,
+              "oi": 1,
+              "iv": 0.5693,
+              "ivPercentile": 73
+            },
+            {
+              "strike": 30.0,
+              "bid": 8.9,
+              "ask": 10.0,
+              "oi": 16,
+              "iv": 0.5588,
+              "ivPercentile": 71
+            },
+            {
+              "strike": 35.0,
+              "bid": 6.4,
+              "ask": 7.4,
+              "oi": 12,
+              "iv": 0.547,
+              "ivPercentile": 69
+            },
+            {
+              "strike": 37.5,
+              "bid": 12.3,
+              "ask": 14.7,
+              "oi": 20,
+              "iv": 1.1992,
+              "ivPercentile": 100
+            },
+            {
+              "strike": 40.0,
+              "bid": 11.3,
+              "ask": 13.3,
+              "oi": 37,
+              "iv": 1.1541,
+              "ivPercentile": 100
+            },
+            {
+              "strike": 42.5,
+              "bid": 3.8,
+              "ask": 4.8,
+              "oi": 13,
+              "iv": 0.5442,
+              "ivPercentile": 68
+            },
+            {
+              "strike": 45.0,
+              "bid": 3.2,
+              "ask": 4.3,
+              "oi": 42,
+              "iv": 0.5508,
+              "ivPercentile": 69
+            },
+            {
+              "strike": 47.5,
+              "bid": 2.65,
+              "ask": 3.7,
+              "oi": 6,
+              "iv": 0.5479,
+              "ivPercentile": 69
+            },
+            {
+              "strike": 50.0,
+              "bid": 2.1,
+              "ask": 3.1,
+              "oi": 75,
+              "iv": 0.5374,
+              "ivPercentile": 66
+            },
+            {
+              "strike": 52.5,
+              "bid": 1.85,
+              "ask": 2.6,
+              "oi": 459,
+              "iv": 0.5385,
+              "ivPercentile": 66
+            },
+            {
+              "strike": 55.0,
+              "bid": 1.6,
+              "ask": 2.05,
+              "oi": 18,
+              "iv": 0.531,
+              "ivPercentile": 63
+            },
+            {
+              "strike": 57.5,
+              "bid": 1.35,
+              "ask": 2.0,
+              "oi": 2,
+              "iv": 0.5452,
+              "ivPercentile": 68
+            },
+            {
+              "strike": 60.0,
+              "bid": 1.0,
+              "ask": 1.55,
+              "oi": 34,
+              "iv": 0.5259,
+              "ivPercentile": 61
+            },
+            {
+              "strike": 62.5,
+              "bid": 0.9,
+              "ask": 1.35,
+              "oi": 11,
+              "iv": 0.5317,
+              "ivPercentile": 65
+            },
+            {
+              "strike": 65.0,
+              "bid": 1.85,
+              "ask": 4.6,
+              "oi": 15,
+              "iv": 0.7861,
+              "ivPercentile": 88
+            }
+          ],
+          "puts": [
+            {
+              "strike": 20.0,
+              "bid": 0.6,
+              "ask": 0.95,
+              "oi": 40,
+              "iv": 0.5752,
+              "ivPercentile": 75
+            },
+            {
+              "strike": 22.5,
+              "bid": 0.95,
+              "ask": 1.45,
+              "oi": 1106,
+              "iv": 0.5576,
+              "ivPercentile": 70
+            },
+            {
+              "strike": 25.0,
+              "bid": 1.5,
+              "ask": 2.15,
+              "oi": 7,
+              "iv": 0.5505,
+              "ivPercentile": 69
+            },
+            {
+              "strike": 30.0,
+              "bid": 3.2,
+              "ask": 3.8,
+              "oi": 1532,
+              "iv": 0.5298,
+              "ivPercentile": 63
+            },
+            {
+              "strike": 32.5,
+              "bid": 4.3,
+              "ask": 5.0,
+              "oi": 1314,
+              "iv": 0.5264,
+              "ivPercentile": 62
+            },
+            {
+              "strike": 35.0,
+              "bid": 5.2,
+              "ask": 6.3,
+              "oi": 160,
+              "iv": 0.5049,
+              "ivPercentile": 48
+            },
+            {
+              "strike": 37.5,
+              "bid": 6.9,
+              "ask": 7.7,
+              "oi": 6,
+              "iv": 0.5088,
+              "ivPercentile": 49
+            },
+            {
+              "strike": 40.0,
+              "bid": 8.1,
+              "ask": 9.3,
+              "oi": 32,
+              "iv": 0.5378,
+              "ivPercentile": 66
+            }
+          ]
+        }
+      ]
+    },
+    {
       "ticker": "BFST",
       "company": "Business First Bancshares, Inc. - Common Stock",
-      "price": 27.37,
-      "hv20": 0.1624,
-      "hv60": 0.1766,
+      "price": 27.65,
+      "hv20": 0.1673,
+      "hv60": 0.1772,
       "earningsDate": "2027-01-21",
       "expirations": [
         {
@@ -673,15 +1338,15 @@
               "bid": 8.0,
               "ask": 11.5,
               "oi": 0,
-              "iv": 2.7222,
+              "iv": 2.6875,
               "ivPercentile": 100
             },
             {
               "strike": 25.0,
-              "bid": 2.1,
-              "ask": 3.6,
+              "bid": 0.65,
+              "ask": 5.5,
               "oi": 3,
-              "iv": 0.7969,
+              "iv": 1.4795,
               "ivPercentile": 100
             },
             {
@@ -689,7 +1354,7 @@
               "bid": 0.25,
               "ask": 1.9,
               "oi": 36,
-              "iv": 1.126,
+              "iv": 1.1172,
               "ivPercentile": 100
             }
           ],
@@ -709,10 +1374,10 @@
           "calls": [
             {
               "strike": 20.0,
-              "bid": 7.0,
-              "ask": 8.7,
+              "bid": 6.4,
+              "ask": 10.3,
               "oi": 0,
-              "iv": 0.5122,
+              "iv": 0.5962,
               "ivPercentile": 100
             },
             {
@@ -720,369 +1385,576 @@
               "bid": 1.5,
               "ask": 6.0,
               "oi": 2,
-              "iv": 0.7712,
+              "iv": 0.7517,
               "ivPercentile": 100
             }
           ],
           "puts": [
             {
               "strike": 30.0,
-              "bid": 2.0,
-              "ask": 3.6,
+              "bid": 1.8,
+              "ask": 4.0,
               "oi": 7,
-              "iv": 0.3123,
-              "ivPercentile": 96
+              "iv": 0.4119,
+              "ivPercentile": 100
             }
           ]
         }
       ]
     },
     {
-      "ticker": "CBAN",
-      "company": "Colony Bankcorp, Inc. Common Stock",
-      "price": 16.85,
-      "hv20": 0.219,
-      "hv60": 0.1997,
-      "earningsDate": "2027-02-03",
+      "ticker": "CVE",
+      "company": "Cenovus Energy Inc Common Stock",
+      "price": 26.07,
+      "hv20": 0.3606,
+      "hv60": 0.384,
+      "earningsDate": "2027-02-18",
       "expirations": [
         {
           "expiry": "2027-01-15",
           "calls": [
             {
-              "strike": 7.5,
-              "bid": 12.8,
-              "ask": 16.3,
+              "strike": 3.0,
+              "bid": 21.7,
+              "ask": 25.2,
               "oi": 0,
-              "iv": 9.3711,
+              "iv": 5.7969,
               "ivPercentile": 100
             },
             {
-              "strike": 17.5,
-              "bid": 1.0,
-              "ask": 4.9,
+              "strike": 5.0,
+              "bid": 19.9,
+              "ask": 23.2,
               "oi": 0,
-              "iv": 1.8027,
+              "iv": 4.6172,
               "ivPercentile": 100
             },
             {
-              "strike": 20.0,
-              "bid": 0.5,
-              "ask": 3.5,
+              "strike": 8.0,
+              "bid": 16.9,
+              "ask": 20.2,
               "oi": 0,
-              "iv": 1.7227,
+              "iv": 3.3359,
               "ivPercentile": 100
-            }
-          ],
-          "puts": []
-        }
-      ]
-    },
-    {
-      "ticker": "CRBG",
-      "company": "Corebridge Financial Inc. Common Stock",
-      "price": 31.91,
-      "hv20": 0.4132,
-      "hv60": 0.3502,
-      "earningsDate": "2027-02-08",
-      "expirations": [
-        {
-          "expiry": "2027-01-15",
-          "calls": [
+            },
+            {
+              "strike": 10.0,
+              "bid": 15.0,
+              "ask": 18.2,
+              "oi": 64,
+              "iv": 2.8359,
+              "ivPercentile": 100
+            },
+            {
+              "strike": 13.0,
+              "bid": 12.0,
+              "ask": 15.3,
+              "oi": 18,
+              "iv": 2.2129,
+              "ivPercentile": 100
+            },
             {
               "strike": 15.0,
-              "bid": 16.3,
-              "ask": 17.7,
-              "oi": 20,
-              "iv": 1.3047,
+              "bid": 10.0,
+              "ask": 13.3,
+              "oi": 1688,
+              "iv": 1.8379,
               "ivPercentile": 100
             },
             {
-              "strike": 18.0,
-              "bid": 12.8,
-              "ask": 14.4,
-              "oi": 2,
-              "iv": 1.623,
+              "strike": 17.0,
+              "bid": 8.1,
+              "ask": 11.3,
+              "oi": 2639,
+              "iv": 1.5469,
               "ivPercentile": 100
             },
             {
               "strike": 20.0,
-              "bid": 11.3,
-              "ask": 13.1,
-              "oi": 5,
-              "iv": 1.1836,
+              "bid": 4.9,
+              "ask": 7.6,
+              "oi": 2640,
+              "iv": 0.748,
               "ivPercentile": 100
             },
             {
               "strike": 22.0,
-              "bid": 9.4,
-              "ask": 11.1,
-              "oi": 0,
-              "iv": 1.0293,
+              "bid": 2.9,
+              "ask": 4.9,
+              "oi": 2398,
+              "iv": 0.9287,
               "ivPercentile": 100
             },
             {
-              "strike": 23.0,
-              "bid": 8.5,
-              "ask": 10.1,
-              "oi": 271,
-              "iv": 0.9707,
+              "strike": 24.0,
+              "bid": 2.05,
+              "ask": 2.65,
+              "oi": 110,
+              "iv": 0.5264,
               "ivPercentile": 100
             },
             {
               "strike": 25.0,
-              "bid": 6.7,
-              "ask": 8.2,
-              "oi": 36,
-              "iv": 0.8711,
+              "bid": 1.4,
+              "ask": 1.85,
+              "oi": 5933,
+              "iv": 0.4663,
+              "ivPercentile": 95
+            },
+            {
+              "strike": 26.0,
+              "bid": 0.85,
+              "ask": 1.95,
+              "oi": 494,
+              "iv": 0.5024,
               "ivPercentile": 100
             },
             {
               "strike": 27.0,
-              "bid": 4.9,
-              "ask": 5.8,
-              "oi": 32,
-              "iv": 0.6201,
-              "ivPercentile": 100
+              "bid": 0.4,
+              "ask": 0.55,
+              "oi": 864,
+              "iv": 0.3408,
+              "ivPercentile": 31
+            },
+            {
+              "strike": 28.0,
+              "bid": 0.15,
+              "ask": 0.25,
+              "oi": 546,
+              "iv": 0.3213,
+              "ivPercentile": 25
             },
             {
               "strike": 29.0,
-              "bid": 5.3,
-              "ask": 6.1,
-              "oi": 21,
-              "iv": 1.2544,
+              "bid": 0.05,
+              "ask": 0.1,
+              "oi": 418,
+              "iv": 0.3106,
+              "ivPercentile": 20
+            }
+          ],
+          "puts": [
+            {
+              "strike": 25.0,
+              "bid": 0.35,
+              "ask": 0.5,
+              "oi": 1036,
+              "iv": 0.3525,
+              "ivPercentile": 37
+            },
+            {
+              "strike": 26.0,
+              "bid": 0.65,
+              "ask": 1.0,
+              "oi": 226,
+              "iv": 0.3809,
+              "ivPercentile": 50
+            },
+            {
+              "strike": 27.0,
+              "bid": 1.15,
+              "ask": 1.45,
+              "oi": 2276,
+              "iv": 0.3291,
+              "ivPercentile": 28
+            },
+            {
+              "strike": 28.0,
+              "bid": 1.8,
+              "ask": 2.3,
+              "oi": 2376,
+              "iv": 0.3789,
+              "ivPercentile": 48
+            },
+            {
+              "strike": 29.0,
+              "bid": 2.3,
+              "ask": 3.5,
+              "oi": 199,
+              "iv": 0.5693,
               "ivPercentile": 100
             },
             {
               "strike": 30.0,
-              "bid": 2.3,
-              "ask": 3.1,
-              "oi": 266,
+              "bid": 3.1,
+              "ask": 4.8,
+              "oi": 865,
+              "iv": 0.7974,
+              "ivPercentile": 100
+            },
+            {
+              "strike": 31.0,
+              "bid": 3.5,
+              "ask": 6.4,
+              "oi": 145,
+              "iv": 1.1406,
+              "ivPercentile": 100
+            },
+            {
+              "strike": 32.0,
+              "bid": 4.7,
+              "ask": 7.1,
+              "oi": 247,
+              "iv": 1.1055,
+              "ivPercentile": 100
+            },
+            {
+              "strike": 33.0,
+              "bid": 5.5,
+              "ask": 8.3,
+              "oi": 250,
+              "iv": 1.2744,
+              "ivPercentile": 100
+            },
+            {
+              "strike": 34.0,
+              "bid": 6.4,
+              "ask": 9.5,
+              "oi": 75,
+              "iv": 1.4385,
+              "ivPercentile": 100
+            },
+            {
+              "strike": 35.0,
+              "bid": 7.6,
+              "ask": 10.3,
+              "oi": 142,
+              "iv": 0.5156,
+              "ivPercentile": 100
+            },
+            {
+              "strike": 36.0,
+              "bid": 3.4,
+              "ask": 5.7,
+              "oi": 180,
+              "iv": 0.0,
+              "ivPercentile": 0
+            }
+          ]
+        },
+        {
+          "expiry": "2027-02-19",
+          "calls": [
+            {
+              "strike": 20.0,
+              "bid": 5.7,
+              "ask": 7.2,
+              "oi": 10,
               "iv": 0.5967,
               "ivPercentile": 100
             },
             {
-              "strike": 31.0,
-              "bid": 1.55,
-              "ask": 2.15,
-              "oi": 11,
-              "iv": 0.4854,
-              "ivPercentile": 89
+              "strike": 23.0,
+              "bid": 3.1,
+              "ask": 4.3,
+              "oi": 2,
+              "iv": 0.624,
+              "ivPercentile": 100
             },
             {
-              "strike": 32.0,
-              "bid": 0.95,
-              "ask": 1.55,
-              "oi": 238,
-              "iv": 0.4614,
-              "ivPercentile": 83
+              "strike": 25.0,
+              "bid": 1.9,
+              "ask": 2.6,
+              "oi": 1,
+              "iv": 0.4898,
+              "ivPercentile": 100
             },
             {
-              "strike": 33.0,
-              "bid": 0.45,
-              "ask": 1.15,
-              "oi": 22,
-              "iv": 0.4678,
-              "ivPercentile": 84
+              "strike": 26.0,
+              "bid": 1.25,
+              "ask": 2.0,
+              "oi": 10,
+              "iv": 0.4673,
+              "ivPercentile": 95
             },
-            {
-              "strike": 34.0,
-              "bid": 0.2,
-              "ask": 0.5,
-              "oi": 142,
-              "iv": 0.3613,
-              "ivPercentile": 66
-            },
-            {
-              "strike": 35.0,
-              "bid": 0.05,
-              "ask": 0.6,
-              "oi": 487,
-              "iv": 0.4795,
-              "ivPercentile": 88
-            },
-            {
-              "strike": 36.0,
-              "bid": 0.05,
-              "ask": 0.2,
-              "oi": 53,
-              "iv": 0.3779,
-              "ivPercentile": 75
-            }
-          ],
-          "puts": [
             {
               "strike": 27.0,
-              "bid": 0.05,
-              "ask": 0.5,
-              "oi": 81,
-              "iv": 0.5547,
-              "ivPercentile": 100
+              "bid": 1.0,
+              "ask": 1.45,
+              "oi": 10,
+              "iv": 0.4385,
+              "ivPercentile": 91
             },
             {
               "strike": 28.0,
-              "bid": 0.05,
-              "ask": 0.5,
-              "oi": 378,
-              "iv": 0.5781,
-              "ivPercentile": 100
+              "bid": 0.7,
+              "ask": 0.85,
+              "oi": 21,
+              "iv": 0.375,
+              "ivPercentile": 46
             },
             {
               "strike": 29.0,
-              "bid": 0.05,
-              "ask": 0.65,
-              "oi": 166,
-              "iv": 0.5386,
-              "ivPercentile": 98
+              "bid": 0.4,
+              "ask": 0.6,
+              "oi": 28,
+              "iv": 0.376,
+              "ivPercentile": 46
             },
             {
               "strike": 30.0,
               "bid": 0.25,
-              "ask": 0.8,
-              "oi": 1091,
-              "iv": 0.4829,
+              "ask": 0.4,
+              "oi": 6,
+              "iv": 0.3721,
+              "ivPercentile": 44
+            },
+            {
+              "strike": 31.0,
+              "bid": 0.15,
+              "ask": 0.3,
+              "oi": 2,
+              "iv": 0.3857,
+              "ivPercentile": 54
+            }
+          ],
+          "puts": [
+            {
+              "strike": 24.0,
+              "bid": 0.55,
+              "ask": 0.65,
+              "oi": 11,
+              "iv": 0.3604,
+              "ivPercentile": 40
+            },
+            {
+              "strike": 25.0,
+              "bid": 0.85,
+              "ask": 0.9,
+              "oi": 8,
+              "iv": 0.332,
+              "ivPercentile": 29
+            },
+            {
+              "strike": 26.0,
+              "bid": 1.2,
+              "ask": 1.4,
+              "oi": 46,
+              "iv": 0.3408,
+              "ivPercentile": 31
+            },
+            {
+              "strike": 27.0,
+              "bid": 1.7,
+              "ask": 1.95,
+              "oi": 21,
+              "iv": 0.3355,
+              "ivPercentile": 29
+            },
+            {
+              "strike": 28.0,
+              "bid": 2.1,
+              "ask": 3.0,
+              "oi": 6,
+              "iv": 0.4307,
               "ivPercentile": 88
             },
             {
               "strike": 31.0,
-              "bid": 0.65,
-              "ask": 1.0,
-              "oi": 6685,
-              "iv": 0.4268,
-              "ivPercentile": 82
-            },
-            {
-              "strike": 32.0,
-              "bid": 1.0,
-              "ask": 1.25,
-              "oi": 10202,
-              "iv": 0.3613,
-              "ivPercentile": 66
-            },
-            {
-              "strike": 33.0,
-              "bid": 1.3,
-              "ask": 1.8,
-              "oi": 3384,
-              "iv": 0.3501,
-              "ivPercentile": 59
-            },
-            {
-              "strike": 34.0,
-              "bid": 1.95,
-              "ask": 2.6,
-              "oi": 3024,
-              "iv": 0.3818,
-              "ivPercentile": 76
-            },
-            {
-              "strike": 36.0,
-              "bid": 3.2,
-              "ask": 4.8,
-              "oi": 0,
-              "iv": 0.6147,
-              "ivPercentile": 100
-            },
-            {
-              "strike": 37.0,
               "bid": 4.3,
               "ask": 5.5,
-              "oi": 44,
-              "iv": 0.5674,
-              "ivPercentile": 100
-            },
-            {
-              "strike": 45.0,
-              "bid": 12.0,
-              "ask": 13.7,
-              "oi": 0,
-              "iv": 1.0977,
-              "ivPercentile": 100
-            },
-            {
-              "strike": 50.0,
-              "bid": 18.1,
-              "ask": 20.3,
-              "oi": 0,
-              "iv": 1.5498,
-              "ivPercentile": 100
+              "oi": 2,
+              "iv": 0.4819,
+              "ivPercentile": 98
             }
           ]
         },
         {
-          "expiry": "2027-02-19",
-          "calls": [],
+          "expiry": "2027-11-19",
+          "calls": [
+            {
+              "strike": 23.0,
+              "bid": 4.9,
+              "ask": 7.0,
+              "oi": 12,
+              "iv": 0.5774,
+              "ivPercentile": 100
+            },
+            {
+              "strike": 25.0,
+              "bid": 2.9,
+              "ask": 5.8,
+              "oi": 22,
+              "iv": 0.5454,
+              "ivPercentile": 100
+            },
+            {
+              "strike": 27.0,
+              "bid": 1.95,
+              "ask": 4.8,
+              "oi": 47,
+              "iv": 0.5249,
+              "ivPercentile": 100
+            },
+            {
+              "strike": 30.0,
+              "bid": 0.95,
+              "ask": 3.9,
+              "oi": 76,
+              "iv": 0.5354,
+              "ivPercentile": 100
+            }
+          ],
           "puts": [
             {
-              "strike": 32.0,
-              "bid": 1.4,
-              "ask": 2.15,
-              "oi": 1,
-              "iv": 0.4089,
-              "ivPercentile": 81
+              "strike": 23.0,
+              "bid": 1.65,
+              "ask": 2.25,
+              "oi": 40,
+              "iv": 0.3855,
+              "ivPercentile": 54
+            },
+            {
+              "strike": 25.0,
+              "bid": 1.3,
+              "ask": 4.1,
+              "oi": 7,
+              "iv": 0.4788,
+              "ivPercentile": 97
+            },
+            {
+              "strike": 35.0,
+              "bid": 7.8,
+              "ask": 10.8,
+              "oi": 49,
+              "iv": 0.4495,
+              "ivPercentile": 93
             }
           ]
         }
       ]
     },
     {
-      "ticker": "CSBR",
-      "company": "Champions Oncology, Inc. - Common Stock",
-      "price": 16.66,
-      "hv20": 3.1859,
-      "hv60": 1.8986,
-      "earningsDate": "2027-03-11",
+      "ticker": "DSP",
+      "company": "Viant Technology Inc. - common stock",
+      "price": 10.35,
+      "hv20": 0.6037,
+      "hv60": 0.6243,
+      "earningsDate": "2027-03-10",
       "expirations": [
         {
-          "expiry": "2027-02-19",
+          "expiry": "2027-01-15",
           "calls": [
             {
-              "strike": 5.0,
-              "bid": 9.2,
-              "ask": 14.0,
-              "oi": 18,
-              "iv": 4.4219,
+              "strike": 2.5,
+              "bid": 7.9,
+              "ask": 11.9,
+              "oi": 1,
+              "iv": 12.7969,
               "ivPercentile": 100
+            },
+            {
+              "strike": 5.0,
+              "bid": 7.0,
+              "ask": 10.3,
+              "oi": 3,
+              "iv": 8.9219,
+              "ivPercentile": 100
+            },
+            {
+              "strike": 7.5,
+              "bid": 5.5,
+              "ask": 7.4,
+              "oi": 2,
+              "iv": 5.8105,
+              "ivPercentile": 100
+            },
+            {
+              "strike": 10.0,
+              "bid": 0.4,
+              "ask": 1.4,
+              "oi": 36,
+              "iv": 0.6699,
+              "ivPercentile": 57
+            }
+          ],
+          "puts": [
+            {
+              "strike": 10.0,
+              "bid": 0.05,
+              "ask": 1.65,
+              "oi": 122,
+              "iv": 0.959,
+              "ivPercentile": 92
             },
             {
               "strike": 12.5,
-              "bid": 6.5,
-              "ask": 9.0,
-              "oi": 1,
-              "iv": 2.2451,
-              "ivPercentile": 100
+              "bid": 1.75,
+              "ask": 2.7,
+              "oi": 81,
+              "iv": 0.5547,
+              "ivPercentile": 25
+            }
+          ]
+        },
+        {
+          "expiry": "2027-04-16",
+          "calls": [
+            {
+              "strike": 12.5,
+              "bid": 0.35,
+              "ask": 2.7,
+              "oi": 26,
+              "iv": 0.9688,
+              "ivPercentile": 92
             }
           ],
           "puts": [
             {
               "strike": 10.0,
-              "bid": 0.7,
-              "ask": 1.55,
-              "oi": 0,
-              "iv": 1.7051,
-              "ivPercentile": 100
+              "bid": 0.85,
+              "ask": 3.2,
+              "oi": 23,
+              "iv": 0.9717,
+              "ivPercentile": 92
+            },
+            {
+              "strike": 12.5,
+              "bid": 2.1,
+              "ask": 4.7,
+              "oi": 32,
+              "iv": 0.8496,
+              "ivPercentile": 90
+            },
+            {
+              "strike": 15.0,
+              "bid": 3.5,
+              "ask": 4.7,
+              "oi": 3,
+              "iv": 0.3887,
+              "ivPercentile": 9
             }
           ]
         }
       ]
     },
     {
-      "ticker": "EBF",
-      "company": "Ennis, Inc. Common Stock",
-      "price": 17.92,
-      "hv20": 0.2217,
-      "hv60": 0.1819,
-      "earningsDate": "2026-12-21",
+      "ticker": "GDOT",
+      "company": "Green Dot Corporation Class A Common Stock, $0.001 par value",
+      "price": 10.56,
+      "hv20": 0.252,
+      "hv60": 0.3119,
+      "earningsDate": "2027-03-15",
       "expirations": [
         {
           "expiry": "2027-01-15",
           "calls": [],
           "puts": [
             {
-              "strike": 20.0,
-              "bid": 1.2,
+              "strike": 12.5,
+              "bid": 1.3,
+              "ask": 2.65,
+              "oi": 0,
+              "iv": 1.2402,
+              "ivPercentile": 100
+            },
+            {
+              "strike": 15.0,
+              "bid": 0.3,
               "ask": 4.6,
               "oi": 6,
-              "iv": 0.8232,
+              "iv": 1.043,
               "ivPercentile": 100
             }
           ]
@@ -1090,87 +1962,49 @@
       ]
     },
     {
-      "ticker": "IMMR",
-      "company": "Immersion Corporation - Common Stock",
-      "price": 9.33,
-      "hv20": 0.6213,
-      "hv60": 0.4472,
-      "earningsDate": "2027-03-17",
+      "ticker": "III",
+      "company": "Information Services Group, Inc. - Common Stock",
+      "price": 6.35,
+      "hv20": 0.4128,
+      "hv60": 0.3296,
+      "earningsDate": "2027-03-04",
       "expirations": [
-        {
-          "expiry": "2027-01-15",
-          "calls": [
-            {
-              "strike": 5.0,
-              "bid": 3.5,
-              "ask": 5.1,
-              "oi": 1,
-              "iv": 3.2188,
-              "ivPercentile": 100
-            },
-            {
-              "strike": 7.5,
-              "bid": 1.65,
-              "ask": 2.4,
-              "oi": 12,
-              "iv": 0.8809,
-              "ivPercentile": 100
-            },
-            {
-              "strike": 10.0,
-              "bid": 0.25,
-              "ask": 0.35,
-              "oi": 62,
-              "iv": 0.5547,
-              "ivPercentile": 90
-            }
-          ],
-          "puts": []
-        },
         {
           "expiry": "2027-02-19",
           "calls": [
             {
-              "strike": 5.0,
-              "bid": 3.5,
-              "ask": 5.4,
-              "oi": 941,
-              "iv": 1.0938,
+              "strike": 2.5,
+              "bid": 3.1,
+              "ask": 4.3,
+              "oi": 0,
+              "iv": 2.7344,
               "ivPercentile": 100
             },
             {
-              "strike": 7.5,
-              "bid": 1.9,
-              "ask": 2.1,
-              "oi": 3421,
-              "iv": 0.5469,
-              "ivPercentile": 90
+              "strike": 5.0,
+              "bid": 0.95,
+              "ask": 2.0,
+              "oi": 32,
+              "iv": 0.6133,
+              "ivPercentile": 92
             },
             {
-              "strike": 10.0,
-              "bid": 0.35,
-              "ask": 0.6,
-              "oi": 1065,
-              "iv": 0.5664,
-              "ivPercentile": 90
+              "strike": 7.5,
+              "bid": 0.05,
+              "ask": 0.35,
+              "oi": 47,
+              "iv": 0.5469,
+              "ivPercentile": 88
             }
           ],
           "puts": [
             {
               "strike": 7.5,
-              "bid": 0.05,
-              "ask": 0.45,
-              "oi": 686,
-              "iv": 0.6465,
-              "ivPercentile": 91
-            },
-            {
-              "strike": 10.0,
-              "bid": 0.8,
-              "ask": 1.95,
-              "oi": 1,
-              "iv": 0.6426,
-              "ivPercentile": 91
+              "bid": 1.0,
+              "ask": 1.65,
+              "oi": 0,
+              "iv": 0.5176,
+              "ivPercentile": 87
             }
           ]
         }
@@ -1179,25 +2013,11 @@
     {
       "ticker": "MASS",
       "company": "908 Devices Inc. - Common Stock",
-      "price": 11.06,
-      "hv20": 0.5827,
-      "hv60": 0.7377,
+      "price": 11.19,
+      "hv20": 0.5814,
+      "hv60": 0.7382,
       "earningsDate": "2027-03-02",
       "expirations": [
-        {
-          "expiry": "2027-01-15",
-          "calls": [
-            {
-              "strike": 12.5,
-              "bid": 0.1,
-              "ask": 0.75,
-              "oi": 1,
-              "iv": 0.7852,
-              "ivPercentile": 87
-            }
-          ],
-          "puts": []
-        },
         {
           "expiry": "2027-02-19",
           "calls": [
@@ -1206,39 +2026,39 @@
               "bid": 4.8,
               "ask": 7.6,
               "oi": 8,
-              "iv": 1.3633,
-              "ivPercentile": 100
+              "iv": 0.875,
+              "ivPercentile": 93
             },
             {
               "strike": 7.5,
               "bid": 1.9,
               "ask": 4.6,
               "oi": 9,
-              "iv": 1.6445,
+              "iv": 1.5664,
               "ivPercentile": 100
             },
             {
               "strike": 10.0,
               "bid": 0.65,
-              "ask": 2.25,
+              "ask": 3.7,
               "oi": 132,
-              "iv": 0.9775,
-              "ivPercentile": 95
+              "iv": 0.8848,
+              "ivPercentile": 94
             },
             {
               "strike": 12.5,
               "bid": 0.5,
               "ask": 1.1,
               "oi": 66,
-              "iv": 0.7344,
-              "ivPercentile": 77
+              "iv": 0.7109,
+              "ivPercentile": 74
             },
             {
               "strike": 17.5,
               "bid": 0.05,
               "ask": 1.2,
               "oi": 1,
-              "iv": 1.1963,
+              "iv": 1.1836,
               "ivPercentile": 100
             }
           ],
@@ -1246,10 +2066,10 @@
             {
               "strike": 10.0,
               "bid": 0.45,
-              "ask": 0.95,
+              "ask": 1.95,
               "oi": 13,
-              "iv": 0.6738,
-              "ivPercentile": 69
+              "iv": 1.0176,
+              "ivPercentile": 98
             }
           ]
         }
@@ -1258,9 +2078,9 @@
     {
       "ticker": "MLYS",
       "company": "Mineralys Therapeutics, Inc. - Common Stock",
-      "price": 13.32,
-      "hv20": 0.65,
-      "hv60": 0.7483,
+      "price": 13.68,
+      "hv20": 0.6852,
+      "hv60": 0.7599,
       "earningsDate": "2027-02-11",
       "expirations": [
         {
@@ -1268,108 +2088,116 @@
           "calls": [
             {
               "strike": 7.5,
-              "bid": 3.5,
-              "ask": 7.8,
+              "bid": 4.7,
+              "ask": 8.5,
               "oi": 1,
-              "iv": 4.1875,
+              "iv": 2.1758,
               "ivPercentile": 100
             },
             {
               "strike": 10.0,
-              "bid": 2.35,
-              "ask": 4.2,
+              "bid": 2.7,
+              "ask": 5.0,
               "oi": 34,
-              "iv": 1.7695,
-              "ivPercentile": 100
+              "iv": 0.9961,
+              "ivPercentile": 98
             },
             {
               "strike": 12.5,
-              "bid": 1.35,
-              "ask": 2.0,
+              "bid": 1.4,
+              "ask": 3.0,
               "oi": 135,
-              "iv": 0.9004,
-              "ivPercentile": 92
+              "iv": 1.1309,
+              "ivPercentile": 100
             },
             {
               "strike": 15.0,
-              "bid": 0.65,
-              "ask": 0.7,
+              "bid": 0.75,
+              "ask": 1.2,
               "oi": 1785,
-              "iv": 0.9053,
-              "ivPercentile": 92
+              "iv": 1.0371,
+              "ivPercentile": 99
             },
             {
               "strike": 17.5,
               "bid": 0.2,
-              "ask": 0.5,
+              "ask": 0.65,
               "oi": 536,
-              "iv": 1.0313,
+              "iv": 1.0469,
               "ivPercentile": 99
             },
             {
               "strike": 20.0,
               "bid": 0.2,
-              "ask": 0.25,
+              "ask": 0.45,
               "oi": 21348,
-              "iv": 1.168,
-              "ivPercentile": 100
-            },
-            {
-              "strike": 22.5,
-              "bid": 0.05,
-              "ask": 0.25,
-              "oi": 518,
-              "iv": 1.2695,
+              "iv": 1.25,
               "ivPercentile": 100
             },
             {
               "strike": 25.0,
               "bid": 0.05,
-              "ask": 0.1,
+              "ask": 0.4,
               "oi": 12532,
-              "iv": 1.2734,
+              "iv": 1.5527,
               "ivPercentile": 100
             }
           ],
           "puts": [
             {
               "strike": 12.5,
-              "bid": 0.55,
-              "ask": 0.95,
+              "bid": 0.5,
+              "ask": 0.9,
               "oi": 256,
-              "iv": 0.8057,
-              "ivPercentile": 88
+              "iv": 0.8789,
+              "ivPercentile": 92
             },
             {
               "strike": 15.0,
-              "bid": 0.65,
-              "ask": 2.5,
+              "bid": 1.9,
+              "ask": 2.7,
               "oi": 849,
-              "iv": 0.999,
-              "ivPercentile": 98
+              "iv": 1.04,
+              "ivPercentile": 99
             },
             {
               "strike": 17.5,
-              "bid": 2.5,
+              "bid": 3.3,
               "ask": 6.5,
               "oi": 371,
-              "iv": 0.9785,
-              "ivPercentile": 96
+              "iv": 1.584,
+              "ivPercentile": 100
             },
             {
               "strike": 20.0,
-              "bid": 4.8,
-              "ask": 9.0,
+              "bid": 4.5,
+              "ask": 8.9,
               "oi": 164,
-              "iv": 1.1328,
+              "iv": 1.3106,
               "ivPercentile": 100
             },
             {
               "strike": 22.5,
-              "bid": 8.0,
-              "ask": 11.1,
+              "bid": 7.6,
+              "ask": 11.2,
               "oi": 586,
-              "iv": 1.5605,
+              "iv": 1.7734,
+              "ivPercentile": 100
+            },
+            {
+              "strike": 30.0,
+              "bid": 15.0,
+              "ask": 17.6,
+              "oi": 0,
+              "iv": 3.0156,
+              "ivPercentile": 100
+            },
+            {
+              "strike": 35.0,
+              "bid": 19.3,
+              "ask": 23.9,
+              "oi": 0,
+              "iv": 2.2285,
               "ivPercentile": 100
             }
           ]
@@ -1379,50 +2207,58 @@
           "calls": [
             {
               "strike": 10.0,
-              "bid": 3.3,
-              "ask": 7.0,
+              "bid": 3.1,
+              "ask": 7.2,
               "oi": 4,
-              "iv": 1.4502,
+              "iv": 1.3057,
               "ivPercentile": 100
             },
             {
               "strike": 12.5,
-              "bid": 2.5,
-              "ask": 5.1,
+              "bid": 3.7,
+              "ask": 4.5,
               "oi": 3,
-              "iv": 1.3574,
+              "iv": 1.3838,
               "ivPercentile": 100
             },
             {
               "strike": 15.0,
-              "bid": 1.5,
-              "ask": 2.65,
+              "bid": 2.75,
+              "ask": 3.5,
               "oi": 154,
-              "iv": 1.0327,
-              "ivPercentile": 99
+              "iv": 1.3604,
+              "ivPercentile": 100
             },
             {
               "strike": 17.5,
-              "bid": 0.05,
+              "bid": 2.0,
               "ask": 2.4,
               "oi": 5808,
-              "iv": 0.9521,
-              "ivPercentile": 93
+              "iv": 1.2739,
+              "ivPercentile": 100
             },
             {
               "strike": 20.0,
-              "bid": 0.55,
-              "ask": 3.1,
+              "bid": 0.95,
+              "ask": 1.7,
               "oi": 128,
-              "iv": 1.3818,
+              "iv": 1.1328,
               "ivPercentile": 100
             },
             {
               "strike": 22.5,
-              "bid": 0.05,
-              "ask": 2.35,
+              "bid": 0.1,
+              "ask": 2.2,
               "oi": 297,
-              "iv": 1.2773,
+              "iv": 1.2139,
+              "ivPercentile": 100
+            },
+            {
+              "strike": 25.0,
+              "bid": 0.35,
+              "ask": 1.25,
+              "oi": 2,
+              "iv": 1.1777,
               "ivPercentile": 100
             }
           ],
@@ -1430,49 +2266,49 @@
             {
               "strike": 10.0,
               "bid": 0.55,
-              "ask": 1.7,
+              "ask": 1.95,
               "oi": 2,
-              "iv": 1.0772,
+              "iv": 1.1904,
               "ivPercentile": 100
             },
             {
               "strike": 12.5,
-              "bid": 0.3,
-              "ask": 4.2,
+              "bid": 2.4,
+              "ask": 4.4,
               "oi": 3010,
-              "iv": 1.0469,
-              "ivPercentile": 99
+              "iv": 1.5855,
+              "ivPercentile": 100
             },
             {
               "strike": 15.0,
-              "bid": 1.85,
-              "ask": 6.1,
+              "bid": 3.8,
+              "ask": 6.5,
               "oi": 26,
-              "iv": 1.1094,
+              "iv": 1.6309,
               "ivPercentile": 100
             },
             {
               "strike": 17.5,
-              "bid": 3.7,
-              "ask": 7.9,
+              "bid": 5.6,
+              "ask": 8.0,
               "oi": 36,
-              "iv": 1.1016,
+              "iv": 1.5654,
               "ivPercentile": 100
             },
             {
               "strike": 20.0,
-              "bid": 5.8,
+              "bid": 5.4,
               "ask": 10.0,
               "oi": 1,
-              "iv": 1.1279,
+              "iv": 1.1553,
               "ivPercentile": 100
             },
             {
               "strike": 25.0,
-              "bid": 10.2,
-              "ask": 14.5,
+              "bid": 10.8,
+              "ask": 13.7,
               "oi": 9,
-              "iv": 1.1357,
+              "iv": 1.2412,
               "ivPercentile": 100
             }
           ]
@@ -1485,7 +2321,7 @@
               "bid": 1.5,
               "ask": 6.5,
               "oi": 1,
-              "iv": 1.105,
+              "iv": 1.0598,
               "ivPercentile": 100
             },
             {
@@ -1493,16 +2329,8 @@
               "bid": 8.5,
               "ask": 13.0,
               "oi": 1,
-              "iv": 3.124,
+              "iv": 2.9795,
               "ivPercentile": 100
-            },
-            {
-              "strike": 35.0,
-              "bid": 0.25,
-              "ask": 2.15,
-              "oi": 8,
-              "iv": 0.9658,
-              "ivPercentile": 95
             }
           ],
           "puts": [
@@ -1511,161 +2339,719 @@
               "bid": 1.1,
               "ask": 6.0,
               "oi": 1,
-              "iv": 0.8674,
-              "ivPercentile": 91
+              "iv": 0.8965,
+              "ivPercentile": 92
             },
             {
               "strike": 15.0,
               "bid": 2.6,
               "ask": 7.5,
               "oi": 0,
-              "iv": 0.8315,
-              "ivPercentile": 90
+              "iv": 0.8652,
+              "ivPercentile": 91
             },
             {
               "strike": 17.5,
-              "bid": 4.6,
+              "bid": 4.5,
               "ask": 9.5,
               "oi": 0,
-              "iv": 0.8633,
-              "ivPercentile": 91
+              "iv": 0.8916,
+              "ivPercentile": 92
             },
             {
               "strike": 25.0,
               "bid": 10.5,
-              "ask": 15.4,
+              "ask": 15.0,
               "oi": 1,
-              "iv": 0.7783,
-              "ivPercentile": 87
+              "iv": 0.7949,
+              "ivPercentile": 88
             }
           ]
         }
       ]
     },
     {
-      "ticker": "OPI",
-      "company": "Office Properties Income Trust - Common shares of beneficial interest",
-      "price": 15.98,
-      "hv20": 0.943,
-      "hv60": 0.8453,
-      "earningsDate": null,
+      "ticker": "MYE",
+      "company": "Myers Industries, Inc. Common Stock",
+      "price": 27.76,
+      "hv20": 0.4267,
+      "hv60": 0.4009,
+      "earningsDate": "2027-03-11",
       "expirations": [
         {
-          "expiry": "2027-02-19",
+          "expiry": "2027-03-19",
           "calls": [
             {
-              "strike": 15.0,
-              "bid": 1.05,
-              "ask": 2.9,
+              "strike": 20.0,
+              "bid": 5.5,
+              "ask": 10.0,
               "oi": 1,
-              "iv": 0.5684,
-              "ivPercentile": 57
+              "iv": 1.1426,
+              "ivPercentile": 100
+            },
+            {
+              "strike": 30.0,
+              "bid": 0.2,
+              "ask": 4.9,
+              "oi": 2,
+              "iv": 0.6318,
+              "ivPercentile": 92
             }
           ],
-          "puts": []
+          "puts": [
+            {
+              "strike": 35.0,
+              "bid": 4.0,
+              "ask": 8.5,
+              "oi": 2,
+              "iv": 0.6306,
+              "ivPercentile": 92
+            },
+            {
+              "strike": 50.0,
+              "bid": 20.0,
+              "ask": 24.4,
+              "oi": 0,
+              "iv": 1.2861,
+              "ivPercentile": 100
+            }
+          ]
         }
       ]
     },
     {
-      "ticker": "RDY",
-      "company": "Dr. Reddy's Laboratories Ltd Common Stock",
-      "price": 14.53,
-      "hv20": 0.2735,
-      "hv60": 0.2542,
-      "earningsDate": "2027-01-21",
+      "ticker": "OPCH",
+      "company": "Option Care Health, Inc. - Common Stock",
+      "price": 31.49,
+      "hv20": 0.032,
+      "hv60": 0.5848,
+      "earningsDate": "2027-02-23",
       "expirations": [
         {
           "expiry": "2027-01-15",
           "calls": [
             {
-              "strike": 10.0,
-              "bid": 2.95,
-              "ask": 5.8,
-              "oi": 0,
-              "iv": 2.3574,
+              "strike": 7.5,
+              "bid": 22.1,
+              "ask": 26.4,
+              "oi": 6,
+              "iv": 3.3281,
               "ivPercentile": 100
-            }
-          ],
-          "puts": [
+            },
+            {
+              "strike": 12.5,
+              "bid": 9.5,
+              "ask": 13.6,
+              "oi": 3,
+              "iv": 0.0,
+              "ivPercentile": 0
+            },
             {
               "strike": 15.0,
-              "bid": 0.5,
-              "ask": 2.0,
-              "oi": 0,
-              "iv": 0.6406,
+              "bid": 14.7,
+              "ask": 19.0,
+              "oi": 1,
+              "iv": 1.959,
               "ivPercentile": 100
             },
             {
               "strike": 17.5,
-              "bid": 2.4,
-              "ask": 3.6,
-              "oi": 0,
-              "iv": 1.0244,
+              "bid": 12.2,
+              "ask": 16.5,
+              "oi": 4,
+              "iv": 1.6074,
               "ivPercentile": 100
+            },
+            {
+              "strike": 25.0,
+              "bid": 4.5,
+              "ask": 8.1,
+              "oi": 1199,
+              "iv": 1.3887,
+              "ivPercentile": 100
+            },
+            {
+              "strike": 27.5,
+              "bid": 2.0,
+              "ask": 6.2,
+              "oi": 186,
+              "iv": 1.2686,
+              "ivPercentile": 100
+            },
+            {
+              "strike": 30.0,
+              "bid": 1.1,
+              "ask": 4.2,
+              "oi": 103,
+              "iv": 0.564,
+              "ivPercentile": 84
+            }
+          ],
+          "puts": []
+        },
+        {
+          "expiry": "2027-04-16",
+          "calls": [
+            {
+              "strike": 12.5,
+              "bid": 17.2,
+              "ask": 21.5,
+              "oi": 1,
+              "iv": 1.1025,
+              "ivPercentile": 99
+            },
+            {
+              "strike": 15.0,
+              "bid": 14.7,
+              "ask": 19.0,
+              "oi": 0,
+              "iv": 0.9092,
+              "ivPercentile": 84
+            },
+            {
+              "strike": 17.5,
+              "bid": 12.2,
+              "ask": 16.5,
+              "oi": 1,
+              "iv": 0.7461,
+              "ivPercentile": 84
+            },
+            {
+              "strike": 22.5,
+              "bid": 7.3,
+              "ask": 11.5,
+              "oi": 6,
+              "iv": 1.0034,
+              "ivPercentile": 86
+            },
+            {
+              "strike": 27.5,
+              "bid": 2.55,
+              "ask": 6.6,
+              "oi": 1,
+              "iv": 0.655,
+              "ivPercentile": 84
+            },
+            {
+              "strike": 30.0,
+              "bid": 1.8,
+              "ask": 2.2,
+              "oi": 151,
+              "iv": 0.1914,
+              "ivPercentile": 16
+            },
+            {
+              "strike": 32.5,
+              "bid": 0.05,
+              "ask": 1.2,
+              "oi": 4780,
+              "iv": 0.2302,
+              "ivPercentile": 22
+            }
+          ],
+          "puts": [
+            {
+              "strike": 30.0,
+              "bid": 0.15,
+              "ask": 3.8,
+              "oi": 570,
+              "iv": 0.6555,
+              "ivPercentile": 84
+            },
+            {
+              "strike": 32.5,
+              "bid": 0.05,
+              "ask": 5.0,
+              "oi": 20,
+              "iv": 0.6255,
+              "ivPercentile": 84
             }
           ]
         }
       ]
     },
     {
-      "ticker": "TU",
-      "company": "Telus Corporation Ordinary Shares",
-      "price": 9.82,
-      "hv20": 0.3297,
-      "hv60": 0.4904,
-      "earningsDate": "2027-02-12",
+      "ticker": "PFE",
+      "company": "Pfizer, Inc. Common Stock",
+      "price": 26.11,
+      "hv20": 0.313,
+      "hv60": 0.2525,
+      "earningsDate": "2027-02-02",
       "expirations": [
         {
-          "expiry": "2027-01-15",
+          "expiry": "2026-12-24",
           "calls": [
             {
-              "strike": 2.5,
-              "bid": 6.3,
-              "ask": 8.0,
+              "strike": 17.0,
+              "bid": 8.85,
+              "ask": 9.35,
               "oi": 0,
-              "iv": 5.8125,
+              "iv": 3.3984,
               "ivPercentile": 100
             },
             {
-              "strike": 5.0,
-              "bid": 4.0,
-              "ask": 5.4,
-              "oi": 0,
-              "iv": 2.9375,
+              "strike": 18.0,
+              "bid": 7.8,
+              "ask": 8.65,
+              "oi": 1,
+              "iv": 2.5547,
               "ivPercentile": 100
             },
             {
-              "strike": 7.5,
-              "bid": 2.15,
-              "ask": 2.6,
+              "strike": 19.0,
+              "bid": 6.8,
+              "ask": 7.25,
               "oi": 5,
-              "iv": 0.6563,
-              "ivPercentile": 93
+              "iv": 2.3438,
+              "ivPercentile": 100
             },
             {
-              "strike": 10.0,
-              "bid": 0.05,
-              "ask": 0.3,
-              "oi": 1005,
-              "iv": 0.3574,
-              "ivPercentile": 79
+              "strike": 20.0,
+              "bid": 5.85,
+              "ask": 6.3,
+              "oi": 8,
+              "iv": 2.1953,
+              "ivPercentile": 100
+            },
+            {
+              "strike": 21.0,
+              "bid": 4.9,
+              "ask": 5.25,
+              "oi": 2,
+              "iv": 1.7344,
+              "ivPercentile": 100
+            },
+            {
+              "strike": 22.0,
+              "bid": 3.95,
+              "ask": 4.25,
+              "oi": 4,
+              "iv": 1.4453,
+              "ivPercentile": 100
+            },
+            {
+              "strike": 23.0,
+              "bid": 3.0,
+              "ask": 3.25,
+              "oi": 2,
+              "iv": 0.7188,
+              "ivPercentile": 100
+            },
+            {
+              "strike": 23.5,
+              "bid": 1.87,
+              "ask": 3.0,
+              "oi": 5,
+              "iv": 1.4492,
+              "ivPercentile": 100
+            },
+            {
+              "strike": 24.0,
+              "bid": 1.95,
+              "ask": 2.39,
+              "oi": 70,
+              "iv": 0.6797,
+              "ivPercentile": 100
+            },
+            {
+              "strike": 24.5,
+              "bid": 1.39,
+              "ask": 1.75,
+              "oi": 1,
+              "iv": 0.7109,
+              "ivPercentile": 100
+            },
+            {
+              "strike": 25.0,
+              "bid": 1.04,
+              "ask": 1.28,
+              "oi": 142,
+              "iv": 0.6035,
+              "ivPercentile": 100
+            },
+            {
+              "strike": 25.5,
+              "bid": 0.62,
+              "ask": 0.7,
+              "oi": 588,
+              "iv": 0.3242,
+              "ivPercentile": 100
+            },
+            {
+              "strike": 26.0,
+              "bid": 0.27,
+              "ask": 0.35,
+              "oi": 2170,
+              "iv": 0.3086,
+              "ivPercentile": 99
+            },
+            {
+              "strike": 26.5,
+              "bid": 0.08,
+              "ask": 0.11,
+              "oi": 874,
+              "iv": 0.2734,
+              "ivPercentile": 94
+            },
+            {
+              "strike": 27.0,
+              "bid": 0.02,
+              "ask": 0.03,
+              "oi": 4593,
+              "iv": 0.2813,
+              "ivPercentile": 96
             }
           ],
           "puts": [
             {
-              "strike": 10.0,
-              "bid": 0.1,
-              "ask": 0.8,
-              "oi": 31,
-              "iv": 0.6777,
-              "ivPercentile": 94
+              "strike": 25.0,
+              "bid": 0.01,
+              "ask": 0.02,
+              "oi": 675,
+              "iv": 0.3125,
+              "ivPercentile": 99
             },
             {
-              "strike": 12.5,
-              "bid": 2.0,
-              "ask": 3.3,
+              "strike": 25.5,
+              "bid": 0.05,
+              "ask": 0.07,
+              "oi": 998,
+              "iv": 0.293,
+              "ivPercentile": 98
+            },
+            {
+              "strike": 26.0,
+              "bid": 0.17,
+              "ask": 0.24,
+              "oi": 781,
+              "iv": 0.3086,
+              "ivPercentile": 99
+            },
+            {
+              "strike": 26.5,
+              "bid": 0.32,
+              "ask": 0.64,
+              "oi": 1200,
+              "iv": 0.4375,
+              "ivPercentile": 100
+            },
+            {
+              "strike": 27.0,
+              "bid": 0.81,
+              "ask": 1.1,
+              "oi": 758,
+              "iv": 0.5664,
+              "ivPercentile": 100
+            },
+            {
+              "strike": 27.5,
+              "bid": 1.27,
+              "ask": 1.64,
+              "oi": 401,
+              "iv": 0.7734,
+              "ivPercentile": 100
+            },
+            {
+              "strike": 28.0,
+              "bid": 1.78,
+              "ask": 2.11,
+              "oi": 310,
+              "iv": 0.5664,
+              "ivPercentile": 100
+            },
+            {
+              "strike": 28.5,
+              "bid": 2.12,
+              "ask": 2.76,
+              "oi": 8,
+              "iv": 0.6563,
+              "ivPercentile": 100
+            },
+            {
+              "strike": 29.0,
+              "bid": 2.65,
+              "ask": 3.15,
+              "oi": 421,
+              "iv": 0.5625,
+              "ivPercentile": 100
+            },
+            {
+              "strike": 29.5,
+              "bid": 3.25,
+              "ask": 3.75,
+              "oi": 7,
+              "iv": 1.0156,
+              "ivPercentile": 100
+            },
+            {
+              "strike": 30.0,
+              "bid": 3.7,
+              "ask": 4.25,
+              "oi": 1,
+              "iv": 1.0469,
+              "ivPercentile": 100
+            },
+            {
+              "strike": 30.5,
+              "bid": 4.3,
+              "ask": 4.75,
               "oi": 0,
-              "iv": 1.3887,
+              "iv": 1.2734,
+              "ivPercentile": 100
+            },
+            {
+              "strike": 31.0,
+              "bid": 4.75,
+              "ask": 5.25,
+              "oi": 0,
+              "iv": 1.3047,
+              "ivPercentile": 100
+            },
+            {
+              "strike": 31.5,
+              "bid": 5.2,
+              "ask": 5.7,
+              "oi": 0,
+              "iv": 1.2266,
+              "ivPercentile": 100
+            },
+            {
+              "strike": 32.0,
+              "bid": 5.8,
+              "ask": 6.0,
+              "oi": 0,
+              "iv": 0.9844,
+              "ivPercentile": 100
+            }
+          ]
+        },
+        {
+          "expiry": "2026-12-31",
+          "calls": [
+            {
+              "strike": 15.0,
+              "bid": 10.3,
+              "ask": 12.05,
+              "oi": 15,
+              "iv": 1.7656,
+              "ivPercentile": 100
+            },
+            {
+              "strike": 19.0,
+              "bid": 6.4,
+              "ask": 7.2,
+              "oi": 10,
+              "iv": 1.168,
+              "ivPercentile": 100
+            },
+            {
+              "strike": 20.0,
+              "bid": 5.35,
+              "ask": 6.5,
+              "oi": 1,
+              "iv": 1.4785,
+              "ivPercentile": 100
+            },
+            {
+              "strike": 23.0,
+              "bid": 2.86,
+              "ask": 3.3,
+              "oi": 2,
+              "iv": 0.6914,
+              "ivPercentile": 100
+            },
+            {
+              "strike": 23.5,
+              "bid": 2.4,
+              "ask": 2.85,
+              "oi": 20,
+              "iv": 0.6582,
+              "ivPercentile": 100
+            },
+            {
+              "strike": 24.0,
+              "bid": 2.04,
+              "ask": 2.51,
+              "oi": 24,
+              "iv": 0.7031,
+              "ivPercentile": 100
+            },
+            {
+              "strike": 24.5,
+              "bid": 1.41,
+              "ask": 1.95,
+              "oi": 4,
+              "iv": 0.5586,
+              "ivPercentile": 100
+            },
+            {
+              "strike": 25.0,
+              "bid": 1.01,
+              "ask": 1.3,
+              "oi": 57,
+              "iv": 0.3467,
+              "ivPercentile": 100
+            },
+            {
+              "strike": 25.5,
+              "bid": 0.62,
+              "ask": 1.0,
+              "oi": 63,
+              "iv": 0.3809,
+              "ivPercentile": 100
+            },
+            {
+              "strike": 26.0,
+              "bid": 0.39,
+              "ask": 0.46,
+              "oi": 541,
+              "iv": 0.2344,
+              "ivPercentile": 73
+            },
+            {
+              "strike": 26.5,
+              "bid": 0.19,
+              "ask": 0.23,
+              "oi": 694,
+              "iv": 0.2275,
+              "ivPercentile": 65
+            },
+            {
+              "strike": 27.0,
+              "bid": 0.06,
+              "ask": 0.09,
+              "oi": 816,
+              "iv": 0.2168,
+              "ivPercentile": 52
+            },
+            {
+              "strike": 27.5,
+              "bid": 0.03,
+              "ask": 0.04,
+              "oi": 1937,
+              "iv": 0.2305,
+              "ivPercentile": 71
+            }
+          ],
+          "puts": [
+            {
+              "strike": 25.0,
+              "bid": 0.05,
+              "ask": 0.06,
+              "oi": 884,
+              "iv": 0.2285,
+              "ivPercentile": 67
+            },
+            {
+              "strike": 25.5,
+              "bid": 0.12,
+              "ask": 0.15,
+              "oi": 258,
+              "iv": 0.2227,
+              "ivPercentile": 58
+            },
+            {
+              "strike": 26.0,
+              "bid": 0.27,
+              "ask": 0.33,
+              "oi": 302,
+              "iv": 0.2227,
+              "ivPercentile": 58
+            },
+            {
+              "strike": 26.5,
+              "bid": 0.36,
+              "ask": 0.66,
+              "oi": 291,
+              "iv": 0.252,
+              "ivPercentile": 85
+            },
+            {
+              "strike": 27.0,
+              "bid": 0.86,
+              "ask": 1.1,
+              "oi": 1066,
+              "iv": 0.3096,
+              "ivPercentile": 99
+            },
+            {
+              "strike": 27.5,
+              "bid": 1.18,
+              "ask": 1.62,
+              "oi": 64,
+              "iv": 0.4082,
+              "ivPercentile": 100
+            },
+            {
+              "strike": 28.0,
+              "bid": 1.76,
+              "ask": 2.11,
+              "oi": 1446,
+              "iv": 0.4766,
+              "ivPercentile": 100
+            },
+            {
+              "strike": 28.5,
+              "bid": 2.28,
+              "ask": 2.68,
+              "oi": 49,
+              "iv": 0.6074,
+              "ivPercentile": 100
+            },
+            {
+              "strike": 29.0,
+              "bid": 2.77,
+              "ask": 3.2,
+              "oi": 6,
+              "iv": 0.6953,
+              "ivPercentile": 100
+            },
+            {
+              "strike": 29.5,
+              "bid": 3.25,
+              "ask": 3.65,
+              "oi": 0,
+              "iv": 0.7168,
+              "ivPercentile": 100
+            },
+            {
+              "strike": 30.0,
+              "bid": 3.75,
+              "ask": 4.15,
+              "oi": 0,
+              "iv": 0.5313,
+              "ivPercentile": 100
+            },
+            {
+              "strike": 31.0,
+              "bid": 4.75,
+              "ask": 5.2,
+              "oi": 0,
+              "iv": 0.6758,
+              "ivPercentile": 100
+            },
+            {
+              "strike": 32.0,
+              "bid": 5.75,
+              "ask": 6.15,
+              "oi": 0,
+              "iv": 0.7148,
+              "ivPercentile": 100
+            },
+            {
+              "strike": 33.0,
+              "bid": 6.75,
+              "ask": 7.15,
+              "oi": 0,
+              "iv": 0.8008,
+              "ivPercentile": 100
+            },
+            {
+              "strike": 34.0,
+              "bid": 7.75,
+              "ask": 8.2,
+              "oi": 0,
+              "iv": 0.9414,
               "ivPercentile": 100
             }
           ]
@@ -1674,46 +3060,836 @@
           "expiry": "2027-02-19",
           "calls": [
             {
-              "strike": 2.5,
-              "bid": 6.3,
-              "ask": 8.0,
-              "oi": 0,
-              "iv": 3.793,
-              "ivPercentile": 100
+              "strike": 25.0,
+              "bid": 1.53,
+              "ask": 1.63,
+              "oi": 45,
+              "iv": 0.2363,
+              "ivPercentile": 75
             },
             {
-              "strike": 5.0,
-              "bid": 4.0,
-              "ask": 5.4,
-              "oi": 5,
-              "iv": 1.918,
-              "ivPercentile": 100
+              "strike": 26.0,
+              "bid": 0.92,
+              "ask": 1.09,
+              "oi": 60,
+              "iv": 0.2456,
+              "ivPercentile": 80
             },
             {
-              "strike": 7.5,
-              "bid": 1.55,
-              "ask": 2.9,
+              "strike": 27.0,
+              "bid": 0.51,
+              "ask": 0.55,
+              "oi": 279,
+              "iv": 0.2163,
+              "ivPercentile": 52
+            },
+            {
+              "strike": 28.0,
+              "bid": 0.25,
+              "ask": 0.29,
+              "oi": 700,
+              "iv": 0.2173,
+              "ivPercentile": 52
+            },
+            {
+              "strike": 29.0,
+              "bid": 0.12,
+              "ask": 0.14,
+              "oi": 21,
+              "iv": 0.2178,
+              "ivPercentile": 53
+            },
+            {
+              "strike": 30.0,
+              "bid": 0.03,
+              "ask": 0.07,
+              "oi": 33,
+              "iv": 0.2246,
+              "ivPercentile": 61
+            },
+            {
+              "strike": 31.0,
+              "bid": 0.02,
+              "ask": 0.04,
+              "oi": 8,
+              "iv": 0.2363,
+              "ivPercentile": 75
+            },
+            {
+              "strike": 35.0,
+              "bid": 0.01,
+              "ask": 0.02,
               "oi": 4,
-              "iv": 1.0332,
+              "iv": 0.3281,
               "ivPercentile": 100
-            },
-            {
-              "strike": 10.0,
-              "bid": 0.2,
-              "ask": 0.7,
-              "oi": 0,
-              "iv": 0.4824,
-              "ivPercentile": 83
             }
           ],
           "puts": [
             {
-              "strike": 10.0,
-              "bid": 0.15,
-              "ask": 0.9,
+              "strike": 20.0,
+              "bid": 0.01,
+              "ask": 0.09,
+              "oi": 162,
+              "iv": 0.4121,
+              "ivPercentile": 100
+            },
+            {
+              "strike": 22.0,
+              "bid": 0.08,
+              "ask": 0.1,
+              "oi": 1,
+              "iv": 0.2969,
+              "ivPercentile": 98
+            },
+            {
+              "strike": 23.0,
+              "bid": 0.11,
+              "ask": 0.2,
+              "oi": 112,
+              "iv": 0.2871,
+              "ivPercentile": 98
+            },
+            {
+              "strike": 24.0,
+              "bid": 0.31,
+              "ask": 0.36,
+              "oi": 1820,
+              "iv": 0.2744,
+              "ivPercentile": 94
+            },
+            {
+              "strike": 25.0,
+              "bid": 0.59,
+              "ask": 0.65,
+              "oi": 492,
+              "iv": 0.271,
+              "ivPercentile": 92
+            },
+            {
+              "strike": 26.0,
+              "bid": 1.0,
+              "ask": 1.09,
+              "oi": 113,
+              "iv": 0.2715,
+              "ivPercentile": 92
+            },
+            {
+              "strike": 27.0,
+              "bid": 1.58,
+              "ask": 1.78,
+              "oi": 178,
+              "iv": 0.2998,
+              "ivPercentile": 98
+            },
+            {
+              "strike": 28.0,
+              "bid": 2.31,
+              "ask": 2.59,
+              "oi": 4,
+              "iv": 0.3325,
+              "ivPercentile": 100
+            },
+            {
+              "strike": 29.0,
+              "bid": 3.15,
+              "ask": 3.5,
               "oi": 0,
-              "iv": 0.5049,
+              "iv": 0.376,
+              "ivPercentile": 100
+            }
+          ]
+        },
+        {
+          "expiry": "2027-09-17",
+          "calls": [
+            {
+              "strike": 15.0,
+              "bid": 10.35,
+              "ask": 11.35,
+              "oi": 1,
+              "iv": 0.4419,
+              "ivPercentile": 100
+            },
+            {
+              "strike": 18.0,
+              "bid": 7.4,
+              "ask": 9.1,
+              "oi": 2,
+              "iv": 0.501,
+              "ivPercentile": 100
+            },
+            {
+              "strike": 20.0,
+              "bid": 5.65,
+              "ask": 6.6,
+              "oi": 9,
+              "iv": 0.3066,
+              "ivPercentile": 99
+            },
+            {
+              "strike": 23.0,
+              "bid": 3.35,
+              "ask": 4.05,
+              "oi": 237,
+              "iv": 0.2554,
+              "ivPercentile": 87
+            },
+            {
+              "strike": 25.0,
+              "bid": 2.5,
+              "ask": 2.76,
+              "oi": 1402,
+              "iv": 0.2466,
+              "ivPercentile": 81
+            },
+            {
+              "strike": 27.0,
+              "bid": 1.67,
+              "ask": 1.78,
+              "oi": 3286,
+              "iv": 0.2415,
+              "ivPercentile": 77
+            },
+            {
+              "strike": 30.0,
+              "bid": 0.72,
+              "ask": 0.85,
+              "oi": 5637,
+              "iv": 0.2383,
+              "ivPercentile": 77
+            },
+            {
+              "strike": 32.0,
+              "bid": 0.43,
+              "ask": 0.5,
+              "oi": 7049,
+              "iv": 0.2383,
+              "ivPercentile": 77
+            },
+            {
+              "strike": 35.0,
+              "bid": 0.19,
+              "ask": 0.24,
+              "oi": 3010,
+              "iv": 0.2456,
+              "ivPercentile": 80
+            },
+            {
+              "strike": 37.0,
+              "bid": 0.11,
+              "ask": 0.19,
+              "oi": 5286,
+              "iv": 0.2642,
+              "ivPercentile": 91
+            },
+            {
+              "strike": 40.0,
+              "bid": 0.01,
+              "ask": 0.1,
+              "oi": 878,
+              "iv": 0.2715,
+              "ivPercentile": 92
+            }
+          ],
+          "puts": [
+            {
+              "strike": 15.0,
+              "bid": 0.01,
+              "ask": 0.3,
+              "oi": 1004,
+              "iv": 0.4668,
+              "ivPercentile": 100
+            },
+            {
+              "strike": 18.0,
+              "bid": 0.18,
+              "ask": 0.22,
+              "oi": 377,
+              "iv": 0.3125,
+              "ivPercentile": 99
+            },
+            {
+              "strike": 20.0,
+              "bid": 0.39,
+              "ask": 0.44,
+              "oi": 947,
+              "iv": 0.2959,
+              "ivPercentile": 98
+            },
+            {
+              "strike": 23.0,
+              "bid": 0.95,
+              "ask": 1.09,
+              "oi": 2827,
+              "iv": 0.2766,
+              "ivPercentile": 96
+            },
+            {
+              "strike": 25.0,
+              "bid": 1.75,
+              "ask": 1.96,
+              "oi": 4509,
+              "iv": 0.2832,
+              "ivPercentile": 98
+            },
+            {
+              "strike": 27.0,
+              "bid": 2.53,
+              "ask": 3.3,
+              "oi": 3313,
+              "iv": 0.312,
+              "ivPercentile": 99
+            },
+            {
+              "strike": 30.0,
+              "bid": 4.75,
+              "ask": 5.2,
+              "oi": 2176,
+              "iv": 0.2966,
+              "ivPercentile": 98
+            },
+            {
+              "strike": 32.0,
+              "bid": 6.35,
+              "ask": 7.0,
+              "oi": 98,
+              "iv": 0.3272,
+              "ivPercentile": 100
+            },
+            {
+              "strike": 35.0,
+              "bid": 8.9,
+              "ask": 9.8,
+              "oi": 239,
+              "iv": 0.3684,
+              "ivPercentile": 100
+            },
+            {
+              "strike": 37.0,
+              "bid": 10.65,
+              "ask": 12.15,
+              "oi": 66,
+              "iv": 0.46,
+              "ivPercentile": 100
+            },
+            {
+              "strike": 40.0,
+              "bid": 10.4,
+              "ask": 12.95,
+              "oi": 26,
+              "iv": 0.0,
+              "ivPercentile": 0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "ticker": "PTLO",
+      "company": "Portillo's Inc. - Class A Common Stock",
+      "price": 5.24,
+      "hv20": 0.7174,
+      "hv60": 0.8206,
+      "earningsDate": "2027-02-23",
+      "expirations": [
+        {
+          "expiry": "2027-01-15",
+          "calls": [
+            {
+              "strike": 1.0,
+              "bid": 4.0,
+              "ask": 4.4,
+              "oi": 102,
+              "iv": 5.375,
+              "ivPercentile": 100
+            },
+            {
+              "strike": 2.0,
+              "bid": 3.0,
+              "ask": 3.7,
+              "oi": 26,
+              "iv": 2.875,
+              "ivPercentile": 100
+            },
+            {
+              "strike": 3.0,
+              "bid": 1.95,
+              "ask": 2.65,
+              "oi": 141,
+              "iv": 1.5469,
+              "ivPercentile": 100
+            },
+            {
+              "strike": 4.0,
+              "bid": 0.95,
+              "ask": 1.6,
+              "oi": 497,
+              "iv": 0.75,
+              "ivPercentile": 85
+            },
+            {
+              "strike": 5.0,
+              "bid": 0.4,
+              "ask": 0.55,
+              "oi": 2122,
+              "iv": 0.6406,
+              "ivPercentile": 81
+            },
+            {
+              "strike": 6.0,
+              "bid": 0.05,
+              "ask": 0.15,
+              "oi": 696,
+              "iv": 0.6133,
+              "ivPercentile": 79
+            }
+          ],
+          "puts": [
+            {
+              "strike": 5.0,
+              "bid": 0.15,
+              "ask": 0.2,
+              "oi": 210,
+              "iv": 0.5234,
+              "ivPercentile": 51
+            },
+            {
+              "strike": 6.0,
+              "bid": 0.6,
+              "ask": 0.95,
+              "oi": 322,
+              "iv": 0.8164,
+              "ivPercentile": 85
+            },
+            {
+              "strike": 7.0,
+              "bid": 1.5,
+              "ask": 2.05,
+              "oi": 500,
+              "iv": 0.625,
+              "ivPercentile": 81
+            },
+            {
+              "strike": 8.0,
+              "bid": 2.35,
+              "ask": 3.1,
+              "oi": 346,
+              "iv": 1.8828,
+              "ivPercentile": 100
+            },
+            {
+              "strike": 9.0,
+              "bid": 4.3,
+              "ask": 5.0,
+              "oi": 0,
+              "iv": 3.2617,
+              "ivPercentile": 100
+            },
+            {
+              "strike": 10.0,
+              "bid": 4.3,
+              "ask": 5.0,
+              "oi": 0,
+              "iv": 2.1328,
+              "ivPercentile": 100
+            },
+            {
+              "strike": 12.0,
+              "bid": 7.7,
+              "ask": 8.0,
+              "oi": 2,
+              "iv": 4.2891,
+              "ivPercentile": 100
+            },
+            {
+              "strike": 15.0,
+              "bid": 10.3,
+              "ask": 11.0,
+              "oi": 0,
+              "iv": 4.3711,
+              "ivPercentile": 100
+            },
+            {
+              "strike": 17.0,
+              "bid": 12.3,
+              "ask": 13.0,
+              "oi": 0,
+              "iv": 4.6172,
+              "ivPercentile": 100
+            },
+            {
+              "strike": 20.0,
+              "bid": 15.3,
+              "ask": 16.0,
+              "oi": 0,
+              "iv": 4.918,
+              "ivPercentile": 100
+            },
+            {
+              "strike": 22.0,
+              "bid": 17.3,
+              "ask": 18.0,
+              "oi": 0,
+              "iv": 5.0898,
+              "ivPercentile": 100
+            },
+            {
+              "strike": 25.0,
+              "bid": 20.3,
+              "ask": 21.0,
+              "oi": 0,
+              "iv": 5.3125,
+              "ivPercentile": 100
+            },
+            {
+              "strike": 30.0,
+              "bid": 25.3,
+              "ask": 26.0,
+              "oi": 0,
+              "iv": 5.6211,
+              "ivPercentile": 100
+            }
+          ]
+        },
+        {
+          "expiry": "2027-02-19",
+          "calls": [
+            {
+              "strike": 1.0,
+              "bid": 4.0,
+              "ask": 4.6,
+              "oi": 21,
+              "iv": 2.6563,
+              "ivPercentile": 100
+            },
+            {
+              "strike": 2.0,
+              "bid": 2.9,
+              "ask": 3.7,
+              "oi": 8,
+              "iv": 1.5938,
+              "ivPercentile": 100
+            },
+            {
+              "strike": 3.0,
+              "bid": 1.95,
+              "ask": 2.65,
+              "oi": 11,
+              "iv": 0.9922,
+              "ivPercentile": 92
+            },
+            {
+              "strike": 4.0,
+              "bid": 1.15,
+              "ask": 1.55,
+              "oi": 336,
+              "iv": 0.6836,
+              "ivPercentile": 83
+            },
+            {
+              "strike": 5.0,
+              "bid": 0.45,
+              "ask": 0.8,
+              "oi": 172,
+              "iv": 0.5996,
+              "ivPercentile": 77
+            },
+            {
+              "strike": 6.0,
+              "bid": 0.05,
+              "ask": 0.3,
+              "oi": 142,
+              "iv": 0.5059,
+              "ivPercentile": 41
+            }
+          ],
+          "puts": [
+            {
+              "strike": 5.0,
+              "bid": 0.3,
+              "ask": 0.35,
+              "oi": 127,
+              "iv": 0.5254,
+              "ivPercentile": 52
+            },
+            {
+              "strike": 6.0,
+              "bid": 0.7,
+              "ask": 1.05,
+              "oi": 733,
+              "iv": 0.6563,
+              "ivPercentile": 81
+            },
+            {
+              "strike": 7.0,
+              "bid": 1.55,
+              "ask": 2.1,
+              "oi": 3,
+              "iv": 0.5586,
+              "ivPercentile": 62
+            },
+            {
+              "strike": 8.0,
+              "bid": 3.3,
+              "ask": 4.0,
+              "oi": 0,
+              "iv": 1.9141,
+              "ivPercentile": 100
+            },
+            {
+              "strike": 12.0,
+              "bid": 6.4,
+              "ask": 7.0,
+              "oi": 2,
+              "iv": 1.6055,
+              "ivPercentile": 100
+            }
+          ]
+        },
+        {
+          "expiry": "2028-01-21",
+          "calls": [
+            {
+              "strike": 1.0,
+              "bid": 3.8,
+              "ask": 4.8,
+              "oi": 155,
+              "iv": 1.0313,
+              "ivPercentile": 92
+            },
+            {
+              "strike": 2.0,
+              "bid": 3.0,
+              "ask": 3.8,
+              "oi": 342,
+              "iv": 0.8047,
+              "ivPercentile": 85
+            },
+            {
+              "strike": 3.0,
+              "bid": 2.35,
+              "ask": 2.95,
+              "oi": 169,
+              "iv": 0.7461,
+              "ivPercentile": 85
+            },
+            {
+              "strike": 4.0,
+              "bid": 1.65,
+              "ask": 2.4,
+              "oi": 1184,
+              "iv": 0.7031,
+              "ivPercentile": 83
+            },
+            {
+              "strike": 5.0,
+              "bid": 1.4,
+              "ask": 1.65,
+              "oi": 7870,
+              "iv": 0.6719,
+              "ivPercentile": 83
+            },
+            {
+              "strike": 7.0,
+              "bid": 0.55,
+              "ask": 1.2,
+              "oi": 1405,
+              "iv": 0.647,
+              "ivPercentile": 81
+            },
+            {
+              "strike": 10.0,
+              "bid": 0.1,
+              "ask": 0.75,
+              "oi": 2678,
+              "iv": 0.6475,
+              "ivPercentile": 81
+            },
+            {
+              "strike": 12.0,
+              "bid": 0.05,
+              "ask": 0.55,
+              "oi": 9284,
+              "iv": 0.666,
+              "ivPercentile": 82
+            }
+          ],
+          "puts": [
+            {
+              "strike": 3.0,
+              "bid": 0.05,
+              "ask": 0.5,
+              "oi": 5693,
+              "iv": 0.6289,
+              "ivPercentile": 81
+            },
+            {
+              "strike": 4.0,
+              "bid": 0.5,
+              "ask": 0.75,
+              "oi": 13412,
+              "iv": 0.6074,
+              "ivPercentile": 78
+            },
+            {
+              "strike": 5.0,
+              "bid": 0.8,
+              "ask": 1.4,
+              "oi": 7327,
+              "iv": 0.5811,
+              "ivPercentile": 72
+            },
+            {
+              "strike": 7.0,
+              "bid": 2.0,
+              "ask": 2.6,
+              "oi": 105,
+              "iv": 0.6309,
+              "ivPercentile": 81
+            },
+            {
+              "strike": 10.0,
+              "bid": 3.5,
+              "ask": 7.8,
+              "oi": 0,
+              "iv": 0.8828,
+              "ivPercentile": 88
+            },
+            {
+              "strike": 12.0,
+              "bid": 5.5,
+              "ask": 10.2,
+              "oi": 0,
+              "iv": 1.0781,
+              "ivPercentile": 94
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "ticker": "QUAD",
+      "company": "Quad Graphics, Inc Class A Common Stock",
+      "price": 6.79,
+      "hv20": 0.4961,
+      "hv60": 0.5609,
+      "earningsDate": "2027-02-16",
+      "expirations": [
+        {
+          "expiry": "2027-01-15",
+          "calls": [
+            {
+              "strike": 2.5,
+              "bid": 3.2,
+              "ask": 5.3,
+              "oi": 1,
+              "iv": 6.5469,
+              "ivPercentile": 100
+            },
+            {
+              "strike": 5.0,
+              "bid": 1.5,
+              "ask": 2.8,
+              "oi": 4,
+              "iv": 1.6719,
+              "ivPercentile": 100
+            },
+            {
+              "strike": 7.5,
+              "bid": 0.05,
+              "ask": 0.15,
+              "oi": 73,
+              "iv": 0.5508,
+              "ivPercentile": 81
+            }
+          ],
+          "puts": [
+            {
+              "strike": 7.5,
+              "bid": 0.7,
+              "ask": 1.05,
+              "oi": 30,
+              "iv": 0.5781,
               "ivPercentile": 84
+            },
+            {
+              "strike": 10.0,
+              "bid": 2.1,
+              "ask": 3.3,
+              "oi": 2,
+              "iv": 1.0781,
+              "ivPercentile": 100
+            }
+          ]
+        },
+        {
+          "expiry": "2027-04-16",
+          "calls": [
+            {
+              "strike": 2.5,
+              "bid": 3.7,
+              "ask": 5.6,
+              "oi": 1,
+              "iv": 1.8594,
+              "ivPercentile": 100
+            },
+            {
+              "strike": 5.0,
+              "bid": 0.7,
+              "ask": 3.2,
+              "oi": 33,
+              "iv": 0.5586,
+              "ivPercentile": 83
+            },
+            {
+              "strike": 7.5,
+              "bid": 0.05,
+              "ask": 1.0,
+              "oi": 13,
+              "iv": 0.5195,
+              "ivPercentile": 78
+            }
+          ],
+          "puts": [
+            {
+              "strike": 7.5,
+              "bid": 0.8,
+              "ask": 1.55,
+              "oi": 1,
+              "iv": 0.7285,
+              "ivPercentile": 86
+            },
+            {
+              "strike": 10.0,
+              "bid": 2.6,
+              "ask": 3.8,
+              "oi": 1,
+              "iv": 0.9473,
+              "ivPercentile": 100
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "ticker": "RNA",
+      "company": "Atrium Therapeutics, Inc. - Common Stock",
+      "price": 7.04,
+      "hv20": 0.7799,
+      "hv60": 0.6362,
+      "earningsDate": "2027-03-23",
+      "expirations": [
+        {
+          "expiry": "2027-01-15",
+          "calls": [],
+          "puts": [
+            {
+              "strike": 50.0,
+              "bid": 0.1,
+              "ask": 5.0,
+              "oi": 5,
+              "iv": 0.0,
+              "ivPercentile": 0
             }
           ]
         }
@@ -1722,44 +3898,36 @@
     {
       "ticker": "VTRS",
       "company": "Viatris Inc. - Common Stock",
-      "price": 19.86,
-      "hv20": 0.3157,
-      "hv60": 0.2977,
+      "price": 19.59,
+      "hv20": 0.3165,
+      "hv60": 0.2982,
       "earningsDate": "2027-02-25",
       "expirations": [
         {
           "expiry": "2027-01-15",
           "calls": [
             {
-              "strike": 3.0,
-              "bid": 16.0,
-              "ask": 17.3,
-              "oi": 0,
-              "iv": 5.5547,
-              "ivPercentile": 100
-            },
-            {
               "strike": 5.0,
-              "bid": 14.0,
+              "bid": 13.9,
               "ask": 15.4,
               "oi": 57,
-              "iv": 4.2578,
+              "iv": 2.6406,
               "ivPercentile": 100
             },
             {
               "strike": 8.0,
-              "bid": 11.1,
+              "bid": 11.0,
               "ask": 12.4,
               "oi": 146,
-              "iv": 2.9102,
+              "iv": 1.9844,
               "ivPercentile": 100
             },
             {
               "strike": 10.0,
-              "bid": 9.1,
+              "bid": 9.0,
               "ask": 10.4,
               "oi": 1033,
-              "iv": 2.2969,
+              "iv": 1.5391,
               "ivPercentile": 100
             },
             {
@@ -1767,129 +3935,137 @@
               "bid": 8.3,
               "ask": 10.6,
               "oi": 0,
-              "iv": 2.0977,
+              "iv": 2.3926,
               "ivPercentile": 100
             },
             {
               "strike": 12.0,
-              "bid": 7.1,
+              "bid": 7.0,
               "ask": 8.1,
               "oi": 702,
-              "iv": 1.4297,
+              "iv": 1.7578,
+              "ivPercentile": 100
+            },
+            {
+              "strike": 13.0,
+              "bid": 6.0,
+              "ask": 7.4,
+              "oi": 0,
+              "iv": 1.0117,
               "ivPercentile": 100
             },
             {
               "strike": 14.0,
-              "bid": 5.1,
+              "bid": 5.0,
               "ask": 6.4,
               "oi": 43,
-              "iv": 1.377,
+              "iv": 0.8594,
               "ivPercentile": 100
             },
             {
               "strike": 15.0,
-              "bid": 4.6,
-              "ask": 4.9,
+              "bid": 4.2,
+              "ask": 5.0,
               "oi": 5277,
-              "iv": 0.625,
+              "iv": 1.0488,
               "ivPercentile": 100
             },
             {
               "strike": 16.0,
-              "bid": 3.2,
-              "ask": 4.3,
+              "bid": 3.0,
+              "ask": 4.0,
               "oi": 235,
-              "iv": 0.9189,
+              "iv": 0.8691,
               "ivPercentile": 100
             },
             {
               "strike": 17.0,
-              "bid": 2.4,
+              "bid": 2.55,
               "ask": 3.1,
               "oi": 2998,
-              "iv": 0.5957,
+              "iv": 0.5586,
               "ivPercentile": 100
             },
             {
               "strike": 18.0,
-              "bid": 1.65,
-              "ask": 2.2,
+              "bid": 1.5,
+              "ask": 2.0,
               "oi": 1332,
-              "iv": 0.5088,
+              "iv": 0.5166,
               "ivPercentile": 100
             },
             {
               "strike": 19.0,
               "bid": 0.9,
-              "ask": 1.2,
+              "ask": 1.05,
               "oi": 3301,
-              "iv": 0.3379,
-              "ivPercentile": 73
+              "iv": 0.3555,
+              "ivPercentile": 79
             },
             {
               "strike": 20.0,
-              "bid": 0.45,
-              "ask": 0.55,
+              "bid": 0.4,
+              "ask": 0.6,
               "oi": 5254,
-              "iv": 0.294,
-              "ivPercentile": 51
+              "iv": 0.3818,
+              "ivPercentile": 88
             },
             {
               "strike": 21.0,
-              "bid": 0.15,
+              "bid": 0.1,
               "ask": 0.2,
               "oi": 988,
-              "iv": 0.2813,
-              "ivPercentile": 37
+              "iv": 0.3242,
+              "ivPercentile": 69
             },
             {
               "strike": 22.0,
               "bid": 0.05,
               "ask": 0.1,
               "oi": 928,
-              "iv": 0.3213,
-              "ivPercentile": 67
+              "iv": 0.3574,
+              "ivPercentile": 79
             }
           ],
           "puts": [
             {
               "strike": 17.0,
               "bid": 0.05,
-              "ask": 0.15,
+              "ask": 0.1,
               "oi": 846,
-              "iv": 0.5,
-              "ivPercentile": 100
+              "iv": 0.4277,
+              "ivPercentile": 96
             },
             {
               "strike": 18.0,
               "bid": 0.1,
-              "ask": 0.2,
+              "ask": 0.25,
               "oi": 643,
-              "iv": 0.4023,
-              "ivPercentile": 91
+              "iv": 0.4121,
+              "ivPercentile": 94
             },
             {
               "strike": 19.0,
               "bid": 0.25,
-              "ask": 0.4,
+              "ask": 0.35,
               "oi": 2376,
-              "iv": 0.3613,
-              "ivPercentile": 79
+              "iv": 0.2979,
+              "ivPercentile": 53
             },
             {
               "strike": 20.0,
-              "bid": 0.5,
+              "bid": 0.45,
               "ask": 1.1,
               "oi": 210,
-              "iv": 0.4815,
-              "ivPercentile": 100
+              "iv": 0.4258,
+              "ivPercentile": 96
             },
             {
               "strike": 21.0,
               "bid": 1.1,
-              "ask": 1.8,
+              "ask": 1.95,
               "oi": 45,
-              "iv": 0.5205,
+              "iv": 0.5225,
               "ivPercentile": 100
             },
             {
@@ -1897,7 +4073,7 @@
               "bid": 12.8,
               "ask": 14.1,
               "oi": 0,
-              "iv": 6.1797,
+              "iv": 6.2656,
               "ivPercentile": 100
             }
           ]
@@ -1907,50 +4083,50 @@
           "calls": [
             {
               "strike": 17.0,
-              "bid": 2.55,
-              "ask": 3.5,
+              "bid": 2.45,
+              "ask": 3.4,
               "oi": 2,
-              "iv": 0.5732,
+              "iv": 0.6172,
               "ivPercentile": 100
             },
             {
               "strike": 19.0,
-              "bid": 1.2,
-              "ask": 1.55,
+              "bid": 1.15,
+              "ask": 1.65,
               "oi": 0,
-              "iv": 0.3399,
-              "ivPercentile": 74
+              "iv": 0.4277,
+              "ivPercentile": 96
             },
             {
               "strike": 20.0,
-              "bid": 0.75,
+              "bid": 0.55,
               "ask": 1.0,
               "oi": 0,
-              "iv": 0.3311,
-              "ivPercentile": 71
+              "iv": 0.3731,
+              "ivPercentile": 86
             },
             {
               "strike": 22.0,
               "bid": 0.05,
-              "ask": 0.45,
+              "ask": 0.4,
               "oi": 1,
-              "iv": 0.3643,
-              "ivPercentile": 81
+              "iv": 0.3731,
+              "ivPercentile": 86
             },
             {
               "strike": 23.0,
               "bid": 0.05,
-              "ask": 0.3,
+              "ask": 0.2,
               "oi": 3,
-              "iv": 0.3784,
-              "ivPercentile": 88
+              "iv": 0.3535,
+              "ivPercentile": 78
             },
             {
               "strike": 24.0,
               "bid": 0.05,
-              "ask": 0.25,
+              "ask": 0.2,
               "oi": 0,
-              "iv": 0.418,
+              "iv": 0.4141,
               "ivPercentile": 94
             }
           ],
@@ -1961,18 +4137,18 @@
           "calls": [
             {
               "strike": 3.0,
-              "bid": 16.1,
+              "bid": 16.0,
               "ask": 17.4,
               "oi": 242,
-              "iv": 1.5137,
+              "iv": 1.0117,
               "ivPercentile": 100
             },
             {
               "strike": 5.0,
-              "bid": 14.1,
+              "bid": 14.0,
               "ask": 15.4,
               "oi": 16,
-              "iv": 1.0928,
+              "iv": 0.7383,
               "ivPercentile": 100
             },
             {
@@ -1980,47 +4156,47 @@
               "bid": 9.4,
               "ask": 10.7,
               "oi": 154,
-              "iv": 0.6816,
+              "iv": 0.5488,
               "ivPercentile": 100
             },
             {
               "strike": 12.0,
               "bid": 7.5,
-              "ask": 8.9,
+              "ask": 8.8,
               "oi": 1546,
-              "iv": 0.5859,
+              "iv": 0.6128,
               "ivPercentile": 100
             },
             {
               "strike": 15.0,
-              "bid": 5.3,
+              "bid": 5.4,
               "ask": 6.3,
               "oi": 810,
-              "iv": 0.4678,
-              "ivPercentile": 99
+              "iv": 0.5012,
+              "ivPercentile": 100
             },
             {
               "strike": 17.0,
-              "bid": 4.2,
-              "ask": 4.7,
+              "bid": 4.0,
+              "ask": 4.9,
               "oi": 894,
-              "iv": 0.4048,
-              "ivPercentile": 92
+              "iv": 0.459,
+              "ivPercentile": 99
             },
             {
               "strike": 20.0,
-              "bid": 2.3,
-              "ask": 3.2,
+              "bid": 2.6,
+              "ask": 3.1,
               "oi": 2229,
-              "iv": 0.3984,
-              "ivPercentile": 89
+              "iv": 0.4041,
+              "ivPercentile": 92
             },
             {
               "strike": 25.0,
-              "bid": 0.7,
-              "ask": 1.6,
+              "bid": 0.65,
+              "ask": 1.5,
               "oi": 503,
-              "iv": 0.3911,
+              "iv": 0.3901,
               "ivPercentile": 88
             },
             {
@@ -2028,57 +4204,57 @@
               "bid": 0.2,
               "ask": 0.85,
               "oi": 787,
-              "iv": 0.3999,
-              "ivPercentile": 90
+              "iv": 0.4092,
+              "ivPercentile": 94
             }
           ],
           "puts": [
             {
               "strike": 10.0,
-              "bid": 0.1,
-              "ask": 0.4,
+              "bid": 0.05,
+              "ask": 0.45,
               "oi": 84,
-              "iv": 0.5332,
+              "iv": 0.5459,
               "ivPercentile": 100
             },
             {
               "strike": 12.0,
-              "bid": 0.25,
-              "ask": 0.55,
+              "bid": 0.2,
+              "ask": 0.6,
               "oi": 656,
-              "iv": 0.4595,
+              "iv": 0.4668,
               "ivPercentile": 99
             },
             {
               "strike": 15.0,
-              "bid": 0.55,
-              "ask": 1.05,
+              "bid": 0.5,
+              "ask": 1.2,
               "oi": 523,
-              "iv": 0.397,
-              "ivPercentile": 89
+              "iv": 0.4153,
+              "ivPercentile": 94
             },
             {
               "strike": 17.0,
-              "bid": 1.0,
-              "ask": 1.8,
+              "bid": 1.1,
+              "ask": 1.65,
               "oi": 299,
-              "iv": 0.3962,
-              "ivPercentile": 88
+              "iv": 0.365,
+              "ivPercentile": 81
             },
             {
               "strike": 20.0,
-              "bid": 2.15,
-              "ask": 3.1,
+              "bid": 2.3,
+              "ask": 2.9,
               "oi": 437,
-              "iv": 0.3667,
-              "ivPercentile": 82
+              "iv": 0.3289,
+              "ivPercentile": 71
             },
             {
               "strike": 25.0,
               "bid": 7.3,
               "ask": 10.2,
               "oi": 5,
-              "iv": 0.6372,
+              "iv": 0.6223,
               "ivPercentile": 100
             }
           ]
@@ -2088,9 +4264,9 @@
     {
       "ticker": "WTTR",
       "company": "Select Water Solutions, Inc. Class A common stock",
-      "price": 15.81,
-      "hv20": 0.545,
-      "hv60": 0.5683,
+      "price": 15.65,
+      "hv20": 0.5465,
+      "hv60": 0.5682,
       "earningsDate": "2027-02-16",
       "expirations": [
         {
@@ -2101,15 +4277,15 @@
               "bid": 12.1,
               "ask": 14.9,
               "oi": 0,
-              "iv": 4.5625,
+              "iv": 5.4453,
               "ivPercentile": 100
             },
             {
               "strike": 10.0,
-              "bid": 5.3,
-              "ask": 6.8,
+              "bid": 5.1,
+              "ask": 7.2,
               "oi": 20,
-              "iv": 1.3887,
+              "iv": 1.7637,
               "ivPercentile": 100
             },
             {
@@ -2117,49 +4293,41 @@
               "bid": 7.3,
               "ask": 10.3,
               "oi": 0,
-              "iv": 5.0342,
+              "iv": 5.2461,
               "ivPercentile": 100
             },
             {
               "strike": 15.0,
-              "bid": 1.05,
-              "ask": 1.8,
+              "bid": 0.65,
+              "ask": 2.0,
               "oi": 9,
-              "iv": 0.5898,
-              "ivPercentile": 75
+              "iv": 0.6035,
+              "ivPercentile": 77
             },
             {
               "strike": 17.5,
-              "bid": 0.25,
+              "bid": 0.15,
               "ask": 0.3,
               "oi": 1349,
-              "iv": 0.5117,
-              "ivPercentile": 69
+              "iv": 0.5508,
+              "ivPercentile": 73
             }
           ],
           "puts": [
             {
-              "strike": 15.0,
-              "bid": 0.1,
-              "ask": 0.85,
-              "oi": 16,
-              "iv": 0.7402,
-              "ivPercentile": 92
-            },
-            {
               "strike": 17.5,
               "bid": 1.45,
-              "ask": 2.2,
+              "ask": 2.9,
               "oi": 11,
-              "iv": 0.6582,
-              "ivPercentile": 80
+              "iv": 0.5703,
+              "ivPercentile": 74
             },
             {
               "strike": 20.0,
               "bid": 3.5,
               "ask": 4.7,
               "oi": 7,
-              "iv": 1.0156,
+              "iv": 0.9277,
               "ivPercentile": 100
             },
             {
@@ -2175,7 +4343,7 @@
               "bid": 7.6,
               "ask": 10.1,
               "oi": 1,
-              "iv": 1.8438,
+              "iv": 1.7832,
               "ivPercentile": 100
             }
           ]
@@ -2185,11 +4353,11 @@
           "calls": [
             {
               "strike": 17.5,
-              "bid": 0.5,
-              "ask": 1.25,
+              "bid": 0.3,
+              "ask": 0.95,
               "oi": 7,
-              "iv": 0.583,
-              "ivPercentile": 75
+              "iv": 0.5059,
+              "ivPercentile": 69
             }
           ],
           "puts": []
@@ -2211,7 +4379,7 @@
         "strike": 12.0,
         "expiry": "2027-01-15",
         "entry": 0.56,
-        "lastMark": 0.415,
+        "lastMark": 0.435,
         "contracts": 1,
         "remainingContracts": 1,
         "status": "open",
@@ -2227,8 +4395,8 @@
         "confidence": "High",
         "side": "put",
         "stockAtEntry": 12.82,
-        "lastStock": 12.25,
-        "lastStockAt": "2026-12-21T10:25:19.739015-05:00",
+        "lastStock": 12.15,
+        "lastStockAt": "2026-12-21T22:15:08.473377-05:00",
         "lastChecked": "2026-12-21",
         "markHistory": [
           {
@@ -2410,6 +4578,11 @@
             "at": "2026-12-21T10:25:19.739015-05:00",
             "mark": 0.415,
             "stock": 12.25
+          },
+          {
+            "at": "2026-12-21T22:15:08.473377-05:00",
+            "mark": 0.435,
+            "stock": 12.15
           }
         ],
         "probableNews": false
@@ -2422,7 +4595,7 @@
         "strike": 17.0,
         "expiry": "2027-03-19",
         "entry": 0.475,
-        "lastMark": 0.31,
+        "lastMark": 0.44,
         "contracts": 1,
         "remainingContracts": 1,
         "status": "open",
@@ -2438,8 +4611,8 @@
         "confidence": "High",
         "side": "put",
         "stockAtEntry": 20.8,
-        "lastStock": 20.81,
-        "lastStockAt": "2026-12-21T10:25:19.739015-05:00",
+        "lastStock": 20.32,
+        "lastStockAt": "2026-12-21T22:15:08.473377-05:00",
         "lastChecked": "2026-12-21",
         "markHistory": [
           {
@@ -2486,6 +4659,11 @@
             "at": "2026-12-21T10:25:19.739015-05:00",
             "mark": 0.31,
             "stock": 20.81
+          },
+          {
+            "at": "2026-12-21T22:15:08.473377-05:00",
+            "mark": 0.44,
+            "stock": 20.32
           }
         ],
         "probableNews": false
@@ -2514,8 +4692,8 @@
         "confidence": "Low",
         "side": "call",
         "stockAtEntry": 13.06,
-        "lastStock": 13.27,
-        "lastStockAt": "2026-12-21T10:25:19.739015-05:00",
+        "lastStock": 13.3,
+        "lastStockAt": "2026-12-21T22:15:08.473377-05:00",
         "lastChecked": "2026-12-21",
         "markHistory": [
           {
@@ -2532,6 +4710,11 @@
             "at": "2026-12-21T10:25:19.739015-05:00",
             "mark": 0.25,
             "stock": 13.27
+          },
+          {
+            "at": "2026-12-21T22:15:08.473377-05:00",
+            "mark": 0.25,
+            "stock": 13.3
           }
         ],
         "probableNews": true
@@ -2544,7 +4727,7 @@
         "strike": 12.0,
         "expiry": "2027-01-15",
         "entry": 0.7,
-        "lastMark": 0.9,
+        "lastMark": 0.8,
         "contracts": 1,
         "remainingContracts": 1,
         "status": "open",
@@ -2560,8 +4743,8 @@
         "confidence": "High",
         "side": "call",
         "stockAtEntry": 10.87,
-        "lastStock": 11.33,
-        "lastStockAt": "2026-12-21T10:25:19.739015-05:00",
+        "lastStock": 11.14,
+        "lastStockAt": "2026-12-21T22:15:08.473377-05:00",
         "lastChecked": "2026-12-21",
         "markHistory": [
           {
@@ -2573,6 +4756,11 @@
             "at": "2026-12-21T10:25:19.739015-05:00",
             "mark": 0.9,
             "stock": 11.33
+          },
+          {
+            "at": "2026-12-21T22:15:08.473377-05:00",
+            "mark": 0.8,
+            "stock": 11.14
           }
         ],
         "probableNews": false
@@ -2585,7 +4773,7 @@
         "strike": 5.5,
         "expiry": "2027-01-15",
         "entry": 0.625,
-        "lastMark": 0.65,
+        "lastMark": 0.625,
         "contracts": 1,
         "remainingContracts": 1,
         "status": "open",
@@ -2601,8 +4789,8 @@
         "confidence": "Medium",
         "side": "call",
         "stockAtEntry": 6.09,
-        "lastStock": 5.915,
-        "lastStockAt": "2026-12-21T10:25:19.739015-05:00",
+        "lastStock": 5.93,
+        "lastStockAt": "2026-12-21T22:15:08.473377-05:00",
         "lastChecked": "2026-12-21",
         "markHistory": [
           {
@@ -2614,6 +4802,11 @@
             "at": "2026-12-21T10:25:19.739015-05:00",
             "mark": 0.65,
             "stock": 5.915
+          },
+          {
+            "at": "2026-12-21T22:15:08.473377-05:00",
+            "mark": 0.625,
+            "stock": 5.93
           }
         ],
         "probableNews": false
