@@ -911,7 +911,7 @@
       "halfClosed": false,
       "remainingContracts": 1,
       "status": "open",
-      "lastMark": 0.43,
+      "lastMark": 0.31,
       "stockAtEntry": 12.82,
       "markHistory": [
         {
@@ -1108,6 +1108,11 @@
           "at": "2026-12-23T10:25:20.063731-05:00",
           "mark": 0.43,
           "stock": 12.06
+        },
+        {
+          "at": "2026-12-24T10:25:17.227043-05:00",
+          "mark": 0.31,
+          "stock": 12.42
         }
       ],
       "realizedPnl": 0,
@@ -1133,9 +1138,9 @@
       "outcome": "",
       "closedAt": "",
       "checkNote": "",
-      "lastChecked": "2026-12-23",
-      "lastStock": 12.06,
-      "lastStockAt": "2026-12-23T10:25:20.063731-05:00"
+      "lastChecked": "2026-12-24",
+      "lastStock": 12.42,
+      "lastStockAt": "2026-12-24T10:25:17.227043-05:00"
     },
     {
       "id": "AG-put-11.5-2026-12-04",
@@ -2090,9 +2095,9 @@
       "entry": 0.475,
       "contracts": 1,
       "halfClosed": false,
-      "remainingContracts": 1,
-      "status": "open",
-      "lastMark": 0.42,
+      "remainingContracts": 0,
+      "status": "closed",
+      "lastMark": 0.21,
       "stockAtEntry": 20.8,
       "markHistory": [
         {
@@ -2154,9 +2159,14 @@
           "at": "2026-12-23T10:25:20.063731-05:00",
           "mark": 0.42,
           "stock": 20.835
+        },
+        {
+          "at": "2026-12-24T10:25:17.227043-05:00",
+          "mark": 0.21,
+          "stock": 21.76
         }
       ],
-      "realizedPnl": 0,
+      "realizedPnl": -26.5,
       "agentVotes": {
         "news": "yes",
         "policy": "pass",
@@ -2177,12 +2187,12 @@
       "confidence": "High",
       "probableNews": false,
       "notes": [],
-      "outcome": "",
-      "closedAt": "",
+      "outcome": "stop",
+      "closedAt": "2026-12-24",
       "checkNote": "",
-      "lastChecked": "2026-12-23",
-      "lastStock": 20.835,
-      "lastStockAt": "2026-12-23T10:25:20.063731-05:00"
+      "lastChecked": "2026-12-24",
+      "lastStock": 21.76,
+      "lastStockAt": "2026-12-24T10:25:17.227043-05:00"
     },
     {
       "id": "JBS-call-14-2027-01-15",
@@ -2199,7 +2209,7 @@
       "halfClosed": false,
       "remainingContracts": 2,
       "status": "open",
-      "lastMark": 0.45,
+      "lastMark": 0.425,
       "stockAtEntry": 13.06,
       "markHistory": [
         {
@@ -2231,6 +2241,11 @@
           "at": "2026-12-23T10:25:20.063731-05:00",
           "mark": 0.45,
           "stock": 13.725
+        },
+        {
+          "at": "2026-12-24T10:25:17.227043-05:00",
+          "mark": 0.425,
+          "stock": 13.905
         }
       ],
       "realizedPnl": 0,
@@ -2258,9 +2273,9 @@
       "outcome": "",
       "closedAt": "",
       "checkNote": "",
-      "lastChecked": "2026-12-23",
-      "lastStock": 13.725,
-      "lastStockAt": "2026-12-23T10:25:20.063731-05:00"
+      "lastChecked": "2026-12-24",
+      "lastStock": 13.905,
+      "lastStockAt": "2026-12-24T10:25:17.227043-05:00"
     },
     {
       "id": "CMPS-call-12-2027-01-15",
@@ -2277,7 +2292,7 @@
       "halfClosed": false,
       "remainingContracts": 1,
       "status": "open",
-      "lastMark": 0.525,
+      "lastMark": 0.85,
       "stockAtEntry": 10.87,
       "markHistory": [
         {
@@ -2304,6 +2319,11 @@
           "at": "2026-12-23T10:25:20.063731-05:00",
           "mark": 0.525,
           "stock": 11.025
+        },
+        {
+          "at": "2026-12-24T10:25:17.227043-05:00",
+          "mark": 0.85,
+          "stock": 11.885
         }
       ],
       "realizedPnl": 0,
@@ -2331,9 +2351,9 @@
       "outcome": "",
       "closedAt": "",
       "checkNote": "",
-      "lastChecked": "2026-12-23",
-      "lastStock": 11.025,
-      "lastStockAt": "2026-12-23T10:25:20.063731-05:00"
+      "lastChecked": "2026-12-24",
+      "lastStock": 11.885,
+      "lastStockAt": "2026-12-24T10:25:17.227043-05:00"
     },
     {
       "id": "EVLV-call-5.5-2027-01-15",
@@ -2350,7 +2370,7 @@
       "halfClosed": false,
       "remainingContracts": 1,
       "status": "open",
-      "lastMark": 0.65,
+      "lastMark": 0.425,
       "stockAtEntry": 6.09,
       "markHistory": [
         {
@@ -2377,6 +2397,11 @@
           "at": "2026-12-23T10:25:20.063731-05:00",
           "mark": 0.65,
           "stock": 6.1
+        },
+        {
+          "at": "2026-12-24T10:25:17.227043-05:00",
+          "mark": 0.425,
+          "stock": 5.781
         }
       ],
       "realizedPnl": 0,
@@ -2402,16 +2427,67 @@
       "outcome": "",
       "closedAt": "",
       "checkNote": "",
-      "lastChecked": "2026-12-23",
-      "lastStock": 6.1,
-      "lastStockAt": "2026-12-23T10:25:20.063731-05:00"
+      "lastChecked": "2026-12-24",
+      "lastStock": 5.781,
+      "lastStockAt": "2026-12-24T10:25:17.227043-05:00"
+    },
+    {
+      "id": "VTRS-call-20-2027-01-15",
+      "openedAt": "2026-12-24T10:25:17.227043-05:00",
+      "ticker": "VTRS",
+      "company": "Viatris Inc. -",
+      "action": "BUY CALL",
+      "contractSymbol": "VTRS270115C00020000",
+      "expiry": "2027-01-15",
+      "strike": 20.0,
+      "side": "call",
+      "entry": 0.35,
+      "contracts": 2,
+      "halfClosed": false,
+      "remainingContracts": 2,
+      "status": "open",
+      "lastMark": 0.35,
+      "stockAtEntry": 19.55,
+      "markHistory": [
+        {
+          "at": "2026-12-24T10:25:17.227043-05:00",
+          "mark": 0.35,
+          "stock": 19.55
+        }
+      ],
+      "realizedPnl": 0,
+      "agentVotes": {
+        "news": "yes",
+        "policy": "yes",
+        "sentiment": "yes",
+        "chart": "pass",
+        "options": "yes",
+        "risk": "yes",
+        "devil": "yes",
+        "head": "yes"
+      },
+      "tags": [
+        "cheap",
+        "squeeze",
+        "policy"
+      ],
+      "lastExitDate": "2027-01-13",
+      "reason": "Viatris Inc. - is about $19.55. Viatris wins FDA approval for KLADGLO, a twice-daily meloxicam tablet for acute pain - Mugglehead Investmen.... The daily chart is mixed. The January 15, 2027 $20 call is about $0.35.",
+      "newsUrl": "https://news.google.com/rss/articles/CBMifkFVX3lxTE8tY3RQTGNlRWg1LVI0VVV0cTVBUkllQXV3T3NJYXNvMF9ncWV0MzlLQ2twU0hKTlQtcVV5X1A5NkxmQklxbGt6azR2bXR0OFdBcnNyeTBuM0JNY2h1Z05iM25UTWJLeF9EcDZnMXl6aWd4dmxZaFctTTc4YWN1UQ?oc=5",
+      "confidence": "High",
+      "probableNews": false,
+      "notes": [],
+      "outcome": "",
+      "closedAt": "",
+      "checkNote": "",
+      "lastChecked": "2026-12-24"
     }
   ],
   "agentStats": {
     "news": {
       "wins": 9,
-      "losses": 7,
-      "weight": 1.031
+      "losses": 8,
+      "weight": 1.015
     },
     "policy": {
       "wins": 1,
@@ -2420,23 +2496,23 @@
     },
     "sentiment": {
       "wins": 8,
-      "losses": 8,
-      "weight": 1.0
+      "losses": 9,
+      "weight": 0.985
     },
     "chart": {
       "wins": 4,
-      "losses": 5,
-      "weight": 0.972
+      "losses": 6,
+      "weight": 0.95
     },
     "options": {
       "wins": 9,
-      "losses": 9,
-      "weight": 1.0
+      "losses": 10,
+      "weight": 0.987
     },
     "risk": {
       "wins": 8,
-      "losses": 8,
-      "weight": 1.0
+      "losses": 9,
+      "weight": 0.985
     },
     "devil": {
       "wins": 3,
@@ -2445,18 +2521,18 @@
     },
     "head": {
       "wins": 9,
-      "losses": 9,
-      "weight": 1.0
+      "losses": 10,
+      "weight": 0.987
     }
   },
   "setupStats": {
     "cheap": {
       "wins": 9,
-      "losses": 9
+      "losses": 10
     },
     "underpriced": {
       "wins": 4,
-      "losses": 4
+      "losses": 5
     },
     "policy": {
       "wins": 1,
