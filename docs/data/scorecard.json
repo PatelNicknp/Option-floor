@@ -911,7 +911,7 @@
       "halfClosed": false,
       "remainingContracts": 1,
       "status": "open",
-      "lastMark": 0.31,
+      "lastMark": 0.4,
       "stockAtEntry": 12.82,
       "markHistory": [
         {
@@ -1113,6 +1113,11 @@
           "at": "2026-12-24T10:25:17.227043-05:00",
           "mark": 0.31,
           "stock": 12.42
+        },
+        {
+          "at": "2026-12-28T10:25:19.005468-05:00",
+          "mark": 0.4,
+          "stock": 12.115
         }
       ],
       "realizedPnl": 0,
@@ -1138,9 +1143,9 @@
       "outcome": "",
       "closedAt": "",
       "checkNote": "",
-      "lastChecked": "2026-12-24",
-      "lastStock": 12.42,
-      "lastStockAt": "2026-12-24T10:25:17.227043-05:00"
+      "lastChecked": "2026-12-28",
+      "lastStock": 12.115,
+      "lastStockAt": "2026-12-28T10:25:19.005468-05:00"
     },
     {
       "id": "AG-put-11.5-2026-12-04",
@@ -2209,7 +2214,7 @@
       "halfClosed": false,
       "remainingContracts": 2,
       "status": "open",
-      "lastMark": 0.425,
+      "lastMark": 0.275,
       "stockAtEntry": 13.06,
       "markHistory": [
         {
@@ -2246,6 +2251,11 @@
           "at": "2026-12-24T10:25:17.227043-05:00",
           "mark": 0.425,
           "stock": 13.905
+        },
+        {
+          "at": "2026-12-28T10:25:19.005468-05:00",
+          "mark": 0.275,
+          "stock": 13.535
         }
       ],
       "realizedPnl": 0,
@@ -2273,9 +2283,9 @@
       "outcome": "",
       "closedAt": "",
       "checkNote": "",
-      "lastChecked": "2026-12-24",
-      "lastStock": 13.905,
-      "lastStockAt": "2026-12-24T10:25:17.227043-05:00"
+      "lastChecked": "2026-12-28",
+      "lastStock": 13.535,
+      "lastStockAt": "2026-12-28T10:25:19.005468-05:00"
     },
     {
       "id": "CMPS-call-12-2027-01-15",
@@ -2292,7 +2302,7 @@
       "halfClosed": false,
       "remainingContracts": 1,
       "status": "open",
-      "lastMark": 0.85,
+      "lastMark": 0.675,
       "stockAtEntry": 10.87,
       "markHistory": [
         {
@@ -2324,6 +2334,11 @@
           "at": "2026-12-24T10:25:17.227043-05:00",
           "mark": 0.85,
           "stock": 11.885
+        },
+        {
+          "at": "2026-12-28T10:25:19.005468-05:00",
+          "mark": 0.675,
+          "stock": 11.63
         }
       ],
       "realizedPnl": 0,
@@ -2351,9 +2366,9 @@
       "outcome": "",
       "closedAt": "",
       "checkNote": "",
-      "lastChecked": "2026-12-24",
-      "lastStock": 11.885,
-      "lastStockAt": "2026-12-24T10:25:17.227043-05:00"
+      "lastChecked": "2026-12-28",
+      "lastStock": 11.63,
+      "lastStockAt": "2026-12-28T10:25:19.005468-05:00"
     },
     {
       "id": "EVLV-call-5.5-2027-01-15",
@@ -2370,7 +2385,7 @@
       "halfClosed": false,
       "remainingContracts": 1,
       "status": "open",
-      "lastMark": 0.425,
+      "lastMark": 0.475,
       "stockAtEntry": 6.09,
       "markHistory": [
         {
@@ -2402,6 +2417,11 @@
           "at": "2026-12-24T10:25:17.227043-05:00",
           "mark": 0.425,
           "stock": 5.781
+        },
+        {
+          "at": "2026-12-28T10:25:19.005468-05:00",
+          "mark": 0.475,
+          "stock": 5.735
         }
       ],
       "realizedPnl": 0,
@@ -2427,9 +2447,9 @@
       "outcome": "",
       "closedAt": "",
       "checkNote": "",
-      "lastChecked": "2026-12-24",
-      "lastStock": 5.781,
-      "lastStockAt": "2026-12-24T10:25:17.227043-05:00"
+      "lastChecked": "2026-12-28",
+      "lastStock": 5.735,
+      "lastStockAt": "2026-12-28T10:25:19.005468-05:00"
     },
     {
       "id": "VTRS-call-20-2027-01-15",
@@ -2453,6 +2473,11 @@
           "at": "2026-12-24T10:25:17.227043-05:00",
           "mark": 0.35,
           "stock": 19.55
+        },
+        {
+          "at": "2026-12-28T10:25:19.005468-05:00",
+          "mark": 0.35,
+          "stock": 19.62
         }
       ],
       "realizedPnl": 0,
@@ -2480,7 +2505,9 @@
       "outcome": "",
       "closedAt": "",
       "checkNote": "",
-      "lastChecked": "2026-12-24"
+      "lastChecked": "2026-12-28",
+      "lastStock": 19.62,
+      "lastStockAt": "2026-12-28T10:25:19.005468-05:00"
     }
   ],
   "agentStats": {
@@ -2594,6 +2621,11 @@
     {
       "weekOf": "2026-12-18",
       "note": "In the last seven days the desk opened 4 paper idea(s) and finished 4. 3 finished ahead and 1 did not. Finished ideas are up $170. Devil's Advocate has the best paper record so far, right on 3 of 4 finished ideas it liked. Market mood: Market mood is unclear. The market is not a clear calm uptrend or a clear fearful tape. The desk would rather wait than force a side. Next week, keep each idea inside the small-bet band and skip headlines that are not clearly good or bad news.",
+      "paused": false
+    },
+    {
+      "weekOf": "2026-12-28",
+      "note": "In the last seven days the desk opened 1 paper idea(s) and finished 1. 0 finished ahead and 1 did not. Finished ideas are down $26. Devil's Advocate has the best paper record so far, right on 3 of 4 finished ideas it liked. Market mood: Calm uptrend. The S&P 500 is above its 10, 50, and 200 day averages and the VIX is under 18. The desk prefers calls. Next week, keep each idea inside the small-bet band and skip headlines that are not clearly good or bad news.",
       "paused": false
     }
   ]
