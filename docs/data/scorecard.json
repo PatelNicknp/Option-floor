@@ -911,7 +911,7 @@
       "halfClosed": false,
       "remainingContracts": 1,
       "status": "open",
-      "lastMark": 0.33,
+      "lastMark": 0.37,
       "stockAtEntry": 12.82,
       "markHistory": [
         {
@@ -1123,6 +1123,11 @@
           "at": "2026-12-28T18:40:20.811358-05:00",
           "mark": 0.33,
           "stock": 12.25
+        },
+        {
+          "at": "2026-12-29T10:25:20.488572-05:00",
+          "mark": 0.37,
+          "stock": 12.08
         }
       ],
       "realizedPnl": 0,
@@ -1148,9 +1153,9 @@
       "outcome": "",
       "closedAt": "",
       "checkNote": "",
-      "lastChecked": "2026-12-28",
-      "lastStock": 12.25,
-      "lastStockAt": "2026-12-28T18:40:20.811358-05:00"
+      "lastChecked": "2026-12-29",
+      "lastStock": 12.08,
+      "lastStockAt": "2026-12-29T10:25:20.488572-05:00"
     },
     {
       "id": "AG-put-11.5-2026-12-04",
@@ -2266,6 +2271,11 @@
           "at": "2026-12-28T18:40:20.811358-05:00",
           "mark": 0.3,
           "stock": 13.58
+        },
+        {
+          "at": "2026-12-29T10:25:20.488572-05:00",
+          "mark": 0.3,
+          "stock": 13.655
         }
       ],
       "realizedPnl": 0,
@@ -2293,9 +2303,9 @@
       "outcome": "",
       "closedAt": "",
       "checkNote": "",
-      "lastChecked": "2026-12-28",
-      "lastStock": 13.58,
-      "lastStockAt": "2026-12-28T18:40:20.811358-05:00"
+      "lastChecked": "2026-12-29",
+      "lastStock": 13.655,
+      "lastStockAt": "2026-12-29T10:25:20.488572-05:00"
     },
     {
       "id": "CMPS-call-12-2027-01-15",
@@ -2312,7 +2322,7 @@
       "halfClosed": false,
       "remainingContracts": 1,
       "status": "open",
-      "lastMark": 0.55,
+      "lastMark": 0.575,
       "stockAtEntry": 10.87,
       "markHistory": [
         {
@@ -2354,6 +2364,11 @@
           "at": "2026-12-28T18:40:20.811358-05:00",
           "mark": 0.55,
           "stock": 11.44
+        },
+        {
+          "at": "2026-12-29T10:25:20.488572-05:00",
+          "mark": 0.575,
+          "stock": 11.24
         }
       ],
       "realizedPnl": 0,
@@ -2381,9 +2396,9 @@
       "outcome": "",
       "closedAt": "",
       "checkNote": "",
-      "lastChecked": "2026-12-28",
-      "lastStock": 11.44,
-      "lastStockAt": "2026-12-28T18:40:20.811358-05:00"
+      "lastChecked": "2026-12-29",
+      "lastStock": 11.24,
+      "lastStockAt": "2026-12-29T10:25:20.488572-05:00"
     },
     {
       "id": "EVLV-call-5.5-2027-01-15",
@@ -2400,7 +2415,7 @@
       "halfClosed": false,
       "remainingContracts": 1,
       "status": "open",
-      "lastMark": 0.45,
+      "lastMark": 0.6,
       "stockAtEntry": 6.09,
       "markHistory": [
         {
@@ -2442,6 +2457,11 @@
           "at": "2026-12-28T18:40:20.811358-05:00",
           "mark": 0.45,
           "stock": 5.74
+        },
+        {
+          "at": "2026-12-29T10:25:20.488572-05:00",
+          "mark": 0.6,
+          "stock": 5.765
         }
       ],
       "realizedPnl": 0,
@@ -2467,9 +2487,9 @@
       "outcome": "",
       "closedAt": "",
       "checkNote": "",
-      "lastChecked": "2026-12-28",
-      "lastStock": 5.74,
-      "lastStockAt": "2026-12-28T18:40:20.811358-05:00"
+      "lastChecked": "2026-12-29",
+      "lastStock": 5.765,
+      "lastStockAt": "2026-12-29T10:25:20.488572-05:00"
     },
     {
       "id": "VTRS-call-20-2027-01-15",
@@ -2484,9 +2504,9 @@
       "entry": 0.35,
       "contracts": 2,
       "halfClosed": false,
-      "remainingContracts": 2,
-      "status": "open",
-      "lastMark": 0.275,
+      "remainingContracts": 0,
+      "status": "closed",
+      "lastMark": 0.175,
       "stockAtEntry": 19.55,
       "markHistory": [
         {
@@ -2503,9 +2523,14 @@
           "at": "2026-12-28T18:40:20.811358-05:00",
           "mark": 0.275,
           "stock": 19.38
+        },
+        {
+          "at": "2026-12-29T10:25:20.488572-05:00",
+          "mark": 0.175,
+          "stock": 18.83
         }
       ],
-      "realizedPnl": 0,
+      "realizedPnl": -35.0,
       "agentVotes": {
         "news": "yes",
         "policy": "yes",
@@ -2527,29 +2552,78 @@
       "confidence": "High",
       "probableNews": false,
       "notes": [],
+      "outcome": "stop",
+      "closedAt": "2026-12-29",
+      "checkNote": "",
+      "lastChecked": "2026-12-29",
+      "lastStock": 18.83,
+      "lastStockAt": "2026-12-29T10:25:20.488572-05:00"
+    },
+    {
+      "id": "LVS-put-30-2027-03-19",
+      "openedAt": "2026-12-29T10:25:20.488572-05:00",
+      "ticker": "LVS",
+      "company": "Las Vegas Sands",
+      "action": "BUY PUT",
+      "contractSymbol": "LVS270319P00030000",
+      "expiry": "2027-03-19",
+      "strike": 30.0,
+      "side": "put",
+      "entry": 0.51,
+      "contracts": 1,
+      "halfClosed": false,
+      "remainingContracts": 1,
+      "status": "open",
+      "lastMark": 0.51,
+      "stockAtEntry": 36.45,
+      "markHistory": [
+        {
+          "at": "2026-12-29T10:25:20.488572-05:00",
+          "mark": 0.51,
+          "stock": 36.45
+        }
+      ],
+      "realizedPnl": 0,
+      "agentVotes": {
+        "news": "yes",
+        "policy": "pass",
+        "sentiment": "yes",
+        "chart": "yes",
+        "options": "yes",
+        "risk": "yes",
+        "devil": "pass",
+        "head": "yes"
+      },
+      "tags": [
+        "cheap"
+      ],
+      "lastExitDate": "2027-03-05",
+      "reason": "Las Vegas Sands is about $36.45. North Las Vegas police seek public\u2019s assistance with homicide investigation - KLAS 8 News Now. The daily trend leans down. The March 19, 2027 $30 put is about $0.51.",
+      "newsUrl": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPaVlLNXpOSGNNSkU4M0xfSTF2NnV4RVFsTXNEdHZmbUxNX093NjNZSzBLdjJKVTctYzNCYUtPdEFiYzl4d0t0TmpIYW53SGhjSG53LXlrWlFuMnJWdjVJWlVuaFo3dmNUT3IzSXJ4U0NfVHhiMmVDTmduTUxpb2pxNDlDTmxYUGVFeUYyRTlHWTBhc2lrbXBPSlJ5dXA3QUxRY09GUFlmaHZvd9IBrwFBVV95cUxOa29jSFJKMWhWdG9VVHA4bWdlQ0hLOEI3eWxUZnlFR0JQYm1USzlLbGtiSEc3SXE5cU5fbEVGVDRGT2tWQWZfOFhhREVLTmNXWnE5YzJrMERpSnZzVGpIS1VvOG9YRlhjZHRmR0ZlV3pzS3I4b0doU3QyQU5DNHd0NHdqSUEzcWVDbWlYUDJMUGNNbG1ySU9VZUdBTGl2OXdLczhiYVNqOEhTbFRJZjJN?oc=5",
+      "confidence": "Medium",
+      "probableNews": false,
+      "notes": [],
       "outcome": "",
       "closedAt": "",
       "checkNote": "",
-      "lastChecked": "2026-12-28",
-      "lastStock": 19.38,
-      "lastStockAt": "2026-12-28T18:40:20.811358-05:00"
+      "lastChecked": "2026-12-29"
     }
   ],
   "agentStats": {
     "news": {
       "wins": 9,
-      "losses": 8,
-      "weight": 1.015
+      "losses": 9,
+      "weight": 1.0
     },
     "policy": {
       "wins": 1,
-      "losses": 3,
-      "weight": 0.875
+      "losses": 4,
+      "weight": 0.85
     },
     "sentiment": {
       "wins": 8,
-      "losses": 9,
-      "weight": 0.985
+      "losses": 10,
+      "weight": 0.972
     },
     "chart": {
       "wins": 4,
@@ -2558,29 +2632,29 @@
     },
     "options": {
       "wins": 9,
-      "losses": 10,
-      "weight": 0.987
+      "losses": 11,
+      "weight": 0.975
     },
     "risk": {
       "wins": 8,
-      "losses": 9,
-      "weight": 0.985
+      "losses": 10,
+      "weight": 0.972
     },
     "devil": {
       "wins": 3,
-      "losses": 1,
-      "weight": 1.125
+      "losses": 2,
+      "weight": 1.05
     },
     "head": {
       "wins": 9,
-      "losses": 10,
-      "weight": 0.987
+      "losses": 11,
+      "weight": 0.975
     }
   },
   "setupStats": {
     "cheap": {
       "wins": 9,
-      "losses": 10
+      "losses": 11
     },
     "underpriced": {
       "wins": 4,
@@ -2588,7 +2662,7 @@
     },
     "policy": {
       "wins": 1,
-      "losses": 4
+      "losses": 5
     },
     "probable-news": {
       "wins": 0,
@@ -2596,7 +2670,7 @@
     },
     "squeeze": {
       "wins": 1,
-      "losses": 2
+      "losses": 3
     },
     "leap": {
       "wins": 0,
