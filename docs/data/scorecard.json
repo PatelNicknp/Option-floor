@@ -909,9 +909,9 @@
       "entry": 0.56,
       "contracts": 1,
       "halfClosed": false,
-      "remainingContracts": 1,
-      "status": "open",
-      "lastMark": 0.37,
+      "remainingContracts": 0,
+      "status": "closed",
+      "lastMark": 0.25,
       "stockAtEntry": 12.82,
       "markHistory": [
         {
@@ -1128,9 +1128,14 @@
           "at": "2026-12-29T10:25:20.488572-05:00",
           "mark": 0.37,
           "stock": 12.08
+        },
+        {
+          "at": "2026-12-30T10:25:34.278430-05:00",
+          "mark": 0.25,
+          "stock": 12.45
         }
       ],
-      "realizedPnl": 0,
+      "realizedPnl": -31.0,
       "agentVotes": {
         "news": "yes",
         "policy": "pass",
@@ -1150,12 +1155,12 @@
       "confidence": "High",
       "probableNews": false,
       "notes": [],
-      "outcome": "",
-      "closedAt": "",
-      "checkNote": "Could not check the option price this run.",
-      "lastChecked": "2026-12-29",
-      "lastStock": 12.17,
-      "lastStockAt": "2026-12-29T20:56:14.583912-05:00"
+      "outcome": "stop",
+      "closedAt": "2026-12-30",
+      "checkNote": "",
+      "lastChecked": "2026-12-30",
+      "lastStock": 12.45,
+      "lastStockAt": "2026-12-30T10:25:34.278430-05:00"
     },
     {
       "id": "AG-put-11.5-2026-12-04",
@@ -2221,10 +2226,10 @@
       "side": "call",
       "entry": 0.25,
       "contracts": 2,
-      "halfClosed": false,
-      "remainingContracts": 2,
+      "halfClosed": true,
+      "remainingContracts": 1,
       "status": "open",
-      "lastMark": 0.3,
+      "lastMark": 0.75,
       "stockAtEntry": 13.06,
       "markHistory": [
         {
@@ -2276,9 +2281,14 @@
           "at": "2026-12-29T10:25:20.488572-05:00",
           "mark": 0.3,
           "stock": 13.655
+        },
+        {
+          "at": "2026-12-30T10:25:34.278430-05:00",
+          "mark": 0.75,
+          "stock": 14.455
         }
       ],
-      "realizedPnl": 0,
+      "realizedPnl": 50.0,
       "agentVotes": {
         "news": "pass",
         "policy": "pass",
@@ -2299,13 +2309,15 @@
       "newsUrl": "https://finance.yahoo.com/markets/stocks/articles/australian-regulator-approves-jbs-partnership-215300097.html?.tsrc=rss",
       "confidence": "Low",
       "probableNews": true,
-      "notes": [],
+      "notes": [
+        "Sold half at about $0.75."
+      ],
       "outcome": "",
       "closedAt": "",
-      "checkNote": "Could not check the option price this run.",
-      "lastChecked": "2026-12-29",
-      "lastStock": 13.65,
-      "lastStockAt": "2026-12-29T20:56:14.583912-05:00"
+      "checkNote": "",
+      "lastChecked": "2026-12-30",
+      "lastStock": 14.455,
+      "lastStockAt": "2026-12-30T10:25:34.278430-05:00"
     },
     {
       "id": "CMPS-call-12-2027-01-15",
@@ -2322,7 +2334,7 @@
       "halfClosed": false,
       "remainingContracts": 1,
       "status": "open",
-      "lastMark": 0.575,
+      "lastMark": 0.475,
       "stockAtEntry": 10.87,
       "markHistory": [
         {
@@ -2369,6 +2381,11 @@
           "at": "2026-12-29T10:25:20.488572-05:00",
           "mark": 0.575,
           "stock": 11.24
+        },
+        {
+          "at": "2026-12-30T10:25:34.278430-05:00",
+          "mark": 0.475,
+          "stock": 11.21
         }
       ],
       "realizedPnl": 0,
@@ -2395,10 +2412,10 @@
       "notes": [],
       "outcome": "",
       "closedAt": "",
-      "checkNote": "Could not check the option price this run.",
-      "lastChecked": "2026-12-29",
-      "lastStock": 11.2,
-      "lastStockAt": "2026-12-29T20:56:14.583912-05:00"
+      "checkNote": "",
+      "lastChecked": "2026-12-30",
+      "lastStock": 11.21,
+      "lastStockAt": "2026-12-30T10:25:34.278430-05:00"
     },
     {
       "id": "EVLV-call-5.5-2027-01-15",
@@ -2415,7 +2432,7 @@
       "halfClosed": false,
       "remainingContracts": 1,
       "status": "open",
-      "lastMark": 0.6,
+      "lastMark": 0.5,
       "stockAtEntry": 6.09,
       "markHistory": [
         {
@@ -2462,6 +2479,11 @@
           "at": "2026-12-29T10:25:20.488572-05:00",
           "mark": 0.6,
           "stock": 5.765
+        },
+        {
+          "at": "2026-12-30T10:25:34.278430-05:00",
+          "mark": 0.5,
+          "stock": 5.615
         }
       ],
       "realizedPnl": 0,
@@ -2486,10 +2508,10 @@
       "notes": [],
       "outcome": "",
       "closedAt": "",
-      "checkNote": "Could not check the option price this run.",
-      "lastChecked": "2026-12-29",
-      "lastStock": 5.725,
-      "lastStockAt": "2026-12-29T20:56:14.583912-05:00"
+      "checkNote": "",
+      "lastChecked": "2026-12-30",
+      "lastStock": 5.615,
+      "lastStockAt": "2026-12-30T10:25:34.278430-05:00"
     },
     {
       "id": "VTRS-call-20-2027-01-15",
@@ -2574,13 +2596,18 @@
       "halfClosed": false,
       "remainingContracts": 1,
       "status": "open",
-      "lastMark": 0.51,
+      "lastMark": 0.485,
       "stockAtEntry": 36.45,
       "markHistory": [
         {
           "at": "2026-12-29T10:25:20.488572-05:00",
           "mark": 0.51,
           "stock": 36.45
+        },
+        {
+          "at": "2026-12-30T10:25:34.278430-05:00",
+          "mark": 0.485,
+          "stock": 36.515
         }
       ],
       "realizedPnl": 0,
@@ -2605,17 +2632,68 @@
       "notes": [],
       "outcome": "",
       "closedAt": "",
-      "checkNote": "Could not check the option price this run.",
-      "lastChecked": "2026-12-29",
-      "lastStock": 36.72,
-      "lastStockAt": "2026-12-29T20:56:14.583912-05:00"
+      "checkNote": "",
+      "lastChecked": "2026-12-30",
+      "lastStock": 36.515,
+      "lastStockAt": "2026-12-30T10:25:34.278430-05:00"
+    },
+    {
+      "id": "EOLS-call-7.5-2027-01-15",
+      "openedAt": "2026-12-30T10:25:34.278430-05:00",
+      "ticker": "EOLS",
+      "company": "Evolus, Inc. -",
+      "action": "BUY CALL",
+      "contractSymbol": "EOLS270115C00007500",
+      "expiry": "2027-01-15",
+      "strike": 7.5,
+      "side": "call",
+      "entry": 0.3,
+      "contracts": 2,
+      "halfClosed": false,
+      "remainingContracts": 2,
+      "status": "open",
+      "lastMark": 0.3,
+      "stockAtEntry": 7.27,
+      "markHistory": [
+        {
+          "at": "2026-12-30T10:25:34.278430-05:00",
+          "mark": 0.3,
+          "stock": 7.27
+        }
+      ],
+      "realizedPnl": 0,
+      "agentVotes": {
+        "news": "yes",
+        "policy": "yes",
+        "sentiment": "yes",
+        "chart": "yes",
+        "options": "yes",
+        "risk": "pass",
+        "devil": "pass",
+        "head": "yes"
+      },
+      "tags": [
+        "cheap",
+        "squeeze",
+        "policy"
+      ],
+      "lastExitDate": "2027-01-13",
+      "reason": "Evolus, Inc. - is about $7.27. Evolus stock Buy rating reiterated by H.C. Wainwright on FDA approval - Investing.com UK. The daily trend leans up. The January 15, 2027 $7.5 call is about $0.30.",
+      "newsUrl": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNellZWXhhQ2hUSnZ1Qjdob1Z0d2hnWENfeGJHVVFQQXl6SlRUUm50ZWZXVEZJUGpjXzcteU5DQVFFdHROTFA0WlJ4bkE1alp3Z3RHMUU1WnBDdkdBNk9DbkhLZndkdW42QTdyeUl2dzlNcWRmYnl3cWU5T0V2Mk9vMEpZVFRrek5oWUpyOTVZNHFjaURYalBFLWpUNU1QR3JBc1l2aWhDelJZd191RC1CUExCR0xnX25FS0I3YjBGQ3gxa2ZrVjJz?oc=5",
+      "confidence": "Medium",
+      "probableNews": false,
+      "notes": [],
+      "outcome": "",
+      "closedAt": "",
+      "checkNote": "",
+      "lastChecked": "2026-12-30"
     }
   ],
   "agentStats": {
     "news": {
       "wins": 9,
-      "losses": 9,
-      "weight": 1.0
+      "losses": 10,
+      "weight": 0.987
     },
     "policy": {
       "wins": 1,
@@ -2624,8 +2702,8 @@
     },
     "sentiment": {
       "wins": 8,
-      "losses": 10,
-      "weight": 0.972
+      "losses": 11,
+      "weight": 0.961
     },
     "chart": {
       "wins": 4,
@@ -2634,29 +2712,29 @@
     },
     "options": {
       "wins": 9,
-      "losses": 11,
-      "weight": 0.975
+      "losses": 12,
+      "weight": 0.964
     },
     "risk": {
       "wins": 8,
-      "losses": 10,
-      "weight": 0.972
+      "losses": 11,
+      "weight": 0.961
     },
     "devil": {
       "wins": 3,
-      "losses": 2,
-      "weight": 1.05
+      "losses": 3,
+      "weight": 1.0
     },
     "head": {
       "wins": 9,
-      "losses": 11,
-      "weight": 0.975
+      "losses": 12,
+      "weight": 0.964
     }
   },
   "setupStats": {
     "cheap": {
       "wins": 9,
-      "losses": 11
+      "losses": 12
     },
     "underpriced": {
       "wins": 4,
