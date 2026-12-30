@@ -1152,10 +1152,10 @@
       "notes": [],
       "outcome": "",
       "closedAt": "",
-      "checkNote": "",
+      "checkNote": "Could not check the option price this run.",
       "lastChecked": "2026-12-29",
-      "lastStock": 12.08,
-      "lastStockAt": "2026-12-29T10:25:20.488572-05:00"
+      "lastStock": 12.17,
+      "lastStockAt": "2026-12-29T20:56:14.583912-05:00"
     },
     {
       "id": "AG-put-11.5-2026-12-04",
@@ -2302,10 +2302,10 @@
       "notes": [],
       "outcome": "",
       "closedAt": "",
-      "checkNote": "",
+      "checkNote": "Could not check the option price this run.",
       "lastChecked": "2026-12-29",
-      "lastStock": 13.655,
-      "lastStockAt": "2026-12-29T10:25:20.488572-05:00"
+      "lastStock": 13.65,
+      "lastStockAt": "2026-12-29T20:56:14.583912-05:00"
     },
     {
       "id": "CMPS-call-12-2027-01-15",
@@ -2395,10 +2395,10 @@
       "notes": [],
       "outcome": "",
       "closedAt": "",
-      "checkNote": "",
+      "checkNote": "Could not check the option price this run.",
       "lastChecked": "2026-12-29",
-      "lastStock": 11.24,
-      "lastStockAt": "2026-12-29T10:25:20.488572-05:00"
+      "lastStock": 11.2,
+      "lastStockAt": "2026-12-29T20:56:14.583912-05:00"
     },
     {
       "id": "EVLV-call-5.5-2027-01-15",
@@ -2486,10 +2486,10 @@
       "notes": [],
       "outcome": "",
       "closedAt": "",
-      "checkNote": "",
+      "checkNote": "Could not check the option price this run.",
       "lastChecked": "2026-12-29",
-      "lastStock": 5.765,
-      "lastStockAt": "2026-12-29T10:25:20.488572-05:00"
+      "lastStock": 5.725,
+      "lastStockAt": "2026-12-29T20:56:14.583912-05:00"
     },
     {
       "id": "VTRS-call-20-2027-01-15",
@@ -2605,8 +2605,10 @@
       "notes": [],
       "outcome": "",
       "closedAt": "",
-      "checkNote": "",
-      "lastChecked": "2026-12-29"
+      "checkNote": "Could not check the option price this run.",
+      "lastChecked": "2026-12-29",
+      "lastStock": 36.72,
+      "lastStockAt": "2026-12-29T20:56:14.583912-05:00"
     }
   ],
   "agentStats": {
