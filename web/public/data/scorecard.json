@@ -2227,9 +2227,9 @@
       "entry": 0.25,
       "contracts": 2,
       "halfClosed": true,
-      "remainingContracts": 1,
-      "status": "open",
-      "lastMark": 0.75,
+      "remainingContracts": 0,
+      "status": "closed",
+      "lastMark": 0.625,
       "stockAtEntry": 13.06,
       "markHistory": [
         {
@@ -2286,9 +2286,14 @@
           "at": "2026-12-30T10:25:34.278430-05:00",
           "mark": 0.75,
           "stock": 14.455
+        },
+        {
+          "at": "2026-12-31T10:25:16.759324-05:00",
+          "mark": 0.625,
+          "stock": 14.33
         }
       ],
-      "realizedPnl": 50.0,
+      "realizedPnl": 87.5,
       "agentVotes": {
         "news": "pass",
         "policy": "pass",
@@ -2312,12 +2317,12 @@
       "notes": [
         "Sold half at about $0.75."
       ],
-      "outcome": "",
-      "closedAt": "",
+      "outcome": "target",
+      "closedAt": "2026-12-31",
       "checkNote": "",
-      "lastChecked": "2026-12-30",
-      "lastStock": 14.455,
-      "lastStockAt": "2026-12-30T10:25:34.278430-05:00"
+      "lastChecked": "2026-12-31",
+      "lastStock": 14.33,
+      "lastStockAt": "2026-12-31T10:25:16.759324-05:00"
     },
     {
       "id": "CMPS-call-12-2027-01-15",
@@ -2332,9 +2337,9 @@
       "entry": 0.7,
       "contracts": 1,
       "halfClosed": false,
-      "remainingContracts": 1,
-      "status": "open",
-      "lastMark": 0.475,
+      "remainingContracts": 0,
+      "status": "closed",
+      "lastMark": 0.275,
       "stockAtEntry": 10.87,
       "markHistory": [
         {
@@ -2386,9 +2391,14 @@
           "at": "2026-12-30T10:25:34.278430-05:00",
           "mark": 0.475,
           "stock": 11.21
+        },
+        {
+          "at": "2026-12-31T10:25:16.759324-05:00",
+          "mark": 0.275,
+          "stock": 10.77
         }
       ],
-      "realizedPnl": 0,
+      "realizedPnl": -42.5,
       "agentVotes": {
         "news": "yes",
         "policy": "yes",
@@ -2410,12 +2420,12 @@
       "confidence": "High",
       "probableNews": false,
       "notes": [],
-      "outcome": "",
-      "closedAt": "",
+      "outcome": "stop",
+      "closedAt": "2026-12-31",
       "checkNote": "",
-      "lastChecked": "2026-12-30",
-      "lastStock": 11.21,
-      "lastStockAt": "2026-12-30T10:25:34.278430-05:00"
+      "lastChecked": "2026-12-31",
+      "lastStock": 10.77,
+      "lastStockAt": "2026-12-31T10:25:16.759324-05:00"
     },
     {
       "id": "EVLV-call-5.5-2027-01-15",
@@ -2432,7 +2442,7 @@
       "halfClosed": false,
       "remainingContracts": 1,
       "status": "open",
-      "lastMark": 0.5,
+      "lastMark": 0.45,
       "stockAtEntry": 6.09,
       "markHistory": [
         {
@@ -2484,6 +2494,11 @@
           "at": "2026-12-30T10:25:34.278430-05:00",
           "mark": 0.5,
           "stock": 5.615
+        },
+        {
+          "at": "2026-12-31T10:25:16.759324-05:00",
+          "mark": 0.45,
+          "stock": 5.595
         }
       ],
       "realizedPnl": 0,
@@ -2509,9 +2524,9 @@
       "outcome": "",
       "closedAt": "",
       "checkNote": "",
-      "lastChecked": "2026-12-30",
-      "lastStock": 5.615,
-      "lastStockAt": "2026-12-30T10:25:34.278430-05:00"
+      "lastChecked": "2026-12-31",
+      "lastStock": 5.595,
+      "lastStockAt": "2026-12-31T10:25:16.759324-05:00"
     },
     {
       "id": "VTRS-call-20-2027-01-15",
@@ -2596,7 +2611,7 @@
       "halfClosed": false,
       "remainingContracts": 1,
       "status": "open",
-      "lastMark": 0.485,
+      "lastMark": 0.57,
       "stockAtEntry": 36.45,
       "markHistory": [
         {
@@ -2608,6 +2623,11 @@
           "at": "2026-12-30T10:25:34.278430-05:00",
           "mark": 0.485,
           "stock": 36.515
+        },
+        {
+          "at": "2026-12-31T10:25:16.759324-05:00",
+          "mark": 0.57,
+          "stock": 35.71
         }
       ],
       "realizedPnl": 0,
@@ -2633,9 +2653,9 @@
       "outcome": "",
       "closedAt": "",
       "checkNote": "",
-      "lastChecked": "2026-12-30",
-      "lastStock": 36.515,
-      "lastStockAt": "2026-12-30T10:25:34.278430-05:00"
+      "lastChecked": "2026-12-31",
+      "lastStock": 35.71,
+      "lastStockAt": "2026-12-31T10:25:16.759324-05:00"
     },
     {
       "id": "EOLS-call-7.5-2027-01-15",
@@ -2652,13 +2672,18 @@
       "halfClosed": false,
       "remainingContracts": 2,
       "status": "open",
-      "lastMark": 0.3,
+      "lastMark": 0.225,
       "stockAtEntry": 7.27,
       "markHistory": [
         {
           "at": "2026-12-30T10:25:34.278430-05:00",
           "mark": 0.3,
           "stock": 7.27
+        },
+        {
+          "at": "2026-12-31T10:25:16.759324-05:00",
+          "mark": 0.225,
+          "stock": 6.885
         }
       ],
       "realizedPnl": 0,
@@ -2686,55 +2711,160 @@
       "outcome": "",
       "closedAt": "",
       "checkNote": "",
-      "lastChecked": "2026-12-30"
+      "lastChecked": "2026-12-31",
+      "lastStock": 6.885,
+      "lastStockAt": "2026-12-31T10:25:16.759324-05:00"
+    },
+    {
+      "id": "PTEN-call-11-2027-01-15",
+      "openedAt": "2026-12-31T10:25:16.759324-05:00",
+      "ticker": "PTEN",
+      "company": "Patterson-UTI Energy, Inc. -",
+      "action": "BUY CALL",
+      "contractSymbol": "PTEN270115C00011000",
+      "expiry": "2027-01-15",
+      "strike": 11.0,
+      "side": "call",
+      "entry": 0.575,
+      "contracts": 1,
+      "halfClosed": false,
+      "remainingContracts": 1,
+      "status": "open",
+      "lastMark": 0.575,
+      "stockAtEntry": 11.17,
+      "markHistory": [
+        {
+          "at": "2026-12-31T10:25:16.759324-05:00",
+          "mark": 0.575,
+          "stock": 11.17
+        }
+      ],
+      "realizedPnl": 0,
+      "agentVotes": {
+        "news": "yes",
+        "policy": "pass",
+        "sentiment": "yes",
+        "chart": "yes",
+        "options": "yes",
+        "risk": "yes",
+        "devil": "pass",
+        "head": "yes"
+      },
+      "tags": [
+        "cheap",
+        "squeeze",
+        "underpriced",
+        "filing"
+      ],
+      "lastExitDate": "2027-01-13",
+      "reason": "Patterson-UTI Energy, Inc. - is about $11.17. Patterson-UTI Energy (NASDAQ:PTEN) to Acquire Ensign Energy Services\u2019 Argentina Contract Drilling Business. The daily trend points up. The January 15, 2027 $11 call is about $0.57.",
+      "newsUrl": "https://canadianmarkets.news/patterson-uti-energy-nasdaqpten-to-acquire-ensign-energy-services-argentina-contract-drilling-business/?.tsrc=rss",
+      "confidence": "Medium",
+      "probableNews": false,
+      "notes": [],
+      "outcome": "",
+      "closedAt": "",
+      "checkNote": "",
+      "lastChecked": "2026-12-31"
+    },
+    {
+      "id": "UTI-call-30-2027-01-15",
+      "openedAt": "2026-12-31T10:25:16.759324-05:00",
+      "ticker": "UTI",
+      "company": "Universal Technical Institute Inc",
+      "action": "BUY CALL",
+      "contractSymbol": "UTI270115C00030000",
+      "expiry": "2027-01-15",
+      "strike": 30.0,
+      "side": "call",
+      "entry": 0.525,
+      "contracts": 1,
+      "halfClosed": false,
+      "remainingContracts": 1,
+      "status": "open",
+      "lastMark": 0.525,
+      "stockAtEntry": 27.48,
+      "markHistory": [
+        {
+          "at": "2026-12-31T10:25:16.759324-05:00",
+          "mark": 0.525,
+          "stock": 27.48
+        }
+      ],
+      "realizedPnl": 0,
+      "agentVotes": {
+        "news": "yes",
+        "policy": "pass",
+        "sentiment": "yes",
+        "chart": "yes",
+        "options": "yes",
+        "risk": "yes",
+        "devil": "pass",
+        "head": "yes"
+      },
+      "tags": [
+        "cheap",
+        "squeeze",
+        "filing"
+      ],
+      "lastExitDate": "2027-01-13",
+      "reason": "Universal Technical Institute Inc is about $27.48. Patterson-UTI Energy (NASDAQ:PTEN) to Acquire Ensign Energy Services\u2019 Argentina Contract Drilling Business. The daily trend points up. The January 15, 2027 $30 call is about $0.53.",
+      "newsUrl": "https://canadianmarkets.news/patterson-uti-energy-nasdaqpten-to-acquire-ensign-energy-services-argentina-contract-drilling-business/?.tsrc=rss",
+      "confidence": "Medium",
+      "probableNews": false,
+      "notes": [],
+      "outcome": "",
+      "closedAt": "",
+      "checkNote": "",
+      "lastChecked": "2026-12-31"
     }
   ],
   "agentStats": {
     "news": {
       "wins": 9,
-      "losses": 10,
-      "weight": 0.987
+      "losses": 11,
+      "weight": 0.975
     },
     "policy": {
       "wins": 1,
-      "losses": 4,
-      "weight": 0.85
+      "losses": 5,
+      "weight": 0.833
     },
     "sentiment": {
-      "wins": 8,
-      "losses": 11,
-      "weight": 0.961
-    },
-    "chart": {
-      "wins": 4,
-      "losses": 6,
-      "weight": 0.95
-    },
-    "options": {
       "wins": 9,
       "losses": 12,
       "weight": 0.964
     },
+    "chart": {
+      "wins": 5,
+      "losses": 7,
+      "weight": 0.958
+    },
+    "options": {
+      "wins": 10,
+      "losses": 13,
+      "weight": 0.967
+    },
     "risk": {
-      "wins": 8,
-      "losses": 11,
-      "weight": 0.961
+      "wins": 9,
+      "losses": 12,
+      "weight": 0.964
     },
     "devil": {
       "wins": 3,
-      "losses": 3,
-      "weight": 1.0
+      "losses": 4,
+      "weight": 0.964
     },
     "head": {
-      "wins": 9,
-      "losses": 12,
-      "weight": 0.964
+      "wins": 10,
+      "losses": 13,
+      "weight": 0.967
     }
   },
   "setupStats": {
     "cheap": {
-      "wins": 9,
-      "losses": 12
+      "wins": 10,
+      "losses": 13
     },
     "underpriced": {
       "wins": 4,
@@ -2742,22 +2872,22 @@
     },
     "policy": {
       "wins": 1,
-      "losses": 5
+      "losses": 6
     },
     "probable-news": {
-      "wins": 0,
+      "wins": 1,
       "losses": 2
     },
     "squeeze": {
       "wins": 1,
-      "losses": 3
+      "losses": 4
     },
     "leap": {
       "wins": 0,
       "losses": 2
     },
     "filing": {
-      "wins": 0,
+      "wins": 1,
       "losses": 1
     }
   },
