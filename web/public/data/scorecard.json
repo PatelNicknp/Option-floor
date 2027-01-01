@@ -2440,9 +2440,9 @@
       "entry": 0.625,
       "contracts": 1,
       "halfClosed": false,
-      "remainingContracts": 1,
-      "status": "open",
-      "lastMark": 0.45,
+      "remainingContracts": 0,
+      "status": "closed",
+      "lastMark": 0.25,
       "stockAtEntry": 6.09,
       "markHistory": [
         {
@@ -2499,9 +2499,14 @@
           "at": "2026-12-31T10:25:16.759324-05:00",
           "mark": 0.45,
           "stock": 5.595
+        },
+        {
+          "at": "2026-12-31T20:43:37.550001-05:00",
+          "mark": 0.25,
+          "stock": 5.57
         }
       ],
-      "realizedPnl": 0,
+      "realizedPnl": -37.5,
       "agentVotes": {
         "news": "yes",
         "policy": "pass",
@@ -2521,12 +2526,12 @@
       "confidence": "Medium",
       "probableNews": false,
       "notes": [],
-      "outcome": "",
-      "closedAt": "",
+      "outcome": "stop",
+      "closedAt": "2026-12-31",
       "checkNote": "",
       "lastChecked": "2026-12-31",
-      "lastStock": 5.595,
-      "lastStockAt": "2026-12-31T10:25:16.759324-05:00"
+      "lastStock": 5.57,
+      "lastStockAt": "2026-12-31T20:43:37.550001-05:00"
     },
     {
       "id": "VTRS-call-20-2027-01-15",
@@ -2611,7 +2616,7 @@
       "halfClosed": false,
       "remainingContracts": 1,
       "status": "open",
-      "lastMark": 0.57,
+      "lastMark": 0.585,
       "stockAtEntry": 36.45,
       "markHistory": [
         {
@@ -2628,6 +2633,11 @@
           "at": "2026-12-31T10:25:16.759324-05:00",
           "mark": 0.57,
           "stock": 35.71
+        },
+        {
+          "at": "2026-12-31T20:43:37.550001-05:00",
+          "mark": 0.585,
+          "stock": 35.72
         }
       ],
       "realizedPnl": 0,
@@ -2654,8 +2664,8 @@
       "closedAt": "",
       "checkNote": "",
       "lastChecked": "2026-12-31",
-      "lastStock": 35.71,
-      "lastStockAt": "2026-12-31T10:25:16.759324-05:00"
+      "lastStock": 35.72,
+      "lastStockAt": "2026-12-31T20:43:37.550001-05:00"
     },
     {
       "id": "EOLS-call-7.5-2027-01-15",
@@ -2672,7 +2682,7 @@
       "halfClosed": false,
       "remainingContracts": 2,
       "status": "open",
-      "lastMark": 0.225,
+      "lastMark": 0.175,
       "stockAtEntry": 7.27,
       "markHistory": [
         {
@@ -2684,6 +2694,11 @@
           "at": "2026-12-31T10:25:16.759324-05:00",
           "mark": 0.225,
           "stock": 6.885
+        },
+        {
+          "at": "2026-12-31T20:43:37.550001-05:00",
+          "mark": 0.175,
+          "stock": 6.67
         }
       ],
       "realizedPnl": 0,
@@ -2712,8 +2727,8 @@
       "closedAt": "",
       "checkNote": "",
       "lastChecked": "2026-12-31",
-      "lastStock": 6.885,
-      "lastStockAt": "2026-12-31T10:25:16.759324-05:00"
+      "lastStock": 6.67,
+      "lastStockAt": "2026-12-31T20:43:37.550001-05:00"
     },
     {
       "id": "PTEN-call-11-2027-01-15",
@@ -2730,13 +2745,18 @@
       "halfClosed": false,
       "remainingContracts": 1,
       "status": "open",
-      "lastMark": 0.575,
+      "lastMark": 0.425,
       "stockAtEntry": 11.17,
       "markHistory": [
         {
           "at": "2026-12-31T10:25:16.759324-05:00",
           "mark": 0.575,
           "stock": 11.17
+        },
+        {
+          "at": "2026-12-31T20:43:37.550001-05:00",
+          "mark": 0.425,
+          "stock": 11.09
         }
       ],
       "realizedPnl": 0,
@@ -2765,7 +2785,9 @@
       "outcome": "",
       "closedAt": "",
       "checkNote": "",
-      "lastChecked": "2026-12-31"
+      "lastChecked": "2026-12-31",
+      "lastStock": 11.09,
+      "lastStockAt": "2026-12-31T20:43:37.550001-05:00"
     },
     {
       "id": "UTI-call-30-2027-01-15",
@@ -2782,13 +2804,18 @@
       "halfClosed": false,
       "remainingContracts": 1,
       "status": "open",
-      "lastMark": 0.525,
+      "lastMark": 0.575,
       "stockAtEntry": 27.48,
       "markHistory": [
         {
           "at": "2026-12-31T10:25:16.759324-05:00",
           "mark": 0.525,
           "stock": 27.48
+        },
+        {
+          "at": "2026-12-31T20:43:37.550001-05:00",
+          "mark": 0.575,
+          "stock": 27.7
         }
       ],
       "realizedPnl": 0,
@@ -2816,14 +2843,16 @@
       "outcome": "",
       "closedAt": "",
       "checkNote": "",
-      "lastChecked": "2026-12-31"
+      "lastChecked": "2026-12-31",
+      "lastStock": 27.7,
+      "lastStockAt": "2026-12-31T20:43:37.550001-05:00"
     }
   ],
   "agentStats": {
     "news": {
       "wins": 9,
-      "losses": 11,
-      "weight": 0.975
+      "losses": 12,
+      "weight": 0.964
     },
     "policy": {
       "wins": 1,
@@ -2832,18 +2861,18 @@
     },
     "sentiment": {
       "wins": 9,
-      "losses": 12,
-      "weight": 0.964
+      "losses": 13,
+      "weight": 0.955
     },
     "chart": {
       "wins": 5,
-      "losses": 7,
-      "weight": 0.958
+      "losses": 8,
+      "weight": 0.942
     },
     "options": {
       "wins": 10,
-      "losses": 13,
-      "weight": 0.967
+      "losses": 14,
+      "weight": 0.958
     },
     "risk": {
       "wins": 9,
@@ -2857,14 +2886,14 @@
     },
     "head": {
       "wins": 10,
-      "losses": 13,
-      "weight": 0.967
+      "losses": 14,
+      "weight": 0.958
     }
   },
   "setupStats": {
     "cheap": {
       "wins": 10,
-      "losses": 13
+      "losses": 14
     },
     "underpriced": {
       "wins": 4,
